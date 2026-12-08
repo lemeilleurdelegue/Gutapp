@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gourmet — Recettes de cuisine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-logo">🍳</span>
+        <span class="brand-name">Gourmet</span>
+      </div>
+      <nav class="nav">
+        <button class="nav-link active" data-view="all">Toutes les recettes</button>
+        <button class="nav-link" data-view="favorites">
+          Favoris <span id="fav-count" class="badge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <h1>Que voulez-vous cuisiner aujourd'hui&nbsp;?</h1>
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          id="search"
+          type="search"
+          placeholder="Rechercher une recette, un ingrédient..."
+          autocomplete="off"
+        />
+      </div>
+    </section>
+
+    <section class="filters" id="filters" aria-label="Filtres par catégorie"></section>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+
+    <p class="empty" id="empty" hidden>
+      Aucune recette trouvée. Essayez un autre mot-clé. 🥕
+    </p>
+  </main>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <article class="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close" aria-label="Fermer">✕</button>
+      <div id="modal-content"></div>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <p>Gourmet — délicieuses recettes faites maison 🥘</p>
+  </footer>
+
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
