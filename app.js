@@ -63,6 +63,7 @@
       if (state.view === "favorites" && !favorites.has(recipe.id)) return false;
       if (state.view === "deutsch" && !recipe.tags.includes("Deutsch")) return false;
       if (state.view === "franzoesisch" && !recipe.tags.includes("Frankreich")) return false;
+      if (state.view === "englisch" && !recipe.tags.includes("England")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -86,6 +87,8 @@
         link.classList.toggle("active", state.view === "deutsch");
       } else if (link.dataset.view === "franzoesisch") {
         link.classList.toggle("active", state.view === "franzoesisch");
+      } else if (link.dataset.view === "englisch") {
+        link.classList.toggle("active", state.view === "englisch");
       }
     });
   }
