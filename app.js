@@ -108,6 +108,7 @@
 
   function render() {
     favCount.textContent = favorites.size;
+    favCount.hidden = favorites.size === 0;
     renderFilters();
     renderGrid();
   }
