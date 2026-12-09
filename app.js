@@ -535,6 +535,7 @@
       tabNutrition.classList.add("active");
       renderNutrition();
     } else if (page === "favorites") {
+      tabHome.classList.add("active");
       renderFavoritesPage();
     } else {
       tabRecipes.classList.add("active");
