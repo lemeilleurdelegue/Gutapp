@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const FAV_KEY = "gutapp-favoriten";
+  const FAV_BASE = "gutapp-favoriten";
   const USER_KEY = "gutapp-user";
   const GOOGLE_CLIENT_ID = "";
 
@@ -40,19 +40,27 @@
   const drawerContent = document.getElementById("drawer-content");
   const drawerClose = document.getElementById("drawer-close");
 
+  function favKey() {
+    return user && user.email ? `${FAV_BASE}:${user.email}` : FAV_BASE;
+  }
+
   function loadFavorites() {
+    const key = favKey();
+    let stored = localStorage.getItem(key);
+    if (stored === null && key !== FAV_BASE) {
+      stored = localStorage.getItem(FAV_BASE);
+      if (stored !== null && stored !== "[]") localStorage.setItem(key, stored);
+    }
     try {
-      return new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
+      return new Set(JSON.parse(stored || "[]"));
     } catch {
       return new Set();
     }
   }
 
   function saveFavorites(favorites) {
-    localStorage.setItem(FAV_KEY, JSON.stringify([...favorites]));
+    localStorage.setItem(favKey(), JSON.stringify([...favorites]));
   }
-
-  let favorites = loadFavorites();
 
   const ACCT_KEY = "gutapp-accounts";
 
@@ -82,6 +90,7 @@
   }
 
   let user = loadUser();
+  let favorites = loadFavorites();
 
   async function hashPassword(text) {
     const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
@@ -283,16 +292,20 @@
     document.getElementById("drawer-logout").addEventListener("click", () => {
       user = null;
       saveUser(null);
+      favorites = loadFavorites();
       renderAuth();
       closeDrawer();
+      render();
     });
   }
 
   function setUser(u) {
     user = u;
     saveUser(u);
+    favorites = loadFavorites();
     closeDrawer();
     renderAuth();
+    render();
   }
 
   function visibleRecipes() {
