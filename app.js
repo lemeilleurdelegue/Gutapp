@@ -28,6 +28,8 @@
   const greeting = document.getElementById("greeting");
   const homeStats = document.getElementById("home-stats");
   const homeTiles = document.getElementById("home-tiles");
+  const homeFavSection = document.getElementById("home-fav-section");
+  const homeFavTiles = document.getElementById("home-fav-tiles");
   const tabHome = document.getElementById("tab-home");
   const tabRecipes = document.getElementById("tab-recipes");
   const tabNutrition = document.getElementById("tab-nutrition");
@@ -468,24 +470,29 @@
     const favStat = homeStats.querySelector('[data-action="favorites"]');
     if (favStat) {
       favStat.addEventListener("click", () => {
-        state.view = "favorites";
-        state.category = "Alle";
-        setPage("recipes");
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (homeFavSection.hidden) return;
+        homeFavSection.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     }
-    homeTiles.innerHTML = RECIPES.slice(0, 8)
-      .map(
-        (recipe) => `
-        <div class="home-tile" data-id="${recipe.id}">
-          <img src="${recipe.image}" alt="${recipe.title}" loading="lazy"
-            onerror="this.style.display='none'" />
-          <span>${recipe.title}</span>
-        </div>`
-      )
-      .join("");
-    homeTiles.querySelectorAll(".home-tile").forEach((tile) => {
+    const favList = RECIPES.filter((recipe) => favorites.has(recipe.id));
+    homeFavSection.hidden = favList.length === 0;
+    homeFavTiles.innerHTML = favList.map(tileHTML).join("");
+    wireTiles(homeFavTiles);
+    homeTiles.innerHTML = RECIPES.slice(0, 8).map(tileHTML).join("");
+    wireTiles(homeTiles);
+  }
+
+  function tileHTML(recipe) {
+    return `
+      <div class="home-tile" data-id="${recipe.id}">
+        <img src="${recipe.image}" alt="${recipe.title}" loading="lazy"
+          onerror="this.style.display='none'" />
+        <span>${recipe.title}</span>
+      </div>`;
+  }
+
+  function wireTiles(container) {
+    container.querySelectorAll(".home-tile").forEach((tile) => {
       tile.addEventListener("click", () => openModal(tile.dataset.id));
     });
   }
