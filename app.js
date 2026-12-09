@@ -138,10 +138,17 @@
     document.body.style.overflow = "";
   }
 
-  search.addEventListener("input", () => {
+  function applySearch() {
     state.query = search.value.trim().toLowerCase();
     render();
-  });
+  }
+
+  search.addEventListener("input", applySearch);
+  search.addEventListener("search", applySearch);
+  search.addEventListener("change", applySearch);
+  search.addEventListener("keyup", applySearch);
+  search.addEventListener("blur", applySearch);
+  document.addEventListener("search", applySearch, true);
 
   navLinks.forEach((link) => {
     link.addEventListener("click", () => {
