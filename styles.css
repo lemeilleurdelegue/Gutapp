@@ -63,21 +63,18 @@ body {
 }
 
 .nav {
-  margin-left: auto;
   display: flex;
   gap: 6px;
   flex-wrap: nowrap;
   overflow-x: auto;
   max-width: 100%;
+  margin-bottom: 18px;
+  padding-bottom: 2px;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
 
 .nav::-webkit-scrollbar {
-  display: none;
-}
-
-body:not([data-page="recipes"]) .nav {
   display: none;
 }
 
@@ -451,6 +448,16 @@ body:not([data-page="recipes"]) .nav {
   flex-direction: column;
   gap: 2px;
   box-shadow: var(--shadow);
+}
+
+.stat-action {
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.stat-action:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
 }
 
 .stat-value {

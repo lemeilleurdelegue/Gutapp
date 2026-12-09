@@ -446,12 +446,22 @@
     const stats = [
       { value: 0, label: "Rezepte" },
       { value: 0, label: "Spezialitäten" },
-      { value: 0, label: "Favoriten" },
+      { value: favorites.size, label: "Favoriten", action: "favorites" },
       { value: 0, label: "Geplant" },
     ];
     homeStats.innerHTML = stats
-      .map((s) => `<div class="stat-card"><span class="stat-value">${s.value}</span><span class="stat-label">${s.label}</span></div>`)
+      .map((s) => `<div class="stat-card${s.action ? " stat-action" : ""}"${s.action ? ` data-action="${s.action}"` : ""}><span class="stat-value">${s.value}</span><span class="stat-label">${s.label}</span></div>`)
       .join("");
+    const favStat = homeStats.querySelector('[data-action="favorites"]');
+    if (favStat) {
+      favStat.addEventListener("click", () => {
+        state.view = "favorites";
+        state.category = "Alle";
+        setPage("recipes");
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
     homeTiles.innerHTML = RECIPES.slice(0, 8)
       .map(
         (recipe) => `

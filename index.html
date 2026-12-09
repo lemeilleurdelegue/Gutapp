@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="logo.png?v=2" />
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=2.2.1" />
 </head>
 <body>
   <header class="header">
@@ -13,18 +13,6 @@
       <div class="brand">
         <img class="brand-logo-img" src="logo.png?v=2" alt="Gutapp" />
       </div>
-      <nav class="nav">
-        <button class="nav-link active" data-view="all">Alle Rezepte</button>
-        <button class="nav-link" data-category="Vorspeisen">Vorspeisen</button>
-        <button class="nav-link" data-category="Hauptgerichte">Hauptgerichte</button>
-        <button class="nav-link" data-category="Desserts">Desserts</button>
-        <button class="nav-link" data-view="deutsch">Deutsche Spezialitäten</button>
-        <button class="nav-link" data-view="franzoesisch">Französische Spezialitäten</button>
-        <button class="nav-link" data-view="englisch">Englische Spezialitäten</button>
-        <button class="nav-link" data-view="favorites">
-          Favoriten <span id="fav-count" class="badge">0</span>
-        </button>
-      </nav>
       <div class="auth-area" id="auth-area"></div>
     </div>
   </header>
@@ -39,6 +27,18 @@
     </section>
 
     <section id="page-recipes" hidden>
+      <nav class="nav">
+        <button class="nav-link active" data-view="all">Alle Rezepte</button>
+        <button class="nav-link" data-category="Vorspeisen">Vorspeisen</button>
+        <button class="nav-link" data-category="Hauptgerichte">Hauptgerichte</button>
+        <button class="nav-link" data-category="Desserts">Desserts</button>
+        <button class="nav-link" data-view="deutsch">Deutsche Spezialitäten</button>
+        <button class="nav-link" data-view="franzoesisch">Französische Spezialitäten</button>
+        <button class="nav-link" data-view="englisch">Englische Spezialitäten</button>
+        <button class="nav-link" data-view="favorites">
+          Favoriten <span id="fav-count" class="badge">0</span>
+        </button>
+      </nav>
       <section class="hero">
         <h1>Was kochen wir heute?</h1>
         <div class="search-wrap">
@@ -106,7 +106,7 @@
     <p>Copyright – Tous droits réservés – lemeilleurdelegue</p>
   </footer>
 
-  <script src="recipes.js?v=17"></script>
-  <script src="app.js?v=17"></script>
+  <script src="recipes.js?v=2.2.1"></script>
+  <script src="app.js?v=2.2.1"></script>
 </body>
 </html>
