@@ -28,7 +28,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  padding-bottom: 92px;
+  padding-bottom: 84px;
 }
 
 /* Header */
@@ -43,19 +43,19 @@ body {
 .header-inner {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 14px 20px;
+  padding: 8px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 6px 12px;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
-  font-size: 1.3rem;
+  gap: 8px;
+  font-size: 1.1rem;
   font-weight: 700;
 }
 
@@ -65,18 +65,20 @@ body {
 
 .nav {
   display: flex;
-  gap: 8px;
+  gap: 6px;
+  flex-wrap: wrap;
 }
 
 .nav-link {
   border: 1px solid var(--border);
   background: transparent;
   color: var(--text);
-  padding: 8px 16px;
+  padding: 5px 12px;
   border-radius: 999px;
-  font-size: 0.95rem;
+  font-size: 0.82rem;
   cursor: pointer;
   transition: all 0.15s ease;
+  white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -181,37 +183,6 @@ body {
 #search:focus {
   border-color: var(--accent);
   box-shadow: 0 0 0 4px var(--accent-soft);
-}
-
-/* Filters */
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  justify-content: center;
-  margin-bottom: 28px;
-}
-
-.filter-btn {
-  border: 1px solid var(--border);
-  background: var(--card);
-  color: var(--text);
-  padding: 8px 18px;
-  border-radius: 999px;
-  cursor: pointer;
-  font-size: 0.9rem;
-  transition: all 0.15s ease;
-}
-
-.filter-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.filter-btn.active {
-  background: var(--text);
-  border-color: var(--text);
-  color: #fff;
 }
 
 /* Grid */
@@ -443,16 +414,22 @@ body {
 .bottom-tab {
   border: none;
   background: transparent;
-  padding: 10px 26px;
+  padding: 8px 20px;
   border-radius: 999px;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--muted);
   cursor: pointer;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   transition: background 0.15s ease, color 0.15s ease;
+}
+
+.bottom-tab svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
 }
 
 .bottom-tab:hover {
@@ -529,10 +506,6 @@ body {
 .nutrition-item:hover {
   box-shadow: var(--shadow);
   transform: translateY(-2px);
-}
-
-.nutrition-emoji {
-  font-size: 1.6rem;
 }
 
 .nutrition-info {

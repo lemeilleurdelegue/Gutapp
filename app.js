@@ -12,7 +12,6 @@
 
   const grid = document.getElementById("grid");
   const empty = document.getElementById("empty");
-  const filters = document.getElementById("filters");
   const search = document.getElementById("search");
   const searchClear = document.getElementById("search-clear");
   const favCount = document.getElementById("fav-count");
@@ -67,21 +66,6 @@
     });
   }
 
-  function renderFilters() {
-    filters.innerHTML = "";
-    CATEGORIES.forEach((category) => {
-      const button = document.createElement("button");
-      button.className = "filter-btn" + (category === state.category ? " active" : "");
-      button.textContent = category;
-      button.addEventListener("click", () => {
-        state.category = category;
-        state.view = "all";
-        render();
-      });
-      filters.appendChild(button);
-    });
-  }
-
   function syncNavLinks() {
     navLinks.forEach((link) => {
       if (link.dataset.category) {
@@ -116,8 +100,8 @@
         <h3 class="card-title">${recipe.title}</h3>
         <p class="card-desc">${recipe.description}</p>
         <div class="card-meta">
-          <span>⏱ ${recipe.time} Min</span>
-          <span>🔥 ${recipe.kcal} kcal</span>
+          <span>${recipe.time} Min</span>
+          <span>${recipe.kcal} kcal</span>
           <button class="fav-btn ${isFav ? "on" : ""}" data-id="${recipe.id}"
             aria-label="${isFav ? "Aus Favoriten entfernen" : "Zu Favoriten hinzufügen"}">
             ${isFav ? "❤️" : "🤍"}
@@ -151,7 +135,6 @@
       </div>
       ${list.map((recipe) => `
         <div class="nutrition-item" data-id="${recipe.id}">
-          <span class="nutrition-emoji">${recipe.emoji}</span>
           <div class="nutrition-info">
             <strong>${recipe.title}</strong>
             <span>${recipe.category} · ${recipe.servings} Portionen · ${recipe.difficulty}</span>
@@ -159,7 +142,7 @@
           <span class="nutrition-kcal">${recipe.kcal} kcal</span>
         </div>
       `).join("")}
-      <p class="nutrition-note">⚠️ Alle Nährwerte sind Schätzwerte pro Portion und können je nach Zubereitung variieren.</p>
+      <p class="nutrition-note">Alle Nährwerte sind Schätzwerte pro Portion und können je nach Zubereitung variieren.</p>
     `;
     nutritionList.querySelectorAll(".nutrition-item").forEach((item) => {
       item.addEventListener("click", () => openModal(item.dataset.id));
@@ -182,7 +165,6 @@
   function render() {
     favCount.textContent = favorites.size;
     favCount.hidden = favorites.size === 0;
-    renderFilters();
     syncNavLinks();
     renderGrid();
   }
@@ -194,11 +176,11 @@
       ${mediaHTML(recipe, true)}
       <h2>${recipe.title}</h2>
       <div class="meta-row">
-        <span>⏱ ${recipe.time} Min</span>
-        <span>📊 ${recipe.difficulty}</span>
-        <span>🍽 ${recipe.servings} Portionen</span>
-        <span>🔥 ${recipe.kcal} kcal/Portion</span>
-        <span>📁 ${recipe.category}</span>
+        <span>${recipe.time} Min</span>
+        <span>${recipe.difficulty}</span>
+        <span>${recipe.servings} Portionen</span>
+        <span>${recipe.kcal} kcal/Portion</span>
+        <span>${recipe.category}</span>
       </div>
       <div>${recipe.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
       <h3>Zutaten</h3>
