@@ -30,6 +30,8 @@
   const tabRecipes = document.getElementById("tab-recipes");
   const tabNutrition = document.getElementById("tab-nutrition");
   const bottomTabs = [tabHome, tabRecipes, tabNutrition];
+  const bottomIndicator = document.getElementById("bottom-indicator");
+  const sortSelect = document.getElementById("sort");
 
   function loadFavorites() {
     try {
@@ -60,6 +62,7 @@
     return RECIPES.filter((recipe) => {
       if (state.view === "favorites" && !favorites.has(recipe.id)) return false;
       if (state.view === "deutsch" && !recipe.tags.includes("Deutsch")) return false;
+      if (state.view === "franzoesisch" && !recipe.tags.includes("Frankreich")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -81,6 +84,8 @@
         link.classList.toggle("active", state.view === "favorites");
       } else if (link.dataset.view === "deutsch") {
         link.classList.toggle("active", state.view === "deutsch");
+      } else if (link.dataset.view === "franzoesisch") {
+        link.classList.toggle("active", state.view === "franzoesisch");
       }
     });
   }
@@ -117,18 +122,43 @@
       </div>`;
   }
 
+  function makeCard(recipe) {
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = cardHTML(recipe);
+    card.addEventListener("click", () => openModal(recipe.id));
+    card.querySelector(".fav-btn").addEventListener("click", (event) => toggleFavorite(recipe.id, event));
+    return card;
+  }
+
   function renderGrid() {
+    const sort = sortSelect ? sortSelect.value : "default";
     const list = visibleRecipes();
+    if (sort === "alpha") list.sort((a, b) => a.title.localeCompare(b.title, "de"));
+    else if (sort === "time") list.sort((a, b) => a.time - b.time);
+    else if (sort === "kcal") list.sort((a, b) => a.kcal - b.kcal);
     empty.hidden = list.length > 0;
     grid.innerHTML = "";
-    list.forEach((recipe) => {
-      const card = document.createElement("article");
-      card.className = "card";
-      card.innerHTML = cardHTML(recipe);
-      card.addEventListener("click", () => openModal(recipe.id));
-      card.querySelector(".fav-btn").addEventListener("click", (event) => toggleFavorite(recipe.id, event));
-      grid.appendChild(card);
-    });
+    const grouped = !state.query && state.category === "Alle" && sort === "default";
+    if (grouped) {
+      ["Vorspeisen", "Hauptgerichte", "Desserts", "Getränke"].forEach((cat) => {
+        const group = list.filter((recipe) => recipe.category === cat);
+        if (group.length === 0) return;
+        const section = document.createElement("section");
+        section.className = "grid-section";
+        const title = document.createElement("h2");
+        title.className = "grid-section-title";
+        title.textContent = cat;
+        const inner = document.createElement("div");
+        inner.className = "grid";
+        group.forEach((recipe) => inner.appendChild(makeCard(recipe)));
+        section.appendChild(title);
+        section.appendChild(inner);
+        grid.appendChild(section);
+      });
+    } else {
+      list.forEach((recipe) => grid.appendChild(makeCard(recipe)));
+    }
   }
 
   function renderNutrition() {
@@ -159,11 +189,10 @@
   function renderHome() {
     const hour = new Date().getHours();
     greeting.textContent = hour < 11 ? "Guten Morgen!" : hour < 18 ? "Guten Tag!" : "Guten Abend!";
-    const deutschCount = RECIPES.filter((r) => r.tags.includes("Deutsch")).length;
     const stats = [
-      { value: RECIPES.length, label: "Rezepte" },
-      { value: deutschCount, label: "Spezialitäten" },
-      { value: favorites.size, label: "Favoriten" },
+      { value: 0, label: "Rezepte" },
+      { value: 0, label: "Spezialitäten" },
+      { value: 0, label: "Favoriten" },
       { value: 0, label: "Geplant" },
     ];
     homeStats.innerHTML = stats
@@ -199,7 +228,17 @@
     } else {
       tabRecipes.classList.add("active");
     }
+    requestAnimationFrame(moveIndicator);
   }
+
+  function moveIndicator() {
+    const active = document.querySelector(".bottom-tab.active");
+    if (!active || !bottomIndicator) return;
+    bottomIndicator.style.left = active.offsetLeft + "px";
+    bottomIndicator.style.width = active.offsetWidth + "px";
+  }
+
+  window.addEventListener("resize", moveIndicator);
 
   function render() {
     favCount.textContent = favorites.size;
@@ -285,6 +324,10 @@
     setPage("nutrition");
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
+
+  if (sortSelect) {
+    sortSelect.addEventListener("change", render);
+  }
 
   modalClose.addEventListener("click", closeModal);
   modal.addEventListener("click", (event) => {

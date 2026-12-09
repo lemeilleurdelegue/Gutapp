@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
   <header class="header">
@@ -19,6 +19,7 @@
         <button class="nav-link" data-category="Hauptgerichte">Hauptgerichte</button>
         <button class="nav-link" data-category="Desserts">Desserts</button>
         <button class="nav-link" data-view="deutsch">Deutsche Spezialitäten</button>
+        <button class="nav-link" data-view="franzoesisch">Französische Spezialitäten</button>
         <button class="nav-link" data-view="favorites">
           Favoriten <span id="fav-count" class="badge">0</span>
         </button>
@@ -48,6 +49,15 @@
           />
           <button id="search-clear" class="search-clear" type="button" aria-label="Suche löschen" hidden>✕</button>
         </div>
+        <div class="sort-row">
+          <label for="sort" class="sort-label">Sortieren</label>
+          <select id="sort" class="sort-select">
+            <option value="default">Standard</option>
+            <option value="alpha">A–Z</option>
+            <option value="time">Zeit</option>
+            <option value="kcal">Kalorien</option>
+          </select>
+        </div>
       </section>
 
       <section class="grid" id="grid" aria-live="polite"></section>
@@ -72,6 +82,7 @@
   </div>
 
   <nav class="bottom-bar" aria-label="Hauptnavigation">
+    <span class="bottom-indicator" id="bottom-indicator" aria-hidden="true"></span>
     <button class="bottom-tab active" id="tab-recipes" type="button" aria-label="Rezepte" title="Rezepte">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/><path d="M3.5 4v16"/><path d="M1.75 4v3.5a1.75 1.75 0 0 0 3.5 0V4"/><path d="M20.5 4v16"/><path d="M20.5 4c-1.6 2.2-1.6 5.3 0 7.5"/></svg>
     </button>
@@ -87,7 +98,7 @@
     <p>Gutapp – leckere hausgemachte Rezepte 🥘</p>
   </footer>
 
-  <script src="recipes.js?v=9"></script>
-  <script src="app.js?v=9"></script>
+  <script src="recipes.js?v=10"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>
