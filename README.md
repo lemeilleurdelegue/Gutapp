@@ -1,4 +1,4 @@
-# Gourmet 🍳
+# Gutapp 🍳
 
 Une application web de recettes de cuisine, simple et sans dépendance.
 

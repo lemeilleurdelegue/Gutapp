@@ -19,6 +19,7 @@
   const modalContent = document.getElementById("modal-content");
   const modalClose = document.getElementById("modal-close");
   const navLinks = document.querySelectorAll(".nav-link");
+  const tabRecipes = document.getElementById("tab-recipes");
 
   function loadFavorites() {
     try {
@@ -175,6 +176,16 @@
   });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !modal.hidden) closeModal();
+  });
+
+  tabRecipes.addEventListener("click", () => {
+    state.view = "all";
+    state.category = "Tout";
+    state.query = "";
+    search.value = "";
+    searchClear.hidden = true;
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   render();

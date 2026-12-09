@@ -3,9 +3,9 @@
   --card: #ffffff;
   --text: #2d2a26;
   --muted: #8a8378;
-  --accent: #e05c3a;
-  --accent-dark: #c74a2b;
-  --accent-soft: #fdeee9;
+  --accent: #22c55e;
+  --accent-dark: #15803d;
+  --accent-soft: #e3f9ec;
   --border: #ece6dc;
   --radius: 16px;
   --shadow: 0 2px 12px rgba(45, 42, 38, 0.08);
@@ -28,6 +28,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  padding-bottom: 92px;
 }
 
 /* Header */
@@ -388,6 +389,46 @@ body {
   font-size: 0.78rem;
   font-weight: 600;
   margin: 2px 4px 2px 0;
+}
+
+/* Bottom bar */
+.bottom-bar {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: 0 6px 24px rgba(45, 42, 38, 0.18);
+  padding: 6px;
+  z-index: 40;
+  display: flex;
+  gap: 4px;
+}
+
+.bottom-tab {
+  border: none;
+  background: transparent;
+  padding: 10px 26px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.bottom-tab:hover {
+  color: var(--accent);
+}
+
+.bottom-tab.active {
+  background: var(--accent);
+  color: #fff;
 }
 
 /* Footer */
