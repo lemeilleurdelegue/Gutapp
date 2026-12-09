@@ -295,8 +295,8 @@ body:not([data-page="recipes"]) .nav {
 /* Grid */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 12px;
 }
 
 .card {
@@ -307,7 +307,8 @@ body:not([data-page="recipes"]) .nav {
   cursor: pointer;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: stretch;
 }
 
 .card:hover {
@@ -317,7 +318,9 @@ body:not([data-page="recipes"]) .nav {
 
 .card-media {
   position: relative;
-  height: 140px;
+  flex: 0 0 132px;
+  min-height: 118px;
+  height: auto;
   background: linear-gradient(135deg, var(--accent-soft), #fff7ef);
 }
 
@@ -330,9 +333,9 @@ body:not([data-page="recipes"]) .nav {
 
 .card-media .card-emoji {
   display: none;
-  font-size: 3.4rem;
+  font-size: 2.6rem;
   text-align: center;
-  padding: 52px 0 0;
+  padding: 38px 0 0;
 }
 
 .card-media.no-img img,
@@ -356,43 +359,54 @@ body:not([data-page="recipes"]) .nav {
 }
 
 .card-body {
-  padding: 16px 18px 18px;
+  padding: 12px 14px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
   flex: 1;
+  min-width: 0;
 }
 
-.card-category {
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
 }
 
 .card-title {
-  font-size: 1.12rem;
+  font-size: 1rem;
   font-weight: 700;
+  flex: 1;
+  min-width: 0;
 }
 
 .card-desc {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.84rem;
+  line-height: 1.4;
   flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .card-meta {
   display: flex;
-  gap: 14px;
+  align-items: center;
+  gap: 12px;
   color: var(--muted);
-  font-size: 0.85rem;
-  padding-top: 8px;
-  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  margin-top: auto;
+}
+
+.card-stars {
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-size: 0.9rem;
 }
 
 .fav-btn {
-  margin-left: auto;
   border: none;
   background: transparent;
   font-size: 1.1rem;
@@ -710,5 +724,14 @@ body:not([data-page="recipes"]) .nav {
 
   .nutrition-summary {
     grid-template-columns: 1fr;
+  }
+
+  .card-media {
+    flex-basis: 110px;
+    min-height: 104px;
+  }
+
+  .card-title {
+    font-size: 0.95rem;
   }
 }

@@ -106,21 +106,27 @@
     return `<div class="card-media no-img${cls}"><div class="card-emoji">${recipe.emoji}</div></div>`;
   }
 
+  function difficultyStars(recipe) {
+    const level = recipe.ingredients.length <= 7 ? 1 : recipe.ingredients.length <= 11 ? 2 : 3;
+    return "★".repeat(level) + "☆".repeat(3 - level);
+  }
+
   function cardHTML(recipe) {
     const isFav = favorites.has(recipe.id);
     return `
       ${mediaHTML(recipe, false)}
       <div class="card-body">
-        <span class="card-category">${recipe.category}</span>
-        <h3 class="card-title">${recipe.title}</h3>
-        <p class="card-desc">${recipe.description}</p>
-        <div class="card-meta">
-          <span>${recipe.time} Min</span>
-          <span>${recipe.kcal} kcal</span>
+        <div class="card-head">
+          <h3 class="card-title">${recipe.title}</h3>
           <button class="fav-btn ${isFav ? "on" : ""}" data-id="${recipe.id}"
             aria-label="${isFav ? "Aus Favoriten entfernen" : "Zu Favoriten hinzufügen"}">
             ${isFav ? "❤️" : "🤍"}
           </button>
+        </div>
+        <p class="card-desc">${recipe.description}</p>
+        <div class="card-meta">
+          <span>${recipe.time} Min</span>
+          <span class="card-stars" title="${recipe.difficulty}">${difficultyStars(recipe)}</span>
         </div>
       </div>`;
   }
