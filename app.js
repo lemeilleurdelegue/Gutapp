@@ -35,6 +35,10 @@
   const bottomIndicator = document.getElementById("bottom-indicator");
   const sortSelect = document.getElementById("sort");
   const authArea = document.getElementById("auth-area");
+  const drawer = document.getElementById("drawer");
+  const drawerBackdrop = document.getElementById("drawer-backdrop");
+  const drawerContent = document.getElementById("drawer-content");
+  const drawerClose = document.getElementById("drawer-close");
 
   function loadFavorites() {
     try {
@@ -50,6 +54,8 @@
 
   let favorites = loadFavorites();
 
+  const ACCT_KEY = "gutapp-accounts";
+
   function loadUser() {
     try {
       return JSON.parse(localStorage.getItem(USER_KEY) || "null");
@@ -63,95 +69,230 @@
     else localStorage.removeItem(USER_KEY);
   }
 
+  function getAccounts() {
+    try {
+      return JSON.parse(localStorage.getItem(ACCT_KEY) || "{}");
+    } catch {
+      return {};
+    }
+  }
+
+  function saveAccounts(accounts) {
+    localStorage.setItem(ACCT_KEY, JSON.stringify(accounts));
+  }
+
   let user = loadUser();
+
+  async function hashPassword(text) {
+    const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(bytes)].map((b) => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  function avatarColor(seed) {
+    let sum = 0;
+    for (const ch of seed) sum = (sum * 31 + ch.charCodeAt(0)) % 360;
+    return `hsl(${sum}, 55%, 42%)`;
+  }
+
+  function avatarHTML(u, size) {
+    if (u.photo) {
+      return `<img class="auth-avatar" style="width:${size}px;height:${size}px" src="${u.photo}" alt="">`;
+    }
+    const initial = (u.name || "G")[0].toUpperCase();
+    return `<span class="auth-avatar auth-initial" style="width:${size}px;height:${size}px;background:${avatarColor(u.email || u.name || "g")}">${initial}</span>`;
+  }
 
   function renderAuth() {
     if (user) {
-      const avatar = user.picture
-        ? `<img class="auth-avatar" src="${user.picture}" alt="" onerror="this.outerHTML='<span class=\"auth-avatar auth-initial\">${(user.name || "G")[0].toUpperCase()}</span>'">`
-        : `<span class="auth-avatar auth-initial">${(user.name || "G")[0].toUpperCase()}</span>`;
-      authArea.innerHTML = `
-        <div class="auth-user" id="auth-user">
-          ${avatar}
-          <span class="auth-name">${user.name}</span>
-        </div>
-        <button class="auth-logout" id="auth-logout">Abmelden</button>`;
-      document.getElementById("auth-logout").addEventListener("click", () => {
-        user = null;
-        saveUser(null);
-        renderAuth();
-      });
+      authArea.innerHTML = `<button class="auth-icon-btn" id="auth-open" aria-label="Profil">${avatarHTML(user, 36)}</button>`;
     } else {
-      authArea.innerHTML = `<button class="auth-btn" id="auth-login">Anmelden</button>`;
-      document.getElementById("auth-login").addEventListener("click", openLoginModal);
+      authArea.innerHTML = `<button class="auth-icon-btn" id="auth-open" aria-label="Anmelden">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#a89f92" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+      </button>`;
     }
+    document.getElementById("auth-open").addEventListener("click", () => {
+      if (user) renderProfileDrawer();
+      else renderLoginDrawer();
+    });
+  }
+
+  function openDrawer(html) {
+    drawerContent.innerHTML = html;
+    drawer.classList.add("open");
+    drawerBackdrop.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDrawer() {
+    drawer.classList.remove("open");
+    drawerBackdrop.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  function showAuthError(message) {
+    const el = document.getElementById("auth-error");
+    if (el) {
+      el.textContent = message;
+      el.hidden = false;
+    }
+  }
+
+  function googleButtonHTML() {
+    return GOOGLE_CLIENT_ID ? `<p class="auth-switch">oder</p><div class="login-google" id="google-slot"></div>` : "";
+  }
+
+  function mountGoogleButton() {
+    if (!GOOGLE_CLIENT_ID) return;
+    const s = document.createElement("script");
+    s.src = "https://accounts.google.com/gsi/client";
+    s.async = true;
+    s.onload = () => {
+      window.google.accounts.id.initialize({
+        client_id: GOOGLE_CLIENT_ID,
+        callback: (resp) => {
+          const payload = JSON.parse(
+            atob(resp.credential.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))
+          );
+          setUser({ email: payload.email, name: payload.name || payload.email, photo: payload.picture, provider: "google" });
+        },
+      });
+      window.google.accounts.id.renderButton(document.getElementById("google-slot"), {
+        theme: "outline",
+        size: "large",
+        text: "signin_with",
+        shape: "pill",
+        locale: "de",
+      });
+    };
+    document.head.appendChild(s);
+  }
+
+  function renderLoginDrawer() {
+    openDrawer(`
+      <h2 class="drawer-title">Anmelden</h2>
+      <p class="login-hint">Mit E-Mail und Passwort anmelden.</p>
+      <form id="form-login" class="login-form">
+        <input id="login-email" type="email" placeholder="E-Mail" autocomplete="email" required />
+        <input id="login-pass" type="password" placeholder="Passwort" autocomplete="current-password" required />
+        <button type="submit" class="login-submit">Anmelden</button>
+      </form>
+      <p class="auth-error" id="auth-error" hidden></p>
+      <p class="auth-switch">Noch kein Konto? <a href="#" id="to-register">Konto erstellen</a></p>
+      ${googleButtonHTML()}
+    `);
+    document.getElementById("to-register").addEventListener("click", (e) => {
+      e.preventDefault();
+      renderRegisterDrawer();
+    });
+    document.getElementById("form-login").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = document.getElementById("login-email").value.trim().toLowerCase();
+      const pass = document.getElementById("login-pass").value;
+      const account = getAccounts()[email];
+      if (!account || (await hashPassword(pass)) !== account.passHash) {
+        showAuthError("E-Mail oder Passwort falsch.");
+        return;
+      }
+      setUser({ email, name: account.name, photo: account.photo || null, provider: "konto" });
+    });
+    mountGoogleButton();
+  }
+
+  function renderRegisterDrawer() {
+    openDrawer(`
+      <h2 class="drawer-title">Konto erstellen</h2>
+      <p class="login-hint">Kostenloses Konto mit E-Mail und Passwort.</p>
+      <form id="form-register" class="login-form">
+        <input id="reg-name" type="text" placeholder="Dein Name" maxlength="40" required />
+        <input id="reg-email" type="email" placeholder="E-Mail" autocomplete="email" required />
+        <input id="reg-pass" type="password" placeholder="Passwort (min. 4 Zeichen)" minlength="4" required />
+        <button type="submit" class="login-submit">Konto erstellen</button>
+      </form>
+      <p class="auth-error" id="auth-error" hidden></p>
+      <p class="auth-switch">Schon ein Konto? <a href="#" id="to-login">Anmelden</a></p>
+    `);
+    document.getElementById("to-login").addEventListener("click", (e) => {
+      e.preventDefault();
+      renderLoginDrawer();
+    });
+    document.getElementById("form-register").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const name = document.getElementById("reg-name").value.trim() || "Gast";
+      const email = document.getElementById("reg-email").value.trim().toLowerCase();
+      const pass = document.getElementById("reg-pass").value;
+      const accounts = getAccounts();
+      if (accounts[email]) {
+        showAuthError("F\u00fcr diese E-Mail gibt es schon ein Konto.");
+        return;
+      }
+      accounts[email] = { name, passHash: await hashPassword(pass), photo: null };
+      saveAccounts(accounts);
+      setUser({ email, name, photo: null, provider: "konto" });
+    });
+  }
+
+  function renderProfileDrawer() {
+    let pendingPhoto = null;
+    openDrawer(`
+      <h2 class="drawer-title">Dein Profil</h2>
+      <div class="profile-head" id="profile-head">${avatarHTML(user, 72)}</div>
+      <p class="profile-email">${user.email || "Lokales Profil"}</p>
+      <form id="form-profile" class="login-form">
+        <label class="photo-label">
+          <input id="prof-photo" type="file" accept="image/*" hidden />
+          <span class="photo-btn">Foto \u00e4ndern</span>
+        </label>
+        <input id="prof-name" type="text" value="${user.name}" maxlength="40" required />
+        <button type="submit" class="login-submit">Speichern</button>
+      </form>
+      <button id="drawer-logout" class="logout-full">Abmelden</button>
+    `);
+    document.getElementById("prof-photo").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          const scale = Math.min(1, 128 / Math.max(img.width, img.height));
+          canvas.width = Math.max(1, Math.round(img.width * scale));
+          canvas.height = Math.max(1, Math.round(img.height * scale));
+          canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+          pendingPhoto = canvas.toDataURL("image/jpeg", 0.85);
+          document.getElementById("profile-head").innerHTML = `<img class="auth-avatar" style="width:72px;height:72px" src="${pendingPhoto}" alt="">`;
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+    document.getElementById("form-profile").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("prof-name").value.trim() || user.name;
+      const photo = pendingPhoto !== null ? pendingPhoto : user.photo;
+      if (user.email) {
+        const accounts = getAccounts();
+        if (accounts[user.email]) {
+          accounts[user.email].name = name;
+          accounts[user.email].photo = photo;
+          saveAccounts(accounts);
+        }
+      }
+      setUser({ email: user.email, name, photo, provider: user.provider });
+    });
+    document.getElementById("drawer-logout").addEventListener("click", () => {
+      user = null;
+      saveUser(null);
+      renderAuth();
+      closeDrawer();
+    });
   }
 
   function setUser(u) {
     user = u;
     saveUser(u);
-    closeModal();
+    closeDrawer();
     renderAuth();
-  }
-
-  function openLoginModal() {
-    if (GOOGLE_CLIENT_ID) {
-      modalContent.innerHTML = `
-        <h2>Anmelden</h2>
-        <p class="login-hint">Melde dich mit deinem Google-Konto an.</p>
-        <div id="google-btn" class="login-google"></div>`;
-      modal.hidden = false;
-      document.body.style.overflow = "hidden";
-      const s = document.createElement("script");
-      s.src = "https://accounts.google.com/gsi/client";
-      s.async = true;
-      s.onload = () => {
-        window.google.accounts.id.initialize({
-          client_id: GOOGLE_CLIENT_ID,
-          callback: (resp) => {
-            const payload = JSON.parse(
-              atob(resp.credential.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))
-            );
-            setUser({ name: payload.name || payload.email, email: payload.email, picture: payload.picture, provider: "google" });
-          },
-        });
-        window.google.accounts.id.renderButton(document.getElementById("google-btn"), {
-          theme: "outline",
-          size: "large",
-          text: "signin_with",
-          shape: "pill",
-          locale: "de",
-        });
-      };
-      document.head.appendChild(s);
-    } else {
-      modalContent.innerHTML = `
-        <h2>Anmelden</h2>
-        <p class="login-hint">Gib deinen Namen ein, um dich anzumelden.</p>
-        <form id="login-form" class="login-form">
-          <input id="login-name" type="text" placeholder="Dein Name" maxlength="40" required />
-          <button type="submit" class="login-submit">Anmelden</button>
-        </form>`;
-      modal.hidden = false;
-      document.body.style.overflow = "hidden";
-      document.getElementById("login-form").addEventListener("submit", (e) => {
-        e.preventDefault();
-        const name = document.getElementById("login-name").value.trim() || "Gast";
-        setUser({ name, provider: "lokal" });
-      });
-      document.getElementById("login-name").focus();
-    }
-  }
-
-  function toggleFavorite(id, event) {
-    event.stopPropagation();
-    if (favorites.has(id)) {
-      favorites.delete(id);
-    } else {
-      favorites.add(id);
-    }
-    saveFavorites(favorites);
-    render();
   }
 
   function visibleRecipes() {
@@ -440,8 +581,13 @@
     if (event.target === modal) closeModal();
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !modal.hidden) closeModal();
+    if (event.key !== "Escape") return;
+    if (!modal.hidden) closeModal();
+    if (drawer.classList.contains("open")) closeDrawer();
   });
+
+  drawerClose.addEventListener("click", closeDrawer);
+  drawerBackdrop.addEventListener("click", closeDrawer);
 
   render();
   renderAuth();
