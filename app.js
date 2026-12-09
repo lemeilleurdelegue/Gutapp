@@ -13,6 +13,7 @@
   const empty = document.getElementById("empty");
   const filters = document.getElementById("filters");
   const search = document.getElementById("search");
+  const searchClear = document.getElementById("search-clear");
   const favCount = document.getElementById("fav-count");
   const modal = document.getElementById("modal");
   const modalContent = document.getElementById("modal-content");
@@ -140,14 +141,22 @@
 
   function applySearch() {
     state.query = search.value.trim().toLowerCase();
+    searchClear.hidden = search.value.length === 0;
     render();
   }
 
+  function clearSearch() {
+    search.value = "";
+    state.query = "";
+    searchClear.hidden = true;
+    render();
+    search.focus();
+  }
+
+  searchClear.addEventListener("click", clearSearch);
   search.addEventListener("input", applySearch);
   search.addEventListener("search", applySearch);
   search.addEventListener("change", applySearch);
-  search.addEventListener("keyup", applySearch);
-  search.addEventListener("blur", applySearch);
   document.addEventListener("search", applySearch, true);
 
   navLinks.forEach((link) => {
@@ -168,4 +177,5 @@
   });
 
   render();
+  searchClear.hidden = true;
 })();
