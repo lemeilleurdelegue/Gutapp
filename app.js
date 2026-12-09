@@ -55,6 +55,7 @@
   function visibleRecipes() {
     return RECIPES.filter((recipe) => {
       if (state.view === "favorites" && !favorites.has(recipe.id)) return false;
+      if (state.view === "deutsch" && !recipe.tags.includes("Deutsch")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -74,6 +75,8 @@
         link.classList.toggle("active", state.view === "all" && state.category === "Alle");
       } else if (link.dataset.view === "favorites") {
         link.classList.toggle("active", state.view === "favorites");
+      } else if (link.dataset.view === "deutsch") {
+        link.classList.toggle("active", state.view === "deutsch");
       }
     });
   }

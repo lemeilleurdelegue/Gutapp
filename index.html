@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 <body>
   <header class="header">
@@ -18,6 +18,7 @@
         <button class="nav-link" data-category="Vorspeisen">Vorspeisen</button>
         <button class="nav-link" data-category="Hauptgerichte">Hauptgerichte</button>
         <button class="nav-link" data-category="Desserts">Desserts</button>
+        <button class="nav-link" data-view="deutsch">Deutsche Spezialitäten</button>
         <button class="nav-link" data-view="favorites">
           Favoriten <span id="fav-count" class="badge">0</span>
         </button>
@@ -63,17 +64,14 @@
   </div>
 
   <nav class="bottom-bar" aria-label="Hauptnavigation">
-    <button class="bottom-tab" id="tab-home" type="button">
+    <button class="bottom-tab" id="tab-home" type="button" aria-label="Start" title="Start">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-      <span>Start</span>
     </button>
-    <button class="bottom-tab active" id="tab-recipes" type="button">
+    <button class="bottom-tab active" id="tab-recipes" type="button" aria-label="Rezepte" title="Rezepte">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/><path d="M3.5 4v16"/><path d="M1.75 4v3.5a1.75 1.75 0 0 0 3.5 0V4"/><path d="M20.5 4v16"/><path d="M20.5 4c-1.6 2.2-1.6 5.3 0 7.5"/></svg>
-      <span>Rezepte</span>
     </button>
-    <button class="bottom-tab" id="tab-nutrition" type="button">
+    <button class="bottom-tab" id="tab-nutrition" type="button" aria-label="Ernährung" title="Ernährung">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
-      <span>Ernährung</span>
     </button>
   </nav>
 
@@ -81,7 +79,7 @@
     <p>Gutapp – leckere hausgemachte Rezepte 🥘</p>
   </footer>
 
-  <script src="recipes.js?v=7"></script>
-  <script src="app.js?v=7"></script>
+  <script src="recipes.js?v=8"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
