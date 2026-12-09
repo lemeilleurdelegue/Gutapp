@@ -1,67 +1,80 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gutapp — Recettes de cuisine</title>
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <title>Gutapp – Rezepte</title>
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <header class="header">
     <div class="header-inner">
       <div class="brand">
-        <span class="brand-logo">🍳</span>
+        <span class="brand-logo">🌿</span>
         <span class="brand-name">Gutapp</span>
       </div>
       <nav class="nav">
-        <button class="nav-link active" data-view="all">Toutes les recettes</button>
+        <button class="nav-link active" data-view="all">Alle Rezepte</button>
+        <button class="nav-link" data-category="Vorspeisen">Vorspeisen</button>
+        <button class="nav-link" data-category="Hauptgerichte">Hauptgerichte</button>
+        <button class="nav-link" data-category="Desserts">Desserts</button>
         <button class="nav-link" data-view="favorites">
-          Favoris <span id="fav-count" class="badge">0</span>
+          Favoriten <span id="fav-count" class="badge">0</span>
         </button>
       </nav>
     </div>
   </header>
 
   <main class="main">
-    <section class="hero">
-      <h1>Que voulez-vous cuisiner aujourd'hui&nbsp;?</h1>
-      <div class="search-wrap">
-        <span class="search-icon">🔍</span>
-        <input
-          id="search"
-          type="search"
-          placeholder="Rechercher une recette, un ingrédient..."
-          autocomplete="off"
-        />
-        <button id="search-clear" class="search-clear" type="button" aria-label="Effacer la recherche" hidden>✕</button>
-      </div>
+    <section id="page-recipes">
+      <section class="hero">
+        <h1>Was kochen wir heute?</h1>
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input
+            id="search"
+            type="search"
+            placeholder="Rezept oder Zutat suchen..."
+            autocomplete="off"
+          />
+          <button id="search-clear" class="search-clear" type="button" aria-label="Suche löschen" hidden>✕</button>
+        </div>
+      </section>
+
+      <section class="filters" id="filters" aria-label="Nach Kategorie filtern"></section>
+
+      <section class="grid" id="grid" aria-live="polite"></section>
+
+      <p class="empty" id="empty" hidden>
+        Kein Rezept gefunden. Versuche ein anderes Stichwort. 🥕
+      </p>
     </section>
 
-    <section class="filters" id="filters" aria-label="Filtres par catégorie"></section>
-
-    <section class="grid" id="grid" aria-live="polite"></section>
-
-    <p class="empty" id="empty" hidden>
-      Aucune recette trouvée. Essayez un autre mot-clé. 🥕
-    </p>
+    <section id="page-nutrition" hidden>
+      <h2 class="page-title">🥗 Ernährung</h2>
+      <p class="page-subtitle">Kalorien pro Portion – Schätzwerte, sortiert von hoch nach niedrig.</p>
+      <div class="nutrition-list" id="nutrition-list"></div>
+    </section>
   </main>
 
   <div class="modal-backdrop" id="modal" hidden>
     <article class="modal" role="dialog" aria-modal="true">
-      <button class="modal-close" id="modal-close" aria-label="Fermer">✕</button>
+      <button class="modal-close" id="modal-close" aria-label="Schließen">✕</button>
       <div id="modal-content"></div>
     </article>
   </div>
 
-  <nav class="bottom-bar" aria-label="Navigation principale">
-    <button class="bottom-tab active" id="tab-recipes" type="button">🍽️ Recettes</button>
+  <nav class="bottom-bar" aria-label="Hauptnavigation">
+    <button class="bottom-tab" id="tab-home" type="button">🏠 Start</button>
+    <button class="bottom-tab active" id="tab-recipes" type="button">🍽️ Rezepte</button>
+    <button class="bottom-tab" id="tab-nutrition" type="button">🥗 Ernährung</button>
   </nav>
 
   <footer class="footer">
-    <p>Gutapp — délicieuses recettes faites maison 🥘</p>
+    <p>Gutapp – leckere hausgemachte Rezepte 🥘</p>
   </footer>
 
-  <script src="recipes.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <script src="recipes.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
