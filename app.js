@@ -4,7 +4,7 @@
   const FAV_KEY = "gutapp-favoriten";
 
   const state = {
-    page: "recipes",
+    page: "home",
     view: "all",
     category: "Alle",
     query: "",
@@ -19,9 +19,13 @@
   const modalContent = document.getElementById("modal-content");
   const modalClose = document.getElementById("modal-close");
   const navLinks = document.querySelectorAll(".nav-link");
+  const pageHome = document.getElementById("page-home");
   const pageRecipes = document.getElementById("page-recipes");
   const pageNutrition = document.getElementById("page-nutrition");
   const nutritionList = document.getElementById("nutrition-list");
+  const greeting = document.getElementById("greeting");
+  const homeStats = document.getElementById("home-stats");
+  const homeTiles = document.getElementById("home-tiles");
   const tabHome = document.getElementById("tab-home");
   const tabRecipes = document.getElementById("tab-recipes");
   const tabNutrition = document.getElementById("tab-nutrition");
@@ -152,12 +156,44 @@
     });
   }
 
+  function renderHome() {
+    const hour = new Date().getHours();
+    greeting.textContent = hour < 11 ? "Guten Morgen!" : hour < 18 ? "Guten Tag!" : "Guten Abend!";
+    const deutschCount = RECIPES.filter((r) => r.tags.includes("Deutsch")).length;
+    const stats = [
+      { value: RECIPES.length, label: "Rezepte" },
+      { value: deutschCount, label: "Spezialitäten" },
+      { value: favorites.size, label: "Favoriten" },
+      { value: 0, label: "Geplant" },
+    ];
+    homeStats.innerHTML = stats
+      .map((s) => `<div class="stat-card"><span class="stat-value">${s.value}</span><span class="stat-label">${s.label}</span></div>`)
+      .join("");
+    homeTiles.innerHTML = RECIPES.slice(0, 8)
+      .map(
+        (recipe) => `
+        <div class="home-tile" data-id="${recipe.id}">
+          <img src="${recipe.image}" alt="${recipe.title}" loading="lazy"
+            onerror="this.style.display='none'" />
+          <span>${recipe.title}</span>
+        </div>`
+      )
+      .join("");
+    homeTiles.querySelectorAll(".home-tile").forEach((tile) => {
+      tile.addEventListener("click", () => openModal(tile.dataset.id));
+    });
+  }
+
   function setPage(page) {
     state.page = page;
+    pageHome.hidden = page !== "home";
     pageRecipes.hidden = page !== "recipes";
     pageNutrition.hidden = page !== "nutrition";
     bottomTabs.forEach((tab) => tab.classList.remove("active"));
-    if (page === "nutrition") {
+    if (page === "home") {
+      tabHome.classList.add("active");
+      renderHome();
+    } else if (page === "nutrition") {
       tabNutrition.classList.add("active");
       renderNutrition();
     } else {
@@ -170,6 +206,7 @@
     favCount.hidden = favorites.size === 0;
     syncNavLinks();
     renderGrid();
+    if (state.page === "home") renderHome();
   }
 
   function openModal(id) {
@@ -226,7 +263,7 @@
         state.category = link.dataset.category;
       } else {
         state.view = link.dataset.view;
-        if (state.view === "all") state.category = "Alle";
+        state.category = "Alle";
       }
       if (state.page !== "recipes") setPage("recipes");
       render();
@@ -234,18 +271,13 @@
   });
 
   tabHome.addEventListener("click", () => {
-    setPage("recipes");
-    state.view = "all";
-    state.category = "Alle";
-    state.query = "";
-    search.value = "";
-    searchClear.hidden = true;
-    render();
+    setPage("home");
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   tabRecipes.addEventListener("click", () => {
     setPage("recipes");
+    render();
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
@@ -263,5 +295,6 @@
   });
 
   render();
+  setPage("home");
   searchClear.hidden = true;
 })();
