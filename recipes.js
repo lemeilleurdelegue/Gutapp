@@ -1524,7 +1524,7 @@ const RECIPES = [
     difficulty: "Leicht",
     servings: 4,
     kcal: 350,
-    description: "Der bayerische Brotzeitsupershit: cremiger Camembert-Aufstrich mit Paprika und Zwiebeln.",
+    description: "Der bayerische Brotzeitklassiker: cremiger Camembert-Aufstrich mit Paprika und Zwiebeln.",
     ingredients: [
       "250 g reifer Weichkäse (Camembert)",
       "100 g Butter, weich",
