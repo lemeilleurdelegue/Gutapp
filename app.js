@@ -2,6 +2,8 @@
   "use strict";
 
   const FAV_KEY = "gutapp-favoriten";
+  const USER_KEY = "gutapp-user";
+  const GOOGLE_CLIENT_ID = "";
 
   const state = {
     page: "home",
@@ -32,6 +34,7 @@
   const bottomTabs = [tabHome, tabRecipes, tabNutrition];
   const bottomIndicator = document.getElementById("bottom-indicator");
   const sortSelect = document.getElementById("sort");
+  const authArea = document.getElementById("auth-area");
 
   function loadFavorites() {
     try {
@@ -46,6 +49,99 @@
   }
 
   let favorites = loadFavorites();
+
+  function loadUser() {
+    try {
+      return JSON.parse(localStorage.getItem(USER_KEY) || "null");
+    } catch {
+      return null;
+    }
+  }
+
+  function saveUser(u) {
+    if (u) localStorage.setItem(USER_KEY, JSON.stringify(u));
+    else localStorage.removeItem(USER_KEY);
+  }
+
+  let user = loadUser();
+
+  function renderAuth() {
+    if (user) {
+      const avatar = user.picture
+        ? `<img class="auth-avatar" src="${user.picture}" alt="" onerror="this.outerHTML='<span class=\"auth-avatar auth-initial\">${(user.name || "G")[0].toUpperCase()}</span>'">`
+        : `<span class="auth-avatar auth-initial">${(user.name || "G")[0].toUpperCase()}</span>`;
+      authArea.innerHTML = `
+        <div class="auth-user" id="auth-user">
+          ${avatar}
+          <span class="auth-name">${user.name}</span>
+        </div>
+        <button class="auth-logout" id="auth-logout">Abmelden</button>`;
+      document.getElementById("auth-logout").addEventListener("click", () => {
+        user = null;
+        saveUser(null);
+        renderAuth();
+      });
+    } else {
+      authArea.innerHTML = `<button class="auth-btn" id="auth-login">Anmelden</button>`;
+      document.getElementById("auth-login").addEventListener("click", openLoginModal);
+    }
+  }
+
+  function setUser(u) {
+    user = u;
+    saveUser(u);
+    closeModal();
+    renderAuth();
+  }
+
+  function openLoginModal() {
+    if (GOOGLE_CLIENT_ID) {
+      modalContent.innerHTML = `
+        <h2>Anmelden</h2>
+        <p class="login-hint">Melde dich mit deinem Google-Konto an.</p>
+        <div id="google-btn" class="login-google"></div>`;
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+      const s = document.createElement("script");
+      s.src = "https://accounts.google.com/gsi/client";
+      s.async = true;
+      s.onload = () => {
+        window.google.accounts.id.initialize({
+          client_id: GOOGLE_CLIENT_ID,
+          callback: (resp) => {
+            const payload = JSON.parse(
+              atob(resp.credential.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))
+            );
+            setUser({ name: payload.name || payload.email, email: payload.email, picture: payload.picture, provider: "google" });
+          },
+        });
+        window.google.accounts.id.renderButton(document.getElementById("google-btn"), {
+          theme: "outline",
+          size: "large",
+          text: "signin_with",
+          shape: "pill",
+          locale: "de",
+        });
+      };
+      document.head.appendChild(s);
+    } else {
+      modalContent.innerHTML = `
+        <h2>Anmelden</h2>
+        <p class="login-hint">Gib deinen Namen ein, um dich anzumelden.</p>
+        <form id="login-form" class="login-form">
+          <input id="login-name" type="text" placeholder="Dein Name" maxlength="40" required />
+          <button type="submit" class="login-submit">Anmelden</button>
+        </form>`;
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+      document.getElementById("login-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("login-name").value.trim() || "Gast";
+        setUser({ name, provider: "lokal" });
+      });
+      document.getElementById("login-name").focus();
+    }
+  }
 
   function toggleFavorite(id, event) {
     event.stopPropagation();
@@ -348,6 +444,7 @@
   });
 
   render();
+  renderAuth();
   setPage("home");
   searchClear.hidden = true;
 })();

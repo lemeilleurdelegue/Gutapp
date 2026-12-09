@@ -117,6 +117,134 @@ body:not([data-page="recipes"]) .nav {
   background: var(--accent-soft);
 }
 
+/* Auth */
+.auth-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav {
+  margin-left: auto;
+}
+
+.auth-btn {
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.auth-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.auth-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.auth-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--accent);
+}
+
+.auth-initial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.auth-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 130px;
+}
+
+.auth-logout {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.auth-logout:hover {
+  border-color: #d9534f;
+  color: #d9534f;
+}
+
+.login-hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 6px 0 18px;
+}
+
+.login-google {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-form input {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.login-submit {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.login-submit:hover {
+  background: var(--accent-dark);
+}
+
 /* Main */
 .main {
   max-width: 1100px;
@@ -718,6 +846,10 @@ body:not([data-page="recipes"]) .nav {
 }
 
 @media (max-width: 520px) {
+  .auth-name {
+    display: none;
+  }
+
   .main {
     padding: 20px 12px 64px;
   }
