@@ -42,6 +42,17 @@
   const drawerBackdrop = document.getElementById("drawer-backdrop");
   const drawerContent = document.getElementById("drawer-content");
   const drawerClose = document.getElementById("drawer-close");
+  const toast = document.getElementById("toast");
+  let toastTimer = null;
+
+  function showToast(message) {
+    toast.textContent = message;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.hidden = true;
+    }, 2800);
+  }
 
   function favKey() {
     return user && user.email ? `${FAV_BASE}:${user.email}` : FAV_BASE;
@@ -179,10 +190,10 @@
     document.head.appendChild(s);
   }
 
-  function renderLoginDrawer() {
+  function renderLoginDrawer(notice) {
     openDrawer(`
       <h2 class="drawer-title">Anmelden</h2>
-      <p class="login-hint">Mit E-Mail und Passwort anmelden.</p>
+      ${notice ? `<p class="login-notice">${notice}</p>` : `<p class="login-hint">Mit E-Mail und Passwort anmelden.</p>`}
       <form id="form-login" class="login-form">
         <input id="login-email" type="email" placeholder="E-Mail" autocomplete="email" required />
         <input id="login-pass" type="password" placeholder="Passwort" autocomplete="current-password" required />
@@ -386,6 +397,10 @@
 
   function toggleFavorite(id, event) {
     event.stopPropagation();
+    if (!user) {
+      renderLoginDrawer("Melde dich an, um Rezepte als Favorit zu speichern.");
+      return;
+    }
     if (favorites.has(id)) favorites.delete(id);
     else favorites.add(id);
     saveFavorites(favorites);
@@ -470,7 +485,13 @@
       .join("");
     const favStat = homeStats.querySelector('[data-action="favorites"]');
     if (favStat) {
-      favStat.addEventListener("click", () => setPage("favorites"));
+      favStat.addEventListener("click", () => {
+        if (favorites.size === 0) {
+          showToast("Tippe auf das Herzchen bei einem Rezept, um Favoriten zu sammeln!");
+          return;
+        }
+        setPage("favorites");
+      });
     }
     homeTiles.innerHTML = RECIPES.slice(0, 8).map(tileHTML).join("");
     wireTiles(homeTiles);
