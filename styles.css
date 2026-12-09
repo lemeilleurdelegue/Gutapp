@@ -54,31 +54,43 @@ body {
 .brand {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 1.1rem;
-  font-weight: 700;
 }
 
-.brand-name {
-  color: var(--accent);
+.brand-logo-img {
+  height: 40px;
+  width: auto;
+  display: block;
 }
 
 .nav {
   display: flex;
   gap: 6px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  max-width: 100%;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.nav::-webkit-scrollbar {
+  display: none;
+}
+
+body:not([data-page="recipes"]) .nav {
+  display: none;
 }
 
 .nav-link {
   border: 1px solid var(--border);
   background: transparent;
   color: var(--text);
-  padding: 5px 12px;
+  padding: 4px 10px;
   border-radius: 999px;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   cursor: pointer;
   transition: all 0.15s ease;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-link:hover {
@@ -115,15 +127,15 @@ body {
 }
 
 .hero h1 {
-  font-size: clamp(1.5rem, 4vw, 2.2rem);
-  margin-bottom: 20px;
+  font-size: clamp(1.25rem, 3.5vw, 1.7rem);
+  margin-bottom: 14px;
   text-align: center;
 }
 
 .search-wrap {
   position: relative;
   max-width: 560px;
-  margin: 0 auto 28px;
+  margin: 0 auto 14px;
 }
 
 .search-icon {
@@ -136,7 +148,7 @@ body {
 
 #search {
   width: 100%;
-  padding: 14px 52px 14px 44px;
+  padding: 11px 48px 11px 40px;
   border: 1px solid var(--border);
   border-radius: 999px;
   font-size: 1rem;
@@ -159,11 +171,11 @@ body {
 
 .search-clear {
   position: absolute;
-  right: 10px;
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
   border: none;
   border-radius: 50%;
   background: var(--accent-soft);
@@ -283,8 +295,8 @@ body {
 /* Grid */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 16px;
 }
 
 .card {
@@ -305,7 +317,7 @@ body {
 
 .card-media {
   position: relative;
-  height: 160px;
+  height: 140px;
   background: linear-gradient(135deg, var(--accent-soft), #fff7ef);
 }
 
@@ -401,8 +413,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  margin: 0 auto 28px;
+  gap: 8px;
+  margin: 0 auto 18px;
 }
 
 .sort-label {
@@ -432,8 +444,8 @@ body {
 }
 
 .grid-section-title {
-  font-size: 1.15rem;
-  margin-bottom: 14px;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
 }
 
 .empty {

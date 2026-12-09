@@ -215,6 +215,7 @@
 
   function setPage(page) {
     state.page = page;
+    document.body.dataset.page = page;
     pageHome.hidden = page !== "home";
     pageRecipes.hidden = page !== "recipes";
     pageNutrition.hidden = page !== "nutrition";
