@@ -1,14 +1,14 @@
-# Gutapp 🍳
+# Gutapp 
 
 Une application web de recettes de cuisine, simple et sans dépendance.
 
 ## Fonctionnalités
 
-- 🔍 Recherche instantanée (titre, description, ingrédients, tags)
-- 🏷️ Filtres par catégorie (Plats, Entrées, Desserts, Boissons)
-- ❤️ Favoris sauvegardés localement (localStorage)
-- 📖 Fiche recette détaillée : ingrédients, étapes, temps, difficulté, portions
-- 📱 Interface responsive (mobile / desktop)
+- Recherche instantanée (titre, description, ingrédients, tags)
+- Filtres par catégorie (Plats, Entrées, Desserts, Boissons)
+- Favoris sauvegardés localement (localStorage)
+- Fiche recette détaillée : ingrédients, étapes, temps, difficulté, portions
+- Interface responsive (mobile / desktop)
 
 ## Lancer l'application
 
