@@ -368,6 +368,14 @@
       </div>`;
   }
 
+  function toggleFavorite(id, event) {
+    event.stopPropagation();
+    if (favorites.has(id)) favorites.delete(id);
+    else favorites.add(id);
+    saveFavorites(favorites);
+    render();
+  }
+
   function makeCard(recipe) {
     const card = document.createElement("article");
     card.className = "card";
@@ -540,7 +548,6 @@
   searchClear.addEventListener("click", clearSearch);
   search.addEventListener("input", applySearch);
   search.addEventListener("search", applySearch);
-  search.addEventListener("change", applySearch);
 
   navLinks.forEach((link) => {
     link.addEventListener("click", () => {

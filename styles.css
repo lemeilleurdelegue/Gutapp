@@ -63,6 +63,7 @@ body {
 }
 
 .nav {
+  margin-left: auto;
   display: flex;
   gap: 6px;
   flex-wrap: nowrap;
@@ -275,35 +276,6 @@ body:not([data-page="recipes"]) .nav {
   font-weight: 600;
 }
 
-.nav {
-  margin-left: auto;
-}
-
-.auth-btn {
-  border: 1px solid var(--accent);
-  background: var(--accent-soft);
-  color: var(--accent-dark);
-  padding: 6px 14px;
-  border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.15s ease;
-}
-
-.auth-btn:hover {
-  background: var(--accent);
-  color: #fff;
-}
-
-.auth-user {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-}
-
 .auth-avatar {
   width: 34px;
   height: 34px;
@@ -321,32 +293,6 @@ body:not([data-page="recipes"]) .nav {
   color: #fff;
   font-weight: 700;
   font-size: 0.95rem;
-}
-
-.auth-name {
-  font-size: 0.85rem;
-  font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 130px;
-}
-
-.auth-logout {
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--muted);
-  padding: 6px 12px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.15s ease;
-}
-
-.auth-logout:hover {
-  border-color: #d9534f;
-  color: #d9534f;
 }
 
 .login-hint {
@@ -437,7 +383,6 @@ body:not([data-page="recipes"]) .nav {
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
   -webkit-appearance: none;
   appearance: none;
-  border-radius: 999px;
 }
 
 #search::-webkit-search-cancel-button,
@@ -617,8 +562,7 @@ body:not([data-page="recipes"]) .nav {
   padding: 38px 0 0;
 }
 
-.card-media.no-img img,
-.card-media.no-img img[onerror] {
+.card-media.no-img img {
   display: none;
 }
 
@@ -788,10 +732,6 @@ body:not([data-page="recipes"]) .nav {
 .modal-close:hover {
   background: var(--accent);
   color: #fff;
-}
-
-.modal-emoji {
-  font-size: 3rem;
 }
 
 .modal h2 {
@@ -997,10 +937,6 @@ body:not([data-page="recipes"]) .nav {
 }
 
 @media (max-width: 520px) {
-  .auth-name {
-    display: none;
-  }
-
   .main {
     padding: 20px 12px 64px;
   }
