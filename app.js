@@ -28,8 +28,9 @@
   const greeting = document.getElementById("greeting");
   const homeStats = document.getElementById("home-stats");
   const homeTiles = document.getElementById("home-tiles");
-  const homeFavSection = document.getElementById("home-fav-section");
-  const homeFavTiles = document.getElementById("home-fav-tiles");
+  const pageFavoriten = document.getElementById("page-favoriten");
+  const favPageTiles = document.getElementById("fav-page-tiles");
+  const favEmpty = document.getElementById("fav-empty");
   const tabHome = document.getElementById("tab-home");
   const tabRecipes = document.getElementById("tab-recipes");
   const tabNutrition = document.getElementById("tab-nutrition");
@@ -469,17 +470,18 @@
       .join("");
     const favStat = homeStats.querySelector('[data-action="favorites"]');
     if (favStat) {
-      favStat.addEventListener("click", () => {
-        if (homeFavSection.hidden) return;
-        homeFavSection.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
+      favStat.addEventListener("click", () => setPage("favorites"));
     }
-    const favList = RECIPES.filter((recipe) => favorites.has(recipe.id));
-    homeFavSection.hidden = favList.length === 0;
-    homeFavTiles.innerHTML = favList.map(tileHTML).join("");
-    wireTiles(homeFavTiles);
     homeTiles.innerHTML = RECIPES.slice(0, 8).map(tileHTML).join("");
     wireTiles(homeTiles);
+  }
+
+  function renderFavoritesPage() {
+    const favList = RECIPES.filter((recipe) => favorites.has(recipe.id));
+    favEmpty.hidden = favList.length > 0;
+    favPageTiles.hidden = favList.length === 0;
+    favPageTiles.innerHTML = favList.map(tileHTML).join("");
+    wireTiles(favPageTiles);
   }
 
   function tileHTML(recipe) {
@@ -503,6 +505,7 @@
     pageHome.hidden = page !== "home";
     pageRecipes.hidden = page !== "recipes";
     pageNutrition.hidden = page !== "nutrition";
+    pageFavoriten.hidden = page !== "favorites";
     bottomTabs.forEach((tab) => tab.classList.remove("active"));
     if (page === "home") {
       tabHome.classList.add("active");
@@ -510,6 +513,8 @@
     } else if (page === "nutrition") {
       tabNutrition.classList.add("active");
       renderNutrition();
+    } else if (page === "favorites") {
+      renderFavoritesPage();
     } else {
       tabRecipes.classList.add("active");
     }
@@ -518,7 +523,10 @@
 
   function moveIndicator() {
     const active = document.querySelector(".bottom-tab.active");
-    if (!active || !bottomIndicator) return;
+    if (!active || !bottomIndicator) {
+      if (bottomIndicator) bottomIndicator.style.width = "0px";
+      return;
+    }
     bottomIndicator.style.left = active.offsetLeft + "px";
     bottomIndicator.style.width = active.offsetWidth + "px";
   }

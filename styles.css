@@ -523,6 +523,34 @@ body {
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
 }
 
+/* Favoriten page */
+.fav-page-tiles {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.fav-empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 48px 0;
+}
+
+.fav-empty-emoji {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.fav-empty-title {
+  font-weight: 700;
+  color: var(--text);
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.fav-empty-text {
+  font-size: 0.95rem;
+}
+
 /* Grid */
 .grid {
   display: grid;
