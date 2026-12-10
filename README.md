@@ -1,6 +1,7 @@
 # Gutapp 
 
 Une application web de recettes de cuisine, simple et sans dépendance.
+Contenu créé en partie avec IA
 
 ## Fonctionnalités
 
