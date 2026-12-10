@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="logo.png?v=2" />
-  <link rel="stylesheet" href="styles.css?v=2.2.6" />
+  <link rel="stylesheet" href="styles.css?v=2.3.0" />
 </head>
 <body>
   <header class="header">
@@ -80,19 +80,40 @@
       </p>
     </section>
 
+    <section id="page-recipe" hidden>
+      <div class="recipe-hero">
+        <div class="recipe-hero-bg" id="recipe-hero-bg"></div>
+        <button class="recipe-back" id="recipe-back" type="button">‹ Zurück</button>
+        <div class="recipe-hero-content">
+          <h1 id="recipe-title"></h1>
+          <p id="recipe-desc"></p>
+          <div class="recipe-meta" id="recipe-meta"></div>
+          <div class="recipe-tags" id="recipe-tags"></div>
+        </div>
+      </div>
+      <div class="recipe-layout">
+        <section class="recipe-card">
+          <h2>Zutaten</h2>
+          <div class="servings-control">
+            <button class="serv-btn" id="serv-minus" type="button" aria-label="Weniger Portionen">−</button>
+            <span class="serv-label"><span id="serv-count">4</span> Portionen</span>
+            <button class="serv-btn" id="serv-plus" type="button" aria-label="Mehr Portionen">+</button>
+          </div>
+          <ul class="ingredient-list" id="recipe-ingredients"></ul>
+        </section>
+        <section class="recipe-card">
+          <h2>Zubereitung</h2>
+          <ol class="step-list" id="recipe-steps"></ol>
+        </section>
+      </div>
+    </section>
+
     <section id="page-nutrition" hidden>
       <h2 class="page-title">🥗 Ernährung</h2>
       <p class="page-subtitle">Kalorien pro Portion – Schätzwerte, sortiert von hoch nach niedrig.</p>
       <div class="nutrition-list" id="nutrition-list"></div>
     </section>
   </main>
-
-  <div class="modal-backdrop" id="modal" hidden>
-    <article class="modal" role="dialog" aria-modal="true">
-      <button class="modal-close" id="modal-close" aria-label="Schließen">✕</button>
-      <div id="modal-content"></div>
-    </article>
-  </div>
 
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
   <aside class="drawer" id="drawer" aria-label="Konto">
@@ -119,7 +140,7 @@
     <p>© 2026 lemeilleurdelegue – Tous droits réservés</p>
   </footer>
 
-  <script src="recipes.js?v=2.2.6"></script>
-  <script src="app.js?v=2.2.6"></script>
+  <script src="recipes.js?v=2.3.0"></script>
+  <script src="app.js?v=2.3.0"></script>
 </body>
 </html>

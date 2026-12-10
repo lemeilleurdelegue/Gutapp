@@ -17,9 +17,18 @@
   const search = document.getElementById("search");
   const searchClear = document.getElementById("search-clear");
   const favCount = document.getElementById("fav-count");
-  const modal = document.getElementById("modal");
-  const modalContent = document.getElementById("modal-content");
-  const modalClose = document.getElementById("modal-close");
+  const pageRecipe = document.getElementById("page-recipe");
+  const recipeHeroBg = document.getElementById("recipe-hero-bg");
+  const recipeTitle = document.getElementById("recipe-title");
+  const recipeDesc = document.getElementById("recipe-desc");
+  const recipeMeta = document.getElementById("recipe-meta");
+  const recipeTags = document.getElementById("recipe-tags");
+  const recipeIngredientsEl = document.getElementById("recipe-ingredients");
+  const recipeStepsEl = document.getElementById("recipe-steps");
+  const servCount = document.getElementById("serv-count");
+  const servMinus = document.getElementById("serv-minus");
+  const servPlus = document.getElementById("serv-plus");
+  const recipeBack = document.getElementById("recipe-back");
   const navLinks = document.querySelectorAll(".nav-link");
   const pageHome = document.getElementById("page-home");
   const pageRecipes = document.getElementById("page-recipes");
@@ -357,17 +366,16 @@
     });
   }
 
-  function mediaHTML(recipe, withModalClass) {
-    const cls = withModalClass ? " modal-media" : "";
+  function mediaHTML(recipe) {
     if (recipe.image) {
       return `
-        <div class="card-media${cls}">
+        <div class="card-media">
           <img src="${recipe.image}" alt="${recipe.title}" loading="lazy"
             onerror="this.parentElement.classList.add('no-img')" />
           <div class="card-emoji">${recipe.emoji}</div>
         </div>`;
     }
-    return `<div class="card-media no-img${cls}"><div class="card-emoji">${recipe.emoji}</div></div>`;
+    return `<div class="card-media no-img"><div class="card-emoji">${recipe.emoji}</div></div>`;
   }
 
   function difficultyStars(recipe) {
@@ -411,7 +419,7 @@
     const card = document.createElement("article");
     card.className = "card";
     card.innerHTML = cardHTML(recipe);
-    card.addEventListener("click", () => openModal(recipe.id));
+    card.addEventListener("click", () => goRecipe(recipe.id));
     card.querySelector(".fav-btn").addEventListener("click", (event) => toggleFavorite(recipe.id, event));
     return card;
   }
@@ -467,7 +475,7 @@
       <p class="nutrition-note">Alle Nährwerte sind Schätzwerte pro Portion und können je nach Zubereitung variieren.</p>
     `;
     nutritionList.querySelectorAll(".nutrition-item").forEach((item) => {
-      item.addEventListener("click", () => openModal(item.dataset.id));
+      item.addEventListener("click", () => goRecipe(item.dataset.id));
     });
   }
 
@@ -516,8 +524,14 @@
 
   function wireTiles(container) {
     container.querySelectorAll(".home-tile").forEach((tile) => {
-      tile.addEventListener("click", () => openModal(tile.dataset.id));
+      tile.addEventListener("click", () => goRecipe(tile.dataset.id));
     });
+  }
+
+  function activeTabFor(page) {
+    if (page === "nutrition") return tabNutrition;
+    if (page === "recipes") return tabRecipes;
+    return tabHome;
   }
 
   function setPage(page) {
@@ -527,18 +541,14 @@
     pageRecipes.hidden = page !== "recipes";
     pageNutrition.hidden = page !== "nutrition";
     pageFavoriten.hidden = page !== "favorites";
+    pageRecipe.hidden = true;
     bottomTabs.forEach((tab) => tab.classList.remove("active"));
-    if (page === "home") {
-      tabHome.classList.add("active");
-      renderHome();
-    } else if (page === "nutrition") {
-      tabNutrition.classList.add("active");
-      renderNutrition();
-    } else if (page === "favorites") {
-      tabHome.classList.add("active");
-      renderFavoritesPage();
-    } else {
-      tabRecipes.classList.add("active");
+    activeTabFor(page).classList.add("active");
+    if (page === "home") renderHome();
+    else if (page === "nutrition") renderNutrition();
+    else if (page === "favorites") renderFavoritesPage();
+    if (page !== "recipe" && location.hash) {
+      history.replaceState(null, "", location.pathname + location.search);
     }
     requestAnimationFrame(moveIndicator);
   }
@@ -554,6 +564,7 @@
   }
 
   window.addEventListener("resize", moveIndicator);
+  window.addEventListener("hashchange", route);
 
   function render() {
     favCount.textContent = favorites.size;
@@ -563,32 +574,130 @@
     if (state.page === "home") renderHome();
   }
 
-  function openModal(id) {
-    const recipe = RECIPES.find((r) => r.id === id);
-    if (!recipe) return;
-    modalContent.innerHTML = `
-      ${mediaHTML(recipe, true)}
-      <h2>${recipe.title}</h2>
-      <div class="meta-row">
-        <span>${recipe.time} Min</span>
-        <span>${recipe.difficulty}</span>
-        <span>${recipe.servings} Portionen</span>
-        <span>${recipe.kcal} kcal/Portion</span>
-        <span>${recipe.category}</span>
-      </div>
-      <div>${recipe.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
-      <h3>Zutaten</h3>
-      <ul>${recipe.ingredients.map((item) => `<li>${item}</li>`).join("")}</ul>
-      <h3>Zubereitung</h3>
-      <ol>${recipe.steps.map((step) => `<li>${step}</li>`).join("")}</ol>
-    `;
-    modal.hidden = false;
-    document.body.style.overflow = "hidden";
+  /* ---- Rezeptseite mit Portionsrechner ---- */
+
+  const VULGAR = {
+    "¼": 0.25, "½": 0.5, "¾": 0.75,
+    "⅓": 1 / 3, "⅔": 2 / 3, "⅕": 0.2, "⅖": 0.4, "⅗": 0.6, "⅘": 0.8,
+    "⅙": 1 / 6, "⅚": 5 / 6, "⅛": 0.125, "⅜": 0.375, "⅝": 0.625, "⅞": 0.875,
+  };
+
+  function parseLeadingQty(text) {
+    const s = text.trimStart();
+    let m;
+    if ((m = s.match(/^(\d+)(?:[.,](\d+))?\s*[–-]\s*(\d+)(?:[.,](\d+))?/))) {
+      return {
+        qty: parseFloat(`${m[1]}.${m[2] || "0"}`),
+        qty2: parseFloat(`${m[3]}.${m[4] || "0"}`),
+        rest: s.slice(m[0].length),
+      };
+    }
+    if ((m = s.match(/^(\d+)(?:[.,](\d+))?/))) {
+      let qty = parseFloat(`${m[1]}.${m[2] || "0"}`);
+      let len = m[0].length;
+      const rest = s.slice(len);
+      const frac = rest.match(/^\s?([\u00BC-\u00BE\u2150-\u215E])/);
+      const simple = rest.match(/^\s(\d+)\s*\/\s*(\d+)/);
+      if (frac && VULGAR[frac[1]]) {
+        qty += VULGAR[frac[1]];
+        len += frac[0].length;
+      } else if (simple) {
+        qty += parseInt(simple[1], 10) / parseInt(simple[2], 10);
+        len += simple[0].length;
+      }
+      return { qty, rest: s.slice(len) };
+    }
+    if ((m = s.match(/^(\d+)\s*\/\s*(\d+)/))) {
+      return { qty: parseInt(m[1], 10) / parseInt(m[2], 10), rest: s.slice(m[0].length) };
+    }
+    if ((m = s.match(/^([\u00BC-\u00BE\u2150-\u215E])/)) && VULGAR[m[1]]) {
+      return { qty: VULGAR[m[1]], rest: s.slice(m[0].length) };
+    }
+    return null;
   }
 
-  function closeModal() {
-    modal.hidden = true;
-    document.body.style.overflow = "";
+  function formatQty(x) {
+    if (x >= 100) return String(Math.round(x / 5) * 5);
+    if (x >= 20) return String(Math.round(x));
+    if (x >= 10) return String(Math.round(x * 2) / 2);
+    const thirds = Math.round(x * 3) / 3;
+    if (thirds >= 1 && Math.abs(x - thirds) < 0.07) x = thirds;
+    else if (x >= 1) x = Math.round(x * 4) / 4;
+    else x = Math.round(x * 8) / 8;
+    const whole = Math.floor(x + 1e-9);
+    const frac = x - whole;
+    let fracStr = "";
+    if (frac > 0.01) {
+      const glyphs = [[0.125, "⅛"], [0.25, "¼"], [0.375, "⅜"], [1 / 3, "⅓"], [0.5, "½"], [0.625, "⅝"], [2 / 3, "⅔"], [0.75, "¾"], [0.875, "⅞"]];
+      const best = glyphs.reduce((a, g) => (Math.abs(g[0] - frac) < Math.abs(a[0] - frac) ? g : a));
+      fracStr = Math.abs(best[0] - frac) < 0.04 ? best[1] : String(Math.round(frac * 100) / 100).replace(".", ",");
+    }
+    return `${whole === 0 ? "" : whole}${fracStr}`;
+  }
+
+  function scaleIngredient(text, factor) {
+    if (factor === 1) return text;
+    const p = parseLeadingQty(text);
+    if (!p) return text;
+    if (p.qty2 !== undefined) {
+      return `${formatQty(p.qty * factor)}\u2013${formatQty(p.qty2 * factor)}${p.rest}`;
+    }
+    return formatQty(p.qty * factor) + p.rest;
+  }
+
+  let recipeCurrent = null;
+  let recipeServBase = 1;
+  let recipeServCur = 1;
+  let returnPage = "home";
+
+  function goRecipe(id) {
+    location.hash = `#/rezept/${encodeURIComponent(id)}`;
+  }
+
+  function showRecipePage(recipe) {
+    recipeCurrent = recipe;
+    recipeServBase = Math.max(1, recipe.servings || 1);
+    recipeServCur = recipeServBase;
+    state.page = "recipe";
+    document.body.dataset.page = "recipe";
+    pageHome.hidden = true;
+    pageRecipes.hidden = true;
+    pageNutrition.hidden = true;
+    pageFavoriten.hidden = true;
+    pageRecipe.hidden = false;
+    bottomTabs.forEach((tab) => tab.classList.remove("active"));
+    activeTabFor(returnPage).classList.add("active");
+    renderRecipePage();
+    window.scrollTo({ top: 0 });
+    requestAnimationFrame(moveIndicator);
+  }
+
+  function renderRecipePage() {
+    const r = recipeCurrent;
+    const factor = recipeServCur / recipeServBase;
+    recipeHeroBg.style.backgroundImage = `url("${r.image}")`;
+    recipeTitle.textContent = r.title;
+    recipeDesc.textContent = r.description;
+    recipeMeta.innerHTML = `<span>${r.time} Min</span><span>${r.difficulty}</span><span>${r.servings} Portionen</span><span>${r.kcal} kcal/Portion</span><span>${r.category}</span>`;
+    recipeTags.innerHTML = r.tags.map((tag) => `<span class="tag">${tag}</span>`).join("");
+    servCount.textContent = recipeServCur;
+    servMinus.disabled = recipeServCur <= 1;
+    servPlus.disabled = recipeServCur >= 24;
+    recipeIngredientsEl.innerHTML = r.ingredients.map((item) => `<li>${scaleIngredient(item, factor)}</li>`).join("");
+    recipeStepsEl.innerHTML = r.steps.map((step) => `<li>${step}</li>`).join("");
+  }
+
+  function route() {
+    const m = location.hash.match(/^#\/rezept\/(.+)$/);
+    if (m) {
+      const recipe = RECIPES.find((r) => r.id === decodeURIComponent(m[1]));
+      if (recipe) {
+        if (state.page !== "recipe") returnPage = state.page;
+        showRecipePage(recipe);
+        return;
+      }
+    }
+    setPage(returnPage || "home");
   }
 
   function applySearch() {
@@ -643,13 +752,26 @@
     sortSelect.addEventListener("change", render);
   }
 
-  modalClose.addEventListener("click", closeModal);
-  modal.addEventListener("click", (event) => {
-    if (event.target === modal) closeModal();
+  recipeBack.addEventListener("click", () => {
+    location.hash = "";
   });
+
+  servMinus.addEventListener("click", () => {
+    if (recipeServCur > 1) {
+      recipeServCur -= 1;
+      renderRecipePage();
+    }
+  });
+
+  servPlus.addEventListener("click", () => {
+    if (recipeServCur < 24) {
+      recipeServCur += 1;
+      renderRecipePage();
+    }
+  });
+
   document.addEventListener("keydown", (event) => {
     if (event.key !== "Escape") return;
-    if (!modal.hidden) closeModal();
     if (drawer.classList.contains("open")) closeDrawer();
   });
 
@@ -658,6 +780,6 @@
 
   render();
   renderAuth();
-  setPage("home");
+  route();
   searchClear.hidden = true;
 })();
