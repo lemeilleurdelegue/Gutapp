@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="logo.png?v=2" />
-  <link rel="stylesheet" href="styles.css?v=2.3.1" />
+  <link rel="stylesheet" href="styles.css?v=2.3.2" />
 </head>
 <body>
   <header class="header">
@@ -100,10 +100,15 @@
             <button class="serv-btn" id="serv-plus" type="button" aria-label="Mehr Portionen">+</button>
           </div>
           <ul class="ingredient-list" id="recipe-ingredients"></ul>
+          <button class="ing-copy" id="ing-copy" type="button">📋 In Notizen speichern</button>
         </section>
         <section class="recipe-card">
           <h2>Zubereitung</h2>
           <ol class="step-list" id="recipe-steps"></ol>
+        </section>
+        <section class="recipe-card recipe-tips" id="recipe-tips-card" hidden>
+          <h2>Tipps & Hinweise</h2>
+          <ul class="tip-list" id="recipe-tips"></ul>
         </section>
       </div>
     </section>
@@ -140,7 +145,7 @@
     <p>© 2026 lemeilleurdelegue – Tous droits réservés</p>
   </footer>
 
-  <script src="recipes.js?v=2.3.1"></script>
-  <script src="app.js?v=2.3.1"></script>
+  <script src="recipes.js?v=2.3.2"></script>
+  <script src="app.js?v=2.3.2"></script>
 </body>
 </html>

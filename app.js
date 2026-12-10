@@ -25,6 +25,9 @@
   const recipeTags = document.getElementById("recipe-tags");
   const recipeIngredientsEl = document.getElementById("recipe-ingredients");
   const recipeStepsEl = document.getElementById("recipe-steps");
+  const recipeTipsCard = document.getElementById("recipe-tips-card");
+  const recipeTipsEl = document.getElementById("recipe-tips");
+  const ingCopy = document.getElementById("ing-copy");
   const servCount = document.getElementById("serv-count");
   const servMinus = document.getElementById("serv-minus");
   const servPlus = document.getElementById("serv-plus");
@@ -712,6 +715,38 @@
     servPlus.disabled = recipeServCur >= 24;
     recipeIngredientsEl.innerHTML = r.ingredients.map((item) => `<li>${scaleIngredient(item, factor)}</li>`).join("");
     recipeStepsEl.innerHTML = r.steps.map((step) => `<li>${step}</li>`).join("");
+    const tips = r.tips || [];
+    recipeTipsCard.hidden = tips.length === 0;
+    recipeTipsEl.innerHTML = tips.map((tip) => `<li>${tip}</li>`).join("");
+  }
+
+  async function shareIngredients() {
+    const r = recipeCurrent;
+    if (!r) return;
+    const factor = recipeServCur / recipeServBase;
+    const lines = r.ingredients.map((item) => "• " + scaleIngredient(item, factor)).join("\n");
+    const text = `${r.title} (für ${recipeServCur} Portionen)\n\n${lines}\n\n– über Gutapp`;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: r.title, text });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast("Zutaten kopiert – jetzt in deine Notizen einfügen!");
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      ta.remove();
+      showToast(ok ? "Zutaten kopiert – jetzt in deine Notizen einfügen!" : "Kopieren leider nicht möglich");
+    }
   }
 
   function route() {
@@ -782,6 +817,8 @@
   recipeBack.addEventListener("click", () => {
     location.hash = "";
   });
+
+  ingCopy.addEventListener("click", shareIngredients);
 
   servMinus.addEventListener("click", () => {
     if (recipeServCur > 1) {

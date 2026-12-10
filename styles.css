@@ -733,7 +733,8 @@ body {
   overflow: hidden;
   min-height: 320px;
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  align-items: stretch;
   margin-bottom: 24px;
   background: var(--accent-soft);
 }
@@ -753,9 +754,9 @@ body {
 }
 
 .recipe-back {
-  position: absolute;
-  top: 14px;
-  left: 14px;
+  position: relative;
+  align-self: flex-start;
+  margin: 14px 14px 0;
   z-index: 2;
   border: none;
   background: rgba(255, 255, 255, 0.92);
@@ -776,7 +777,8 @@ body {
 .recipe-hero-content {
   position: relative;
   z-index: 1;
-  padding: 72px 26px 26px;
+  padding: 0 26px 26px;
+  margin-top: auto;
   width: 100%;
   color: #fff;
 }
@@ -900,6 +902,56 @@ body {
 
 .ingredient-list li:last-child {
   border-bottom: none;
+}
+
+.ing-copy {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px 16px;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--accent-dark);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.ing-copy:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.recipe-tips {
+  grid-column: 1 / -1;
+  background: #fffdf5;
+  border: 2px solid #f5e6a8;
+}
+
+.tip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tip-list li {
+  position: relative;
+  padding: 9px 2px 9px 32px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  border-bottom: 1px dashed #f5e6a8;
+}
+
+.tip-list li:last-child {
+  border-bottom: none;
+}
+
+.tip-list li::before {
+  content: "💡";
+  position: absolute;
+  left: 2px;
+  top: 9px;
 }
 
 .step-list {
