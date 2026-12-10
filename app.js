@@ -616,12 +616,22 @@
     return null;
   }
 
+  const MEASURE_UNITS = ["g", "gr", "kg", "ml", "l", "EL", "TL"];
+
+  function unitToken(rest) {
+    const m = rest.match(/^\s*([A-Za-zÄÖÜäöüß.]+)\b/);
+    return m ? m[1] : "";
+  }
+
   function formatQty(x) {
     if (x >= 100) return String(Math.round(x / 5) * 5);
     if (x >= 20) return String(Math.round(x));
-    if (x >= 10) return String(Math.round(x * 2) / 2);
+    if (x >= 10) {
+      const v = Math.round(x * 2) / 2;
+      return Number.isInteger(v) ? String(v) : String(v).replace(".", ",");
+    }
     const thirds = Math.round(x * 3) / 3;
-    if (thirds >= 1 && Math.abs(x - thirds) < 0.07) x = thirds;
+    if (Math.abs(x - thirds) < 0.07) x = thirds;
     else if (x >= 1) x = Math.round(x * 4) / 4;
     else x = Math.round(x * 8) / 8;
     const whole = Math.floor(x + 1e-9);
@@ -635,14 +645,31 @@
     return `${whole === 0 ? "" : whole}${fracStr}`;
   }
 
+  function scaledQty(qty, factor, rest) {
+    const scaled = qty * factor;
+    const unit = unitToken(rest);
+    const restWO = rest.replace(/^\s*[A-Za-z\u00c4\u00d6\u00dc\u00e4\u00f6\u00fc\u00df.]+\b/, "");
+    if (unit === "kg" && scaled < 1) return `${formatQty(scaled * 1000)} g${restWO}`;
+    if (unit === "l" && scaled < 1) return `${formatQty(scaled * 1000)} ml${restWO}`;
+    if (!MEASURE_UNITS.includes(unit)) {
+      const v = Math.round(scaled);
+      if (v < 1) {
+        if (qty >= 1) return "1";
+        return formatQty(Math.max(scaled, 0.25));
+      }
+      return String(v) + rest;
+    }
+    return formatQty(scaled) + rest;
+  }
+
   function scaleIngredient(text, factor) {
     if (factor === 1) return text;
     const p = parseLeadingQty(text);
     if (!p) return text;
     if (p.qty2 !== undefined) {
-      return `${formatQty(p.qty * factor)}\u2013${formatQty(p.qty2 * factor)}${p.rest}`;
+      return `${scaledQty(p.qty, factor, "")}\u2013${scaledQty(p.qty2, factor, p.rest)}`;
     }
-    return formatQty(p.qty * factor) + p.rest;
+    return scaledQty(p.qty, factor, p.rest);
   }
 
   let recipeCurrent = null;
@@ -678,7 +705,7 @@
     recipeHeroBg.style.backgroundImage = `url("${r.image}")`;
     recipeTitle.textContent = r.title;
     recipeDesc.textContent = r.description;
-    recipeMeta.innerHTML = `<span>${r.time} Min</span><span>${r.difficulty}</span><span>${r.servings} Portionen</span><span>${r.kcal} kcal/Portion</span><span>${r.category}</span>`;
+    recipeMeta.innerHTML = `<span class="meta-chip">${r.time} Min</span><span class="meta-chip">${r.kcal} kcal/Portion</span>`;
     recipeTags.innerHTML = r.tags.map((tag) => `<span class="tag">${tag}</span>`).join("");
     servCount.textContent = recipeServCur;
     servMinus.disabled = recipeServCur <= 1;

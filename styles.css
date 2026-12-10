@@ -731,7 +731,7 @@ body {
   position: relative;
   border-radius: var(--radius);
   overflow: hidden;
-  min-height: 280px;
+  min-height: 320px;
   display: flex;
   align-items: flex-end;
   margin-bottom: 24px;
@@ -776,7 +776,7 @@ body {
 .recipe-hero-content {
   position: relative;
   z-index: 1;
-  padding: 26px;
+  padding: 72px 26px 26px;
   width: 100%;
   color: #fff;
 }
@@ -797,10 +797,18 @@ body {
 .recipe-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 12px;
-  font-size: 0.9rem;
-  color: #f2efe9;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.meta-chip {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
 }
 
 .recipe-tags {
