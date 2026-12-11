@@ -524,13 +524,17 @@ body {
   padding-bottom: 0;
 }
 
+.read-tile span {
+  bottom: 16px;
+}
+
 .read-progress {
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  height: 5px;
-  background: rgba(255, 255, 255, 0.35);
+  height: 7px;
+  background: rgba(0, 0, 0, 0.45);
 }
 
 .read-progress span {
@@ -538,6 +542,39 @@ body {
   height: 100%;
   background: var(--accent);
   border-radius: 0 3px 3px 0;
+}
+
+/* Carrousel horizontal pour le bandeau Weiterlesen */
+.home-tiles.continue-tiles {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  gap: 12px;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+}
+
+.home-tiles.continue-tiles .home-tile {
+  flex: 0 0 min(320px, 82%);
+  height: 150px;
+  scroll-snap-align: start;
+}
+
+/* Page Weiterlesen : cartes comme dans la page Recettes */
+.read-card {
+  position: relative;
+}
+
+.read-card .read-progress {
+  height: 7px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.read-card .read-remove {
+  top: auto;
+  bottom: 12px;
+  right: 12px;
 }
 
 .read-remove {

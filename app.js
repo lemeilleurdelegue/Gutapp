@@ -163,6 +163,18 @@
       </div>`;
   }
 
+  function readCardHTML(entry) {
+    const recipe = RECIPES.find((r) => r.id === entry.id);
+    if (!recipe) return "";
+    const pct = Math.round(Math.min(1, Math.max(0, entry.progress)) * 100);
+    return `
+      <article class="card read-card" data-id="${recipe.id}">
+        ${cardHTML(recipe)}
+        <span class="read-progress"><span style="width: ${pct}%"></span></span>
+        <button class="read-remove" data-remove="${recipe.id}" type="button" aria-label="Aus der Liste entfernen">×</button>
+      </article>`;
+  }
+
   function wireReadRemove(container) {
     container.querySelectorAll(".read-remove").forEach((btn) => {
       btn.addEventListener("click", (event) => {
@@ -190,8 +202,12 @@
     laufendEmpty.hidden = list.length > 0;
     laufendTiles.hidden = list.length === 0;
     laufendClear.hidden = list.length === 0;
-    laufendTiles.innerHTML = list.map((recipe) => readTileHTML(reading.find((e) => e.id === recipe.id))).join("");
-    wireTiles(laufendTiles);
+    laufendTiles.innerHTML = list
+      .map((recipe) => readCardHTML(reading.find((e) => e.id === recipe.id)))
+      .join("");
+    laufendTiles.querySelectorAll(".card").forEach((card) => {
+      card.addEventListener("click", () => goRecipe(card.dataset.id));
+    });
     wireReadRemove(laufendTiles);
   }
 
