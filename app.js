@@ -159,7 +159,6 @@
           onerror="this.style.display='none'" />
         <span>${recipe.title}</span>
         <span class="read-progress"><span style="width: ${pct}%"></span></span>
-        <button class="read-remove" data-remove="${recipe.id}" type="button" aria-label="Aus der Liste entfernen">×</button>
       </div>`;
   }
 
@@ -211,7 +210,6 @@
         goRecipe(tile.dataset.id);
       });
     });
-    wireReadRemove(continueTiles);
   }
 
   function renderLaufendPage() {
