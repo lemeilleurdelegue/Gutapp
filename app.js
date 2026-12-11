@@ -178,20 +178,39 @@
   function wireReadRemove(container) {
     container.querySelectorAll(".read-remove").forEach((btn) => {
       btn.addEventListener("click", (event) => {
+        event.preventDefault();
         event.stopPropagation();
+        event.stopImmediatePropagation();
         reading = reading.filter((e) => e.id !== btn.dataset.remove);
         saveReading();
         renderContinueSection();
         if (state.page === "laufend") renderLaufendPage();
-      });
+      }, true);
     });
+  }
+
+  let carouselIndex = 0;
+  let carouselDragged = false;
+
+  function applyCarousel() {
+    const track = continueTiles.querySelector(".carousel-track");
+    if (track) track.style.transform = `translateX(-${carouselIndex * 100}%)`;
   }
 
   function renderContinueSection() {
     if (!continueWrap) return;
     continueWrap.hidden = reading.length === 0;
-    continueTiles.innerHTML = reading.slice(0, 6).map(readTileHTML).join("");
-    wireTiles(continueTiles);
+    continueTiles.innerHTML = `<div class="carousel-track">${reading.slice(0, 6).map(readTileHTML).join("")}</div>`;
+    carouselIndex = 0;
+    continueTiles.querySelectorAll(".home-tile").forEach((tile) => {
+      tile.addEventListener("click", () => {
+        if (carouselDragged) {
+          carouselDragged = false;
+          return;
+        }
+        goRecipe(tile.dataset.id);
+      });
+    });
     wireReadRemove(continueTiles);
   }
 
@@ -821,6 +840,7 @@
   function showRecipePage(recipe) {
     recipeCurrent = recipe;
     currentProgress = 0;
+    window.scrollTo(0, 0);
     recipeServBase = Math.max(1, recipe.servings || 1);
     recipeServCur = recipeServBase;
     state.page = "recipe";
@@ -954,6 +974,43 @@
   });
 
   ingCopy.addEventListener("click", shareIngredients);
+
+  // Carrousel Weiterlesen : un glissement = une recette
+  if (continueTiles) {
+    let swipeX = 0;
+    let swipeY = 0;
+    let tracking = false;
+    continueTiles.addEventListener("pointerdown", (e) => {
+      swipeX = e.clientX;
+      swipeY = e.clientY;
+      tracking = true;
+      carouselDragged = false;
+    });
+    continueTiles.addEventListener("pointermove", (e) => {
+      if (!tracking) return;
+      if (Math.abs(e.clientX - swipeX) > 12) carouselDragged = true;
+    });
+    continueTiles.addEventListener("pointerup", (e) => {
+      if (!tracking) return;
+      tracking = false;
+      const dx = e.clientX - swipeX;
+      const dy = e.clientY - swipeY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        const count = continueTiles.querySelectorAll(".home-tile").length;
+        carouselIndex = dx < 0 ? Math.min(count - 1, carouselIndex + 1) : Math.max(0, carouselIndex - 1);
+        applyCarousel();
+      }
+      setTimeout(() => {
+        carouselDragged = false;
+      }, 60);
+    });
+    continueTiles.addEventListener("pointercancel", () => {
+      tracking = false;
+      setTimeout(() => {
+        carouselDragged = false;
+      }, 60);
+    });
+  }
 
   if (continueHead) {
     continueHead.addEventListener("click", () => setPage("laufend"));
