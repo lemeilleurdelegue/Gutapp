@@ -228,6 +228,81 @@
     wireReadRemove(laufendTiles);
   }
 
+  // ---- Historique de lecture -> recommandations adaptees ----
+  const SEEN_BASE = "gutapp-vus";
+
+  function seenKey() {
+    return user && user.email ? `${SEEN_BASE}:${user.email}` : SEEN_BASE;
+  }
+
+  function loadSeen() {
+    try {
+      const s = JSON.parse(localStorage.getItem(seenKey()) || "{}");
+      if (!s || typeof s !== "object") return { cats: {}, tags: {}, ids: {} };
+      return { cats: s.cats || {}, tags: s.tags || {}, ids: s.ids || {} };
+    } catch {
+      return { cats: {}, tags: {}, ids: {} };
+    }
+  }
+
+  function saveSeen() {
+    localStorage.setItem(seenKey(), JSON.stringify(seen));
+  }
+
+  let seen = loadSeen();
+
+  function trackRecipeView(recipe) {
+    if (!recipe) return;
+    seen.cats[recipe.category] = (seen.cats[recipe.category] || 0) + 1;
+    recipe.tags.forEach((t) => {
+      seen.tags[t] = (seen.tags[t] || 0) + 1;
+    });
+    seen.ids[recipe.id] = Date.now();
+    seen.ids = Object.fromEntries(
+      Object.entries(seen.ids).sort((a, b) => b[1] - a[1]).slice(0, 60)
+    );
+    saveSeen();
+  }
+
+  function recommendedRecipes(count) {
+    const hasHistory =
+      Object.values(seen.cats).some((v) => v > 0) ||
+      Object.values(seen.tags).some((v) => v > 0) ||
+      favorites.size > 0 ||
+      reading.length > 0;
+    if (!hasHistory) return RECIPES.slice(0, count);
+    const weights = new Map();
+    const bump = (key, w) => weights.set(key, (weights.get(key) || 0) + w);
+    Object.entries(seen.tags).forEach(([t, n]) => bump(`tag:${t}`, Math.min(n, 12) * 3));
+    Object.entries(seen.cats).forEach(([c, n]) => bump(`cat:${c}`, Math.min(n, 12) * 2));
+    favorites.forEach((id) => {
+      const r = RECIPES.find((x) => x.id === id);
+      if (r) {
+        bump(`cat:${r.category}`, 2);
+        r.tags.forEach((t) => bump(`tag:${t}`, 2));
+      }
+    });
+    reading.forEach((e) => {
+      const r = RECIPES.find((x) => x.id === e.id);
+      if (r) {
+        bump(`cat:${r.category}`, 1);
+        r.tags.forEach((t) => bump(`tag:${t}`, 1));
+      }
+    });
+    const scored = RECIPES.map((r, i) => {
+      let s = 0;
+      r.tags.forEach((t) => {
+        s += weights.get(`tag:${t}`) || 0;
+      });
+      s += weights.get(`cat:${r.category}`) || 0;
+      if (favorites.has(r.id)) s -= 5;
+      if (reading.some((e) => e.id === r.id)) s -= 3;
+      return { r, s, i };
+    });
+    scored.sort((a, b) => b.s - a.s || a.i - b.i);
+    return scored.slice(0, count).map((x) => x.r);
+  }
+
   const ACCT_KEY = "gutapp-accounts";
 
   function loadUser() {
@@ -460,6 +535,7 @@
       saveUser(null);
       favorites = loadFavorites();
       reading = loadReading();
+      seen = loadSeen();
       renderAuth();
       closeDrawer();
       render();
@@ -471,6 +547,7 @@
     saveUser(u);
     favorites = loadFavorites();
     reading = loadReading();
+    seen = loadSeen();
     closeDrawer();
     renderAuth();
     render();
@@ -648,7 +725,7 @@
         setPage("favorites");
       });
     }
-    homeTiles.innerHTML = RECIPES.slice(0, 8).map(tileHTML).join("");
+    homeTiles.innerHTML = recommendedRecipes(8).map(tileHTML).join("");
     wireTiles(homeTiles);
     renderContinueSection();
   }
@@ -837,6 +914,7 @@
 
   function showRecipePage(recipe) {
     recipeCurrent = recipe;
+    trackRecipeView(recipe);
     currentProgress = 0;
     window.scrollTo(0, 0);
     recipeServBase = Math.max(1, recipe.servings || 1);
@@ -1012,6 +1090,53 @@
 
   if (continueHead) {
     continueHead.addEventListener("click", () => setPage("laufend"));
+  }
+
+  // Navigation par glissement entre les onglets (ordre de la barre du bas)
+  const TAB_ORDER = ["recipes", "home", "nutrition"];
+
+  if ("ontouchstart" in window) {
+    let tsX = 0;
+    let tsY = 0;
+    let tsTime = 0;
+    let tsOk = false;
+
+    document.addEventListener("touchstart", (e) => {
+      if (state.page !== "home" && state.page !== "recipes" && state.page !== "nutrition") {
+        tsOk = false;
+        return;
+      }
+      if (document.body.style.overflow === "hidden") {
+        tsOk = false;
+        return;
+      }
+      const t = e.target;
+      if (!t || typeof t.closest !== "function" || t.closest("#continue-tiles, .drawer, .drawer-backdrop, .bottom-bar, button, a, input, select, textarea, .nav, .sort-select")) {
+        tsOk = false;
+        return;
+      }
+      tsX = e.touches[0].clientX;
+      tsY = e.touches[0].clientY;
+      tsTime = Date.now();
+      tsOk = true;
+    }, { passive: true });
+
+    document.addEventListener("touchend", (e) => {
+      if (!tsOk) return;
+      tsOk = false;
+      const dx = e.changedTouches[0].clientX - tsX;
+      const dy = e.changedTouches[0].clientY - tsY;
+      const dt = Date.now() - tsTime;
+      if (dt > 900 || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
+      const idx = TAB_ORDER.indexOf(state.page);
+      if (idx === -1) return;
+      const nextIdx = dx < 0 ? idx + 1 : idx - 1;
+      if (nextIdx < 0 || nextIdx >= TAB_ORDER.length) return;
+      const target = TAB_ORDER[nextIdx];
+      if (target === "recipes") render();
+      setPage(target);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }, { passive: true });
   }
 
   laufendClear.addEventListener("click", () => {
