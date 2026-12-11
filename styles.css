@@ -574,7 +574,7 @@ body {
 }
 
 .read-card .read-progress {
-  height: 7px;
+  height: 10px;
   background: rgba(0, 0, 0, 0.12);
 }
 
