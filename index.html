@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="logo.png?v=2" />
-  <link rel="stylesheet" href="styles.css?v=2.3.2" />
+  <link rel="stylesheet" href="styles.css?v=2.4.0" />
 </head>
 <body>
   <header class="header">
@@ -22,6 +22,13 @@
       <h1 class="greeting" id="greeting"></h1>
       <p class="greeting-sub">Schön, dass du da bist – was möchtest du heute kochen?</p>
       <div class="home-stats" id="home-stats"></div>
+      <div class="continue-wrap" id="continue-wrap" hidden>
+        <div class="continue-head">
+          <h2 class="home-section-title">Weiterlesen</h2>
+          <button class="continue-all" id="continue-all" type="button">Alle ›</button>
+        </div>
+        <div class="home-tiles continue-tiles" id="continue-tiles"></div>
+      </div>
       <h2 class="home-section-title">Empfehlungen für dich</h2>
       <div class="home-tiles" id="home-tiles"></div>
     </section>
@@ -34,6 +41,20 @@
         <p class="fav-empty-emoji">🤍</p>
         <p class="fav-empty-title">Noch keine Favoriten</p>
         <p class="fav-empty-text">Tippe auf das Herzchen bei einem Rezept, um es hier zu sammeln!</p>
+      </div>
+    </section>
+
+    <section id="page-laufend" hidden>
+      <div class="laufend-head">
+        <h2 class="page-title">Weiterlesen</h2>
+        <button class="laufend-clear" id="laufend-clear" type="button" hidden>Alle entfernen</button>
+      </div>
+      <p class="page-subtitle">Rezepte, die du zuletzt angefangen hast – mit deinem Lesefortschritt.</p>
+      <div class="home-tiles" id="laufend-tiles"></div>
+      <div class="fav-empty" id="laufend-empty" hidden>
+        <p class="fav-empty-emoji">📖</p>
+        <p class="fav-empty-title">Noch nichts in Arbeit</p>
+        <p class="fav-empty-text">Öffne ein Rezept – hier siehst du später, wo du aufgehört hast!</p>
       </div>
     </section>
 
@@ -145,7 +166,7 @@
     <p>© 2026 lemeilleurdelegue – Tous droits réservés</p>
   </footer>
 
-  <script src="recipes.js?v=2.3.2"></script>
-  <script src="app.js?v=2.3.2"></script>
+  <script src="recipes.js?v=2.4.0"></script>
+  <script src="app.js?v=2.4.0"></script>
 </body>
 </html>

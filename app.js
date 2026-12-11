@@ -43,6 +43,13 @@
   const pageFavoriten = document.getElementById("page-favoriten");
   const favPageTiles = document.getElementById("fav-page-tiles");
   const favEmpty = document.getElementById("fav-empty");
+  const pageLaufend = document.getElementById("page-laufend");
+  const laufendTiles = document.getElementById("laufend-tiles");
+  const laufendEmpty = document.getElementById("laufend-empty");
+  const laufendClear = document.getElementById("laufend-clear");
+  const continueWrap = document.getElementById("continue-wrap");
+  const continueTiles = document.getElementById("continue-tiles");
+  const continueHead = document.querySelector(".continue-head");
   const tabHome = document.getElementById("tab-home");
   const tabRecipes = document.getElementById("tab-recipes");
   const tabNutrition = document.getElementById("tab-nutrition");
@@ -86,6 +93,106 @@
 
   function saveFavorites(favorites) {
     localStorage.setItem(favKey(), JSON.stringify([...favorites]));
+  }
+
+  // ---- Recettes en cours de lecture (Weiterlesen) ----
+  const READ_BASE = "gutapp-laufend";
+
+  function readingKey() {
+    return user && user.email ? `${READ_BASE}:${user.email}` : READ_BASE;
+  }
+
+  function loadReading() {
+    try {
+      const stored = JSON.parse(localStorage.getItem(readingKey()) || "[]");
+      return Array.isArray(stored) ? stored.filter((e) => e && e.id && typeof e.progress === "number") : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveReading() {
+    localStorage.setItem(readingKey(), JSON.stringify(reading));
+  }
+
+  let reading = loadReading();
+  let currentProgress = 0;
+  let readingSaveTimer = null;
+
+  function commitReadingProgress() {
+    if (!recipeCurrent) return;
+    const p = currentProgress;
+    if (p < 0.04) return;
+    const now = Date.now();
+    const existing = reading.find((e) => e.id === recipeCurrent.id);
+    if (existing) {
+      existing.progress = p;
+      existing.ts = now;
+    } else {
+      reading.push({ id: recipeCurrent.id, progress: p, ts: now });
+    }
+    reading.sort((a, b) => b.ts - a.ts);
+    if (reading.length > 12) reading = reading.slice(0, 12);
+    saveReading();
+  }
+
+  window.addEventListener("scroll", () => {
+    if (state.page !== "recipe" || !recipeCurrent) return;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    currentProgress = max > 40 ? Math.min(1, Math.max(0, window.scrollY / max)) : 1;
+    clearTimeout(readingSaveTimer);
+    readingSaveTimer = setTimeout(commitReadingProgress, 800);
+  }, { passive: true });
+
+  window.addEventListener("pagehide", () => {
+    clearTimeout(readingSaveTimer);
+    commitReadingProgress();
+  });
+
+  function readTileHTML(entry) {
+    const recipe = RECIPES.find((r) => r.id === entry.id);
+    if (!recipe) return "";
+    const pct = Math.round(Math.min(1, Math.max(0, entry.progress)) * 100);
+    return `
+      <div class="home-tile read-tile" data-id="${recipe.id}">
+        <img src="${recipe.image}" alt="${recipe.title}" loading="lazy"
+          onerror="this.style.display='none'" />
+        <span>${recipe.title}</span>
+        <span class="read-progress"><span style="width: ${pct}%"></span></span>
+        <button class="read-remove" data-remove="${recipe.id}" type="button" aria-label="Aus der Liste entfernen">×</button>
+      </div>`;
+  }
+
+  function wireReadRemove(container) {
+    container.querySelectorAll(".read-remove").forEach((btn) => {
+      btn.addEventListener("click", (event) => {
+        event.stopPropagation();
+        reading = reading.filter((e) => e.id !== btn.dataset.remove);
+        saveReading();
+        renderContinueSection();
+        if (state.page === "laufend") renderLaufendPage();
+      });
+    });
+  }
+
+  function renderContinueSection() {
+    if (!continueWrap) return;
+    continueWrap.hidden = reading.length === 0;
+    continueTiles.innerHTML = reading.slice(0, 6).map(readTileHTML).join("");
+    wireTiles(continueTiles);
+    wireReadRemove(continueTiles);
+  }
+
+  function renderLaufendPage() {
+    const list = reading
+      .map((entry) => RECIPES.find((r) => r.id === entry.id))
+      .filter(Boolean);
+    laufendEmpty.hidden = list.length > 0;
+    laufendTiles.hidden = list.length === 0;
+    laufendClear.hidden = list.length === 0;
+    laufendTiles.innerHTML = list.map((recipe) => readTileHTML(reading.find((e) => e.id === recipe.id))).join("");
+    wireTiles(laufendTiles);
+    wireReadRemove(laufendTiles);
   }
 
   const ACCT_KEY = "gutapp-accounts";
@@ -319,6 +426,7 @@
       user = null;
       saveUser(null);
       favorites = loadFavorites();
+      reading = loadReading();
       renderAuth();
       closeDrawer();
       render();
@@ -329,6 +437,7 @@
     user = u;
     saveUser(u);
     favorites = loadFavorites();
+    reading = loadReading();
     closeDrawer();
     renderAuth();
     render();
@@ -435,26 +544,28 @@
     else if (sort === "kcal") list.sort((a, b) => a.kcal - b.kcal);
     empty.hidden = list.length > 0;
     grid.innerHTML = "";
-    const grouped = !state.query && state.category === "Alle" && sort === "default";
-    if (grouped) {
-      ["Vorspeisen", "Hauptgerichte", "Desserts", "Getränke"].forEach((cat) => {
-        const group = list.filter((recipe) => recipe.category === cat);
-        if (group.length === 0) return;
-        const section = document.createElement("section");
-        section.className = "grid-section";
-        const title = document.createElement("h2");
-        title.className = "grid-section-title";
-        title.textContent = cat;
-        const inner = document.createElement("div");
-        inner.className = "grid";
-        group.forEach((recipe) => inner.appendChild(makeCard(recipe)));
-        section.appendChild(title);
-        section.appendChild(inner);
-        grid.appendChild(section);
-      });
-    } else {
+    if (!list.length) return;
+    if (state.query) {
       list.forEach((recipe) => grid.appendChild(makeCard(recipe)));
+      return;
     }
+    let title = "Alle Rezepte";
+    if (state.view === "deutsch") title = "Deutsche Spezialitäten";
+    else if (state.view === "franzoesisch") title = "Französische Spezialitäten";
+    else if (state.view === "englisch") title = "Englische Spezialitäten";
+    else if (state.view === "favorites") title = "Meine Favoriten";
+    else if (state.category !== "Alle") title = state.category;
+    const section = document.createElement("section");
+    section.className = "grid-section";
+    const head = document.createElement("h2");
+    head.className = "grid-section-title";
+    head.textContent = title;
+    section.appendChild(head);
+    const inner = document.createElement("div");
+    inner.className = "grid";
+    list.forEach((recipe) => inner.appendChild(makeCard(recipe)));
+    section.appendChild(inner);
+    grid.appendChild(section);
   }
 
   function renderNutrition() {
@@ -506,6 +617,7 @@
     }
     homeTiles.innerHTML = RECIPES.slice(0, 8).map(tileHTML).join("");
     wireTiles(homeTiles);
+    renderContinueSection();
   }
 
   function renderFavoritesPage() {
@@ -538,18 +650,24 @@
   }
 
   function setPage(page) {
+    if (state.page === "recipe" && page !== "recipe") {
+      clearTimeout(readingSaveTimer);
+      commitReadingProgress();
+    }
     state.page = page;
     document.body.dataset.page = page;
     pageHome.hidden = page !== "home";
     pageRecipes.hidden = page !== "recipes";
     pageNutrition.hidden = page !== "nutrition";
     pageFavoriten.hidden = page !== "favorites";
+    pageLaufend.hidden = page !== "laufend";
     pageRecipe.hidden = true;
     bottomTabs.forEach((tab) => tab.classList.remove("active"));
     activeTabFor(page).classList.add("active");
     if (page === "home") renderHome();
     else if (page === "nutrition") renderNutrition();
     else if (page === "favorites") renderFavoritesPage();
+    else if (page === "laufend") renderLaufendPage();
     if (page !== "recipe" && location.hash) {
       history.replaceState(null, "", location.pathname + location.search);
     }
@@ -686,6 +804,7 @@
 
   function showRecipePage(recipe) {
     recipeCurrent = recipe;
+    currentProgress = 0;
     recipeServBase = Math.max(1, recipe.servings || 1);
     recipeServCur = recipeServBase;
     state.page = "recipe";
@@ -819,6 +938,16 @@
   });
 
   ingCopy.addEventListener("click", shareIngredients);
+
+  if (continueHead) {
+    continueHead.addEventListener("click", () => setPage("laufend"));
+  }
+
+  laufendClear.addEventListener("click", () => {
+    reading = [];
+    saveReading();
+    renderLaufendPage();
+  });
 
   servMinus.addEventListener("click", () => {
     if (recipeServCur > 1) {
