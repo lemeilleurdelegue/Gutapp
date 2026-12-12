@@ -386,6 +386,30 @@
     }
   }
 
+  /* Champ mot de passe avec œil afficher/masquer */
+  const EYE_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+
+  function passFieldHTML(id, placeholder, autocomplete) {
+    return `
+      <div class="pass-wrap">
+        <input id="${id}" type="password" placeholder="${placeholder}" autocomplete="${autocomplete}" required />
+        <button type="button" class="pass-eye" data-for="${id}" aria-label="Passwort anzeigen" title="Passwort anzeigen">${EYE_SVG}</button>
+      </div>`;
+  }
+
+  function attachPassEyes() {
+    document.querySelectorAll(".pass-eye").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const input = document.getElementById(btn.dataset.for);
+        if (!input) return;
+        const show = input.type === "password";
+        input.type = show ? "text" : "password";
+        btn.classList.toggle("on", show);
+        btn.setAttribute("aria-label", show ? "Passwort verbergen" : "Passwort anzeigen");
+      });
+    });
+  }
+
   function googleButtonHTML() {
     return GOOGLE_CLIENT_ID ? `<p class="auth-switch">oder</p><div class="login-google" id="google-slot"></div>` : "";
   }
@@ -422,16 +446,22 @@
       ${notice ? `<p class="login-notice">${notice}</p>` : `<p class="login-hint">Mit E-Mail und Passwort anmelden.</p>`}
       <form id="form-login" class="login-form">
         <input id="login-email" type="email" placeholder="E-Mail" autocomplete="email" required />
-        <input id="login-pass" type="password" placeholder="Passwort" autocomplete="current-password" required />
+        ${passFieldHTML("login-pass", "Passwort", "current-password")}
         <button type="submit" class="login-submit">Anmelden</button>
       </form>
       <p class="auth-error" id="auth-error" hidden></p>
+      <p class="auth-switch">Passwort <a href="#" id="to-forgot">vergessen?</a></p>
       <p class="auth-switch">Noch kein Konto? <a href="#" id="to-register">Konto erstellen</a></p>
       ${googleButtonHTML()}
     `);
+    attachPassEyes();
     document.getElementById("to-register").addEventListener("click", (e) => {
       e.preventDefault();
       renderRegisterDrawer();
+    });
+    document.getElementById("to-forgot").addEventListener("click", (e) => {
+      e.preventDefault();
+      renderForgotDrawer();
     });
     document.getElementById("form-login").addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -454,12 +484,13 @@
       <form id="form-register" class="login-form">
         <input id="reg-name" type="text" placeholder="Dein Name" maxlength="40" required />
         <input id="reg-email" type="email" placeholder="E-Mail" autocomplete="email" required />
-        <input id="reg-pass" type="password" placeholder="Passwort (min. 4 Zeichen)" minlength="4" required />
+        ${passFieldHTML("reg-pass", "Passwort (min. 4 Zeichen)", "new-password")}
         <button type="submit" class="login-submit">Konto erstellen</button>
       </form>
       <p class="auth-error" id="auth-error" hidden></p>
       <p class="auth-switch">Schon ein Konto? <a href="#" id="to-login">Anmelden</a></p>
     `);
+    attachPassEyes();
     document.getElementById("to-login").addEventListener("click", (e) => {
       e.preventDefault();
       renderLoginDrawer();
@@ -477,6 +508,38 @@
       accounts[email] = { name, passHash: await hashPassword(pass), photo: null };
       saveAccounts(accounts);
       setUser({ email, name, photo: null, provider: "konto" });
+    });
+  }
+
+  function renderForgotDrawer() {
+    openDrawer(`
+      <h2 class="drawer-title">Passwort zurücksetzen</h2>
+      <p class="login-hint">Gib deine E-Mail an und lege ein neues Passwort fest.</p>
+      <form id="form-forgot" class="login-form">
+        <input id="forgot-email" type="email" placeholder="E-Mail" autocomplete="email" required />
+        ${passFieldHTML("forgot-pass", "Neues Passwort (min. 4 Zeichen)", "new-password")}
+        <button type="submit" class="login-submit">Passwort neu setzen</button>
+      </form>
+      <p class="auth-error" id="auth-error" hidden></p>
+      <p class="auth-switch">Zurück? <a href="#" id="to-login">Anmelden</a></p>
+    `);
+    attachPassEyes();
+    document.getElementById("to-login").addEventListener("click", (e) => {
+      e.preventDefault();
+      renderLoginDrawer();
+    });
+    document.getElementById("form-forgot").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = document.getElementById("forgot-email").value.trim().toLowerCase();
+      const pass = document.getElementById("forgot-pass").value;
+      const accounts = getAccounts();
+      if (!accounts[email]) {
+        showAuthError("Kein Konto mit dieser E-Mail gefunden.");
+        return;
+      }
+      accounts[email].passHash = await hashPassword(pass);
+      saveAccounts(accounts);
+      renderLoginDrawer("Passwort aktualisiert! Melde dich jetzt mit dem neuen Passwort an.");
     });
   }
 
