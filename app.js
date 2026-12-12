@@ -623,6 +623,7 @@
       if (state.view === "italienisch" && !recipe.tags.includes("Italienisch")) return false;
       if (state.view === "afrikanisch" && !recipe.tags.includes("Afrika")) return false;
       if (state.view === "gutapp" && !recipe.tags.includes("Gut App")) return false;
+      if (state.view === "spanisch" && !recipe.tags.includes("Spanisch")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -652,6 +653,8 @@
         link.classList.toggle("active", state.view === "afrikanisch");
       } else if (link.dataset.view === "gutapp") {
         link.classList.toggle("active", state.view === "gutapp");
+      } else if (link.dataset.view === "spanisch") {
+        link.classList.toggle("active", state.view === "spanisch");
       }
     });
   }
@@ -736,6 +739,7 @@
     else if (state.view === "italienisch") title = "Italienische Spezialitäten";
     else if (state.view === "afrikanisch") title = "Afrikanische Spezialitäten";
     else if (state.view === "gutapp") title = "Gut’ App Originale";
+    else if (state.view === "spanisch") title = "Spanische Spezialitäten";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
