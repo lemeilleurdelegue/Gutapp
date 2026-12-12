@@ -16,7 +16,6 @@
   const empty = document.getElementById("empty");
   const search = document.getElementById("search");
   const searchClear = document.getElementById("search-clear");
-  const favCount = document.getElementById("fav-count");
   const pageRecipe = document.getElementById("page-recipe");
   const recipeHeroBg = document.getElementById("recipe-hero-bg");
   const recipeTitle = document.getElementById("recipe-title");
@@ -555,7 +554,6 @@
 
   function visibleRecipes() {
     return RECIPES.filter((recipe) => {
-      if (state.view === "favorites" && !favorites.has(recipe.id)) return false;
       if (state.view === "deutsch" && !recipe.tags.includes("Deutsch")) return false;
       if (state.view === "franzoesisch" && !recipe.tags.includes("Frankreich")) return false;
       if (state.view === "englisch" && !recipe.tags.includes("England")) return false;
@@ -579,8 +577,6 @@
         link.classList.toggle("active", state.view === "all" && link.dataset.category === state.category);
       } else if (link.dataset.view === "all") {
         link.classList.toggle("active", state.view === "all" && state.category === "Alle");
-      } else if (link.dataset.view === "favorites") {
-        link.classList.toggle("active", state.view === "favorites");
       } else if (link.dataset.view === "deutsch") {
         link.classList.toggle("active", state.view === "deutsch");
       } else if (link.dataset.view === "franzoesisch") {
@@ -677,7 +673,6 @@
     else if (state.view === "italienisch") title = "Italienische Spezialitäten";
     else if (state.view === "afrikanisch") title = "Afrikanische Spezialitäten";
     else if (state.view === "gutapp") title = "Gut’ App Originale";
-    else if (state.view === "favorites") title = "Meine Favoriten";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
@@ -812,8 +807,6 @@
   window.addEventListener("hashchange", route);
 
   function render() {
-    favCount.textContent = favorites.size;
-    favCount.hidden = favorites.size === 0;
     syncNavLinks();
     renderGrid();
     if (state.page === "home") renderHome();

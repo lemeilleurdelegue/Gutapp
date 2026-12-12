@@ -788,22 +788,24 @@ body {
   gap: 8px;
 }
 
+/* Titre sur UNE seule ligne (taille compacte pour toutes les cartes) */
 .card-title {
   font-size: 1rem;
   font-weight: 700;
   flex: 1;
   min-width: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
+  white-space: nowrap;
   overflow: hidden;
+  text-overflow: ellipsis;
 }
 
+/* Description : toujours 2 lignes réservées (hauteur uniforme compacte) */
 .card-desc {
   color: var(--muted);
   font-size: 0.84rem;
   line-height: 1.4;
   flex: 1;
+  min-height: 2.8em;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
