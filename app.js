@@ -624,6 +624,16 @@
       if (state.view === "afrikanisch" && !recipe.tags.includes("Afrika")) return false;
       if (state.view === "gutapp" && !recipe.tags.includes("Gut App")) return false;
       if (state.view === "spanisch" && !recipe.tags.includes("Spanisch")) return false;
+      if (state.view === "portugiesisch" && !recipe.tags.includes("Portugal")) return false;
+      if (state.view === "international" && !recipe.tags.includes("International")) return false;
+      if (state.view === "kanadisch" && !recipe.tags.includes("Kanada")) return false;
+      if (state.view === "mexikanisch" && !recipe.tags.includes("Mexiko")) return false;
+      if (state.view === "schwedisch" && !recipe.tags.includes("Schweden")) return false;
+      if (state.view === "brasilianisch" && !recipe.tags.includes("Brasilien")) return false;
+      if (state.view === "usa" && !recipe.tags.includes("USA")) return false;
+      if (state.view === "niederlaendisch" && !recipe.tags.includes("Niederlande")) return false;
+      if (state.view === "norwegisch" && !recipe.tags.includes("Norwegen")) return false;
+      if (state.view === "finnisch" && !recipe.tags.includes("Finnland")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -655,6 +665,26 @@
         link.classList.toggle("active", state.view === "gutapp");
       } else if (link.dataset.view === "spanisch") {
         link.classList.toggle("active", state.view === "spanisch");
+      } else if (link.dataset.view === "portugiesisch") {
+        link.classList.toggle("active", state.view === "portugiesisch");
+      } else if (link.dataset.view === "international") {
+        link.classList.toggle("active", state.view === "international");
+      } else if (link.dataset.view === "kanadisch") {
+        link.classList.toggle("active", state.view === "kanadisch");
+      } else if (link.dataset.view === "mexikanisch") {
+        link.classList.toggle("active", state.view === "mexikanisch");
+      } else if (link.dataset.view === "schwedisch") {
+        link.classList.toggle("active", state.view === "schwedisch");
+      } else if (link.dataset.view === "brasilianisch") {
+        link.classList.toggle("active", state.view === "brasilianisch");
+      } else if (link.dataset.view === "usa") {
+        link.classList.toggle("active", state.view === "usa");
+      } else if (link.dataset.view === "niederlaendisch") {
+        link.classList.toggle("active", state.view === "niederlaendisch");
+      } else if (link.dataset.view === "norwegisch") {
+        link.classList.toggle("active", state.view === "norwegisch");
+      } else if (link.dataset.view === "finnisch") {
+        link.classList.toggle("active", state.view === "finnisch");
       }
     });
   }
@@ -740,6 +770,16 @@
     else if (state.view === "afrikanisch") title = "Afrikanische Spezialitäten";
     else if (state.view === "gutapp") title = "Gut’ App Originale";
     else if (state.view === "spanisch") title = "Spanische Spezialitäten";
+    else if (state.view === "portugiesisch") title = "Portugiesische Spezialitäten";
+    else if (state.view === "international") title = "Internationale Klassiker";
+    else if (state.view === "kanadisch") title = "Kanadische Spezialitäten";
+    else if (state.view === "mexikanisch") title = "Mexikanische Spezialitäten";
+    else if (state.view === "schwedisch") title = "Schwedische Spezialitäten";
+    else if (state.view === "brasilianisch") title = "Brasilianische Spezialitäten";
+    else if (state.view === "usa") title = "US-amerikanische Spezialitäten";
+    else if (state.view === "niederlaendisch") title = "Niederländische Spezialitäten";
+    else if (state.view === "norwegisch") title = "Norwegische Spezialitäten";
+    else if (state.view === "finnisch") title = "Finnische Spezialitäten";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
