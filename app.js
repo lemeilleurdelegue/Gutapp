@@ -559,6 +559,9 @@
       if (state.view === "deutsch" && !recipe.tags.includes("Deutsch")) return false;
       if (state.view === "franzoesisch" && !recipe.tags.includes("Frankreich")) return false;
       if (state.view === "englisch" && !recipe.tags.includes("England")) return false;
+      if (state.view === "italienisch" && !recipe.tags.includes("Italienisch")) return false;
+      if (state.view === "afrikanisch" && !recipe.tags.includes("Afrika")) return false;
+      if (state.view === "gutapp" && !recipe.tags.includes("Gut App")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -584,6 +587,12 @@
         link.classList.toggle("active", state.view === "franzoesisch");
       } else if (link.dataset.view === "englisch") {
         link.classList.toggle("active", state.view === "englisch");
+      } else if (link.dataset.view === "italienisch") {
+        link.classList.toggle("active", state.view === "italienisch");
+      } else if (link.dataset.view === "afrikanisch") {
+        link.classList.toggle("active", state.view === "afrikanisch");
+      } else if (link.dataset.view === "gutapp") {
+        link.classList.toggle("active", state.view === "gutapp");
       }
     });
   }
@@ -663,6 +672,9 @@
     if (state.view === "deutsch") title = "Deutsche Spezialitäten";
     else if (state.view === "franzoesisch") title = "Französische Spezialitäten";
     else if (state.view === "englisch") title = "Englische Spezialitäten";
+    else if (state.view === "italienisch") title = "Italienische Spezialitäten";
+    else if (state.view === "afrikanisch") title = "Afrikanische Spezialitäten";
+    else if (state.view === "gutapp") title = "Gut’ App Originale";
     else if (state.view === "favorites") title = "Meine Favoriten";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
