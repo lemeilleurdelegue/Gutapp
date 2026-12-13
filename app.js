@@ -634,6 +634,15 @@
       if (state.view === "niederlaendisch" && !recipe.tags.includes("Niederlande")) return false;
       if (state.view === "norwegisch" && !recipe.tags.includes("Norwegen")) return false;
       if (state.view === "finnisch" && !recipe.tags.includes("Finnland")) return false;
+      if (state.view === "japan" && !recipe.tags.includes("Japan")) return false;
+      if (state.view === "indien" && !recipe.tags.includes("Indien")) return false;
+      if (state.view === "indonesien" && !recipe.tags.includes("Indonesien")) return false;
+      if (state.view === "singapur" && !recipe.tags.includes("Singapur")) return false;
+      if (state.view === "taiwan" && !recipe.tags.includes("Taiwan")) return false;
+      if (state.view === "vietnam" && !recipe.tags.includes("Vietnam")) return false;
+      if (state.view === "suedkorea" && !recipe.tags.includes("Südkorea")) return false;
+      if (state.view === "thailand" && !recipe.tags.includes("Thailand")) return false;
+      if (state.view === "china" && !recipe.tags.includes("China")) return false;
       if (state.view === "ausstehend" && !recipe.tags.includes("Ausstehend")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
@@ -686,6 +695,24 @@
         link.classList.toggle("active", state.view === "norwegisch");
       } else if (link.dataset.view === "finnisch") {
         link.classList.toggle("active", state.view === "finnisch");
+      } else if (link.dataset.view === "japan") {
+        link.classList.toggle("active", state.view === "japan");
+      } else if (link.dataset.view === "indien") {
+        link.classList.toggle("active", state.view === "indien");
+      } else if (link.dataset.view === "indonesien") {
+        link.classList.toggle("active", state.view === "indonesien");
+      } else if (link.dataset.view === "singapur") {
+        link.classList.toggle("active", state.view === "singapur");
+      } else if (link.dataset.view === "taiwan") {
+        link.classList.toggle("active", state.view === "taiwan");
+      } else if (link.dataset.view === "vietnam") {
+        link.classList.toggle("active", state.view === "vietnam");
+      } else if (link.dataset.view === "suedkorea") {
+        link.classList.toggle("active", state.view === "suedkorea");
+      } else if (link.dataset.view === "thailand") {
+        link.classList.toggle("active", state.view === "thailand");
+      } else if (link.dataset.view === "china") {
+        link.classList.toggle("active", state.view === "china");
       } else if (link.dataset.view === "ausstehend") {
         link.classList.toggle("active", state.view === "ausstehend");
       }
@@ -783,6 +810,15 @@
     else if (state.view === "niederlaendisch") title = "Niederländische Spezialitäten";
     else if (state.view === "norwegisch") title = "Norwegische Spezialitäten";
     else if (state.view === "finnisch") title = "Finnische Spezialitäten";
+    else if (state.view === "japan") title = "Japanische Spezialitäten";
+    else if (state.view === "indien") title = "Indische Spezialitäten";
+    else if (state.view === "indonesien") title = "Indonesische Spezialitäten";
+    else if (state.view === "singapur") title = "Singapurer Spezialitäten";
+    else if (state.view === "taiwan") title = "Taiwanesische Spezialitäten";
+    else if (state.view === "vietnam") title = "Vietnamesische Spezialitäten";
+    else if (state.view === "suedkorea") title = "Koreanische Spezialitäten";
+    else if (state.view === "thailand") title = "Thailändische Spezialitäten";
+    else if (state.view === "china") title = "Chinesische Spezialitäten";
     else if (state.view === "ausstehend") title = "Ausstehende Rezepte";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
