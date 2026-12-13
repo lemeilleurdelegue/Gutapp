@@ -12800,7 +12800,7 @@ const RECIPES = [
     id: "henomby-ritra",
     title: "Hen'omby Ritra (Zébu braisé)",
     emoji: "🇲🇬",
-    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_well-fed_bull_in_Kuno_WS_AJTJ_P1070807.jpg/960px-A_well-fed_bull_in_Kuno_WS_AJTJ_P1070807.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Anana_sy_henomby.jpg/960px-Anana_sy_henomby.jpg",
     category: "Hauptgerichte",
     time: 110,
     difficulty: "Mittel",
