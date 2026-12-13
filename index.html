@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="favicon.png?v=3" />
-  <link rel="stylesheet" href="styles.css?v=2.4.7r2" />
+  <link rel="stylesheet" href="styles.css?v=2.4.8" />
 </head>
 <body>
   <header class="header">
@@ -90,6 +90,11 @@
         <button class="nav-link" data-view="suedkorea">Koreanische Spezialitäten</button>
         <button class="nav-link" data-view="thailand">Thailändische Spezialitäten</button>
         <button class="nav-link" data-view="china">Chinesische Spezialitäten</button>
+        <button class="nav-link" data-view="griechenland">Griechische Spezialitäten</button>
+        <button class="nav-link" data-view="russland">Russische Spezialitäten</button>
+        <button class="nav-link" data-view="tuerkei">Türkische Spezialitäten</button>
+        <button class="nav-link" data-view="georgien">Georgische Spezialitäten</button>
+        <button class="nav-link" data-view="peru">Peruanische Spezialitäten</button>
         <button class="nav-link" data-view="ausstehend">Ausstehende Rezepte</button>
       </nav>
       <section class="hero">
@@ -186,7 +191,7 @@
   <div class="patch-overlay" id="patch-overlay" hidden>
     <div class="patch-panel" role="dialog" aria-modal="true" aria-labelledby="patch-title">
       <div class="patch-band">Note de patch – lemeilleurdelegue</div>
-      <div class="patch-body">
+      <div class="patch-body" id="patch-note-asie">
         <div class="patch-version">
           <span class="patch-badge">v2.4.7</span>
           <h2 id="patch-title">Saveurs de l'Asie</h2>
@@ -201,6 +206,20 @@
         </p>
         <button class="patch-close" id="patch-close" type="button">C'est parti !</button>
       </div>
+      <div class="patch-body" id="patch-note-europe" hidden>
+        <div class="patch-version">
+          <span class="patch-badge">v2.4.8</span>
+          <h2 id="patch-title-europe">Saveurs d'Europe</h2>
+        </div>
+        <p class="patch-text">
+          Cher utilisateur de Gutapp, la nouvelle version <strong>2.4.8</strong> est arrivée !
+          Venez découvrir les saveurs d'Europe avec <strong>96 nouvelles recettes</strong>
+          de tous les différents pays : la <strong>Grèce</strong>, la <strong>Russie</strong>,
+          la <strong>Turquie</strong>, la <strong>Géorgie</strong>
+          et le <strong>Pérou</strong> en Amérique du Sud. Bon appétit ! 🥗
+        </p>
+        <button class="patch-close patch-close-2" id="patch-close-2" type="button">C'est parti !</button>
+      </div>
     </div>
   </div>
 
@@ -208,7 +227,7 @@
     <p>© 2026 lemeilleurdelegue – Tous droits réservés</p>
   </footer>
 
-  <script src="recipes.js?v=2.4.7"></script>
-  <script src="app.js?v=2.4.7r2"></script>
+  <script src="recipes.js?v=2.4.8"></script>
+  <script src="app.js?v=2.4.8"></script>
 </body>
 </html>

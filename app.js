@@ -643,6 +643,11 @@
       if (state.view === "suedkorea" && !recipe.tags.includes("Südkorea")) return false;
       if (state.view === "thailand" && !recipe.tags.includes("Thailand")) return false;
       if (state.view === "china" && !recipe.tags.includes("China")) return false;
+      if (state.view === "griechenland" && !recipe.tags.includes("Griechenland")) return false;
+      if (state.view === "russland" && !recipe.tags.includes("Russland")) return false;
+      if (state.view === "tuerkei" && !recipe.tags.includes("Türkei")) return false;
+      if (state.view === "georgien" && !recipe.tags.includes("Georgien")) return false;
+      if (state.view === "peru" && !recipe.tags.includes("Peru")) return false;
       if (state.view === "ausstehend" && !recipe.tags.includes("Ausstehend")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
@@ -713,6 +718,16 @@
         link.classList.toggle("active", state.view === "thailand");
       } else if (link.dataset.view === "china") {
         link.classList.toggle("active", state.view === "china");
+      } else if (link.dataset.view === "griechenland") {
+        link.classList.toggle("active", state.view === "griechenland");
+      } else if (link.dataset.view === "russland") {
+        link.classList.toggle("active", state.view === "russland");
+      } else if (link.dataset.view === "tuerkei") {
+        link.classList.toggle("active", state.view === "tuerkei");
+      } else if (link.dataset.view === "georgien") {
+        link.classList.toggle("active", state.view === "georgien");
+      } else if (link.dataset.view === "peru") {
+        link.classList.toggle("active", state.view === "peru");
       } else if (link.dataset.view === "ausstehend") {
         link.classList.toggle("active", state.view === "ausstehend");
       }
@@ -819,6 +834,11 @@
     else if (state.view === "suedkorea") title = "Koreanische Spezialitäten";
     else if (state.view === "thailand") title = "Thailändische Spezialitäten";
     else if (state.view === "china") title = "Chinesische Spezialitäten";
+    else if (state.view === "griechenland") title = "Griechische Spezialitäten";
+    else if (state.view === "russland") title = "Russische Spezialitäten";
+    else if (state.view === "tuerkei") title = "Türkische Spezialitäten";
+    else if (state.view === "georgien") title = "Georgische Spezialitäten";
+    else if (state.view === "peru") title = "Peruanische Spezialitäten";
     else if (state.view === "ausstehend") title = "Ausstehende Rezepte";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
@@ -1321,26 +1341,47 @@
   drawerClose.addEventListener("click", closeDrawer);
   drawerBackdrop.addEventListener("click", closeDrawer);
 
-  // ===== Patch-Notes-Overlay =====
+  // ===== Patch-Notes-Overlay (file : Asie 2.4.7 puis Europe 2.4.8) =====
   const patchOverlay = document.getElementById("patch-overlay");
-  const patchClose = document.getElementById("patch-close");
-  const PATCH_KEY = "gutapp-patchnotes-2.4.7";
+  const PATCH_NOTES = [
+    { key: "gutapp-patchnotes-2.4.7", el: "patch-note-asie" },
+    { key: "gutapp-patchnotes-2.4.8", el: "patch-note-europe" },
+  ];
   let patchShown = false;
+  let currentNote = null;
+  function nextPatchNote() {
+    for (const n of PATCH_NOTES) {
+      try {
+        if (sessionStorage.getItem(n.key)) continue;
+      } catch (e) {}
+      return n;
+    }
+    return null;
+  }
   function showPatchNotes() {
     if (patchShown) return;
-    try {
-      if (sessionStorage.getItem(PATCH_KEY)) return;
-    } catch (e) {}
+    const n = nextPatchNote();
+    if (!n) return;
     patchShown = true;
+    currentNote = n;
+    PATCH_NOTES.forEach((x) => { document.getElementById(x.el).hidden = x !== n; });
     patchOverlay.hidden = false;
   }
   function closePatchNotes() {
     patchOverlay.hidden = true;
-    try {
-      sessionStorage.setItem(PATCH_KEY, "1");
-    } catch (e) {}
+    patchShown = false;
+    if (currentNote) {
+      try {
+        sessionStorage.setItem(currentNote.key, "1");
+      } catch (e) {}
+      currentNote = null;
+      setTimeout(showPatchNotes, 350);
+    }
   }
-  patchClose.addEventListener("click", closePatchNotes);
+  const patchClose1 = document.getElementById("patch-close");
+  const patchClose2 = document.getElementById("patch-close-2");
+  if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
+  if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });
