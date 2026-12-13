@@ -854,6 +854,13 @@ body {
   color: var(--muted);
   font-size: 0.82rem;
   margin-top: auto;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.card-meta > * {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .card-stars {
@@ -1426,7 +1433,13 @@ body {
   .card-meta {
     font-size: 0.76rem;
     gap: 10px;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    overflow: hidden;
+  }
+
+  .card-meta > * {
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .card-stars {
