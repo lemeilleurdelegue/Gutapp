@@ -648,6 +648,15 @@
       if (state.view === "tuerkei" && !recipe.tags.includes("Türkei")) return false;
       if (state.view === "georgien" && !recipe.tags.includes("Georgien")) return false;
       if (state.view === "peru" && !recipe.tags.includes("Peru")) return false;
+      if (state.view === "marokko" && !recipe.tags.includes("Marokko")) return false;
+      if (state.view === "aegypten" && !recipe.tags.includes("Ägypten")) return false;
+      if (state.view === "aethiopien" && !recipe.tags.includes("Äthiopien")) return false;
+      if (state.view === "senegal" && !recipe.tags.includes("Senegal")) return false;
+      if (state.view === "kamerun" && !recipe.tags.includes("Kamerun")) return false;
+      if (state.view === "algerien" && !recipe.tags.includes("Algerien")) return false;
+      if (state.view === "madagaskar" && !recipe.tags.includes("Madagaskar")) return false;
+      if (state.view === "ghana" && !recipe.tags.includes("Ghana")) return false;
+      if (state.view === "nigeria" && !recipe.tags.includes("Nigeria")) return false;
       if (state.view === "ausstehend" && !recipe.tags.includes("Ausstehend")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
@@ -728,6 +737,24 @@
         link.classList.toggle("active", state.view === "georgien");
       } else if (link.dataset.view === "peru") {
         link.classList.toggle("active", state.view === "peru");
+      } else if (link.dataset.view === "marokko") {
+        link.classList.toggle("active", state.view === "marokko");
+      } else if (link.dataset.view === "aegypten") {
+        link.classList.toggle("active", state.view === "aegypten");
+      } else if (link.dataset.view === "aethiopien") {
+        link.classList.toggle("active", state.view === "aethiopien");
+      } else if (link.dataset.view === "senegal") {
+        link.classList.toggle("active", state.view === "senegal");
+      } else if (link.dataset.view === "kamerun") {
+        link.classList.toggle("active", state.view === "kamerun");
+      } else if (link.dataset.view === "algerien") {
+        link.classList.toggle("active", state.view === "algerien");
+      } else if (link.dataset.view === "madagaskar") {
+        link.classList.toggle("active", state.view === "madagaskar");
+      } else if (link.dataset.view === "ghana") {
+        link.classList.toggle("active", state.view === "ghana");
+      } else if (link.dataset.view === "nigeria") {
+        link.classList.toggle("active", state.view === "nigeria");
       } else if (link.dataset.view === "ausstehend") {
         link.classList.toggle("active", state.view === "ausstehend");
       }
@@ -839,6 +866,15 @@
     else if (state.view === "tuerkei") title = "Türkische Spezialitäten";
     else if (state.view === "georgien") title = "Georgische Spezialitäten";
     else if (state.view === "peru") title = "Peruanische Spezialitäten";
+    else if (state.view === "marokko") title = "Marokkanische Spezialitäten";
+    else if (state.view === "aegypten") title = "Ägyptische Spezialitäten";
+    else if (state.view === "aethiopien") title = "Äthiopische Spezialitäten";
+    else if (state.view === "senegal") title = "Senegalesische Spezialitäten";
+    else if (state.view === "kamerun") title = "Kamerunische Spezialitäten";
+    else if (state.view === "algerien") title = "Algerische Spezialitäten";
+    else if (state.view === "madagaskar") title = "Madagassische Spezialitäten";
+    else if (state.view === "ghana") title = "Ghanaische Spezialitäten";
+    else if (state.view === "nigeria") title = "Nigerianische Spezialitäten";
     else if (state.view === "ausstehend") title = "Ausstehende Rezepte";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
@@ -1341,11 +1377,12 @@
   drawerClose.addEventListener("click", closeDrawer);
   drawerBackdrop.addEventListener("click", closeDrawer);
 
-  // ===== Patch-Notes-Overlay (file : Asie 2.4.7 puis Europe 2.4.8) =====
+  // ===== Patch-Notes-Overlay (file : Asie 2.4.7 puis Europe 2.4.8 puis Afrique 2.4.9) =====
   const patchOverlay = document.getElementById("patch-overlay");
   const PATCH_NOTES = [
     { key: "gutapp-patchnotes-2.4.7", el: "patch-note-asie" },
     { key: "gutapp-patchnotes-2.4.8", el: "patch-note-europe" },
+    { key: "gutapp-patchnotes-2.4.9", el: "patch-note-afrique" },
   ];
   let patchShown = false;
   let currentNote = null;
@@ -1380,8 +1417,10 @@
   }
   const patchClose1 = document.getElementById("patch-close");
   const patchClose2 = document.getElementById("patch-close-2");
+  const patchClose3 = document.getElementById("patch-close-3");
   if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
   if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
+  if (patchClose3) patchClose3.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });
