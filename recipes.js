@@ -59,7 +59,7 @@ const RECIPES = [
     description: "Knackiger Salat mit gegrilltem Hähnchen, Croûtons und hausgemachtem Dressing.",
     ingredients: ["2 Römersalat","4 Hähnchenbrustfilets","120 g Parmesanhobel","4 Scheiben Landbrot","2 Knoblauchzehe","Dressing: 1 Eigelb","2 EL Senf","4 Sardellen","2 EL Zitronensaft","100 ml Öl, Salz, Pfeffer"],
     steps: ["2 Hähnchenbrustfilets flach klopfen, mit Salz, Pfeffer und etwas Paprikapulver würzen. In einer Pfanne mit 1 EL Öl je Seite 4–5 Minuten goldbraun braten, dann in Streifen schneiden und abkühlen lassen.","Für die Croutons 3 Scheiben Toastbrot in 1,5 cm Würfel schneiden. In einer Pfanne mit 2 EL Öl und 1 gepresster Knoblauchzehe bei mittlerer Hitze 4–5 Minuten knusprig rösten, dabei häufig wenden.","Für das Dressing 1 Knoblauchzehe fein reiben, mit 2 Sardellenfilets (fein gehackt), 1 Eigelb, 1 TL Senf, 2 EL Zitronensaft, 1 TL Worcestershire-Sauce und 80 ml neutralem Öl mit dem Schneebesen zu einer cremigen Emulsion aufschlagen. 30 g frisch geriebenen Parmesan unterrühren, mit Salz und Pfeffer abschmecken.","2 romana-Salatherzen waschen, trocken schütteln und in mundgerechte Stücke zupfen.","Salat in einer großen Schüssel mit der Hälfte des Dressings vermischen, sodass jedes Blatt glänzt.","Auf Tellern anrichten: Salat, warme Hähnchenstreifen, Croutons und 30 g Parmesanhobel darauf verteilen."],
-    tags: ["International", "Schnell","Leicht"],
+    tags: ["Ausstehend", "Schnell","Leicht"],
     tips: ["Wichtig: Die Blätter vollständig trocknen, sonst haftet das Dressing nicht.","Restliches Dressing extra dazu servieren und sofort genießen, damit die Croutons knusprig bleiben."]
   },
   {
@@ -153,7 +153,7 @@ const RECIPES = [
     description: "Cremiger Kichererbsen-Dip mit Tahini – ideal für die Party.",
     ingredients: ["1 Dose Kichererbsen (400 g)","2 EL Tahini (Sesampaste)","1⅓ EL Zitronensaft","1 Knoblauchzehe","2⅔ EL Olivenöl","Paprika, Kreuzkümmel, Salz"],
     steps: ["250 g getrocknete Kichererbsen über Nacht in reichlich Wasser einweichen (oder 2 Dosen à 400 g verwenden – dann Schritt 2 überspringen).","Eingeweichte Kichererbsen in frischem Wasser 45–60 Minuten weich kochen, abgießen und abkühlen lassen. Für extra-feines Hummus die Hälfte der Hülsen zwischen den Fingern abreiben – sie schwimmen im Wasser oben auf.","2 Knoblauchzehen in 60 ml Zitronensaft geben und 10 Minuten stehen lassen – der Zitronensaft mildert die Schärfe des rohen Knoblauchs.","Kichererbsen, Knoblauch-Zitronen-Mischung, 120 g Tahini (Sesampaste), 4 EL Olivenöl, 1 TL Kreuzkümmel und 1 TL Salz in den Mixer geben und glatt schleifen.","Nach und nach 60–90 ml Eiswasser einlaufen lassen und weiter mixen, bis das Hummus hell, luftig und seidig glatt ist – das dauert 3–4 Minuten, länger als man denkt.","Mit Salz und Zitronensaft abschmecken. In eine Schale füllen, mit dem Löffelrücken eine Spirale ziehen, Olivenöl darüber gießen.","Mit Paprikapulver, gehackter Petersilie und ganzen Kichererbsen garnieren."],
-    tags: ["International", "Vegan","Schnell","Party"],
+    tags: ["Ausstehend", "Vegan","Schnell","Party"],
     tips: ["Mit warmem Fladenbrot servieren."]
   },
   {
@@ -184,7 +184,7 @@ const RECIPES = [
     description: "Ein vitaminreicher, erfrischender Smoothie – in 10 Minuten fertig.",
     ingredients: ["600 g Beeren (frisch oder TK)","2 Banane","400 ml Milch (oder Pflanzendrink)","4 EL Joghurt","2 EL Honig"],
     steps: ["200 gemischte Beeren (frisch oder gefroren), 1 Banane in Stücken und 1 Apfel ohne Kerngehäuse grob zerkleinern.","Alle Früchte mit 200 ml Joghurt, 150 ml Milch (oder Pflanzendrink) und 1 TL Honig in den Mixer geben.","Auf höchster Stufe 45–60 Sekunden mixen, bis keine Stücke mehr sichtbar sind und der Smoothie samtig glatt ist.","Konsistenz prüfen: Zu dick? Etwas mehr Milch zugeben. Zu flüssig? Eine halbe gefrorene Banane oder ein paar Eiswürfel nachmixen.","In große Gläser füllen und sofort trinken – Smoothies verlieren innerhalb weniger Minuten Frische und Farbe."],
-    tags: ["Vegan möglich","Schnell","Vitaminreich"],
+    tags: ["International", "Vegan möglich","Schnell","Vitaminreich"],
     tips: ["Nach Belieben mit frischen Beeren, Minze oder Haferflocken garnieren."]
   },
   {
@@ -277,7 +277,7 @@ const RECIPES = [
     description: "Schnelle, cremige Tomatensuppe mit Basilikum – einfach und lecker.",
     ingredients: ["800 g stückige Tomaten (Dose) oder 1 kg frische Tomaten","1 Zwiebel","1 Knoblauchzehe","500 ml Gemüsebrühe","100 ml Sahne","Basilikum, Salz, Pfeffer","1 TL Zucker"],
     steps: ["1 kg reife Tomaten waschen, den Strunk entfernen und vierteln. 1 Zwiebel und 1 Knoblauchzehe fein würfeln.","2 EL Olivenöl in einem Topf erhitzen. Zwiebeln darin 4 Minuten glasig dünsten, Knoblauch 1 Minute mitbraten.","Tomaten zugeben und 5 Minuten bei mittlerer Hitze mitbraten, bis sie Saft abgeben. 1 TL Zucker und eine Prise Salz zugeben – das hebt die Säure.","Mit 500 ml Gemüsebrühe ablöschen, 1 TL getrockneten Oregano oder 5 Basilikumblätter zugeben und 20 Minuten zugedeckt köcheln lassen.","Mit dem Stabmixer glatt pürieren. Durch ein Sieb streichen für besonders seidige Textur (optional).","Mit 100 ml Sahne verfeinern, mit Salz, Pfeffer und 1 Prise Zucker abschmecken.","In Schüsseln füllen und mit Basilikumblättern, einem Klecks Sahne und Croûtons servieren."],
-    tags: ["Vegetarisch","Schnell","Glutenfrei"]
+    tags: ["International", "Vegetarisch","Schnell","Glutenfrei"]
   },
   {
     id: "koenigsberger-klopse",
@@ -3640,7 +3640,7 @@ const RECIPES = [
     description: "Knusprige Kichererbsen-Bällchen aus dem Nahen Osten: außen goldbraun, innen grün-würzig – im Pita mit Tahini ein Klassiker.",
     ingredients: ["250 g getrocknete Kichererbsen (über Nacht eingeweicht)", "1 Zwiebel", "4 Knoblauchzehen", "1 Bund Petersilie", "1 Bund Koriander", "1 TL Cumin", "1 TL Koriandersamen (gemahlen)", "1/2 TL Chili", "1 TL Salz", "1/2 TL Backpulver", "Öl zum Frittieren"],
     steps: ["Eingeweichte Kichererbsen gut abtropfen lassen. Mit Zwiebel, Knoblauch, Kräutern und Gewürzen im Fleischwolf oder Mixer fein hacken (nicht pürieren – die Masse muss körnig sein!).", "Masse 30 Minuten kühlen. Backpulver erst kurz vorm Frittieren unterkneten.", "Mit feuchten Händen kleine Bällchen (ca. 3 cm) formen.", "Öl auf 175 °C erhitzen und Falafel portionsweise 3–4 Minuten goldbraun frittieren.", "Auf Küchenpapier abtropfen lassen. Im Pita-Brot mit Tahini, Salat und Tomaten servieren."],
-    tags: ["International", "Vegan", "Streetfood"],
+    tags: ["Ausstehend", "Vegan", "Streetfood"],
     tips: ["NIEMALS gekochte Kichererbsen aus der Dose nehmen – sie werden zu Brei. Nur eingeweichte rohe funktionieren."]
   },
   {
@@ -3656,7 +3656,7 @@ const RECIPES = [
     description: "Thailands Nationalgericht: gebratene Reisnudeln mit Garnelen, Erdnüssen, Limette und dem perfekten süß-sauer-salzigen Gleichgewicht.",
     ingredients: ["250 g Reisnudeln (flach, 3–5 mm)", "300 g Garnelen", "2 Eier", "100 g geröstete Erdnüsse", "3 Knoblauchzehen", "2 Frühlingszwiebeln", "100 g Sprossen", "Für die Sauce: 3 EL Fischsauce", "2 EL Tamarindenpaste", "2 EL Palmzucker (oder brauner Zucker)", "Limette", "Chiliflocken zum Servieren"],
     steps: ["Nudeln in warmem Wasser 30 Minuten einweichen (nicht kochen!), abtropfen. Sauce-Zutaten verrühren, bis der Zucker gelöst ist.", "Wok stark erhitzen, Öl zugeben. Garnelen 2 Minuten braten, beiseitelegen.", "Knoblauch kurz anrösten, Nudeln und Sauce zugeben, 2 Minuten schwenken.", "Nudeln zur Seite schieben, Eier in die Mitte schlagen, kurz rühren, dann alles vermengen.", "Garnelen, Sprossen und Frühlingszwiebeln zugeben, 1 Minute schwenken. Mit Erdnüssen, Limette und Chiliflocken servieren."],
-    tags: ["International", "Schnell"],
+    tags: ["Ausstehend", "Schnell"],
     tips: ["Pad Thai muss schnell gehen: alle Zutaten bereitstellen, bevor der Wok heiß wird – in 5 Minuten ist das Gericht fertig."]
   },
   {
@@ -3672,7 +3672,7 @@ const RECIPES = [
     description: "Hawaiis Rohkost-Bowl: marinierte rohe Thunfischwürfel auf Reis mit Avocado, Edamame und Sesam – frisch wie der Pazifik.",
     ingredients: ["250 g Sushi-Qualität Thunfisch (Sashimi!)", "200 g Sushi-Reis (gekocht)", "1 Avocado", "100 g Edamame", "1/2 Gurke", "2 EL Sojasauce", "1 EL Sesamöl", "1 TL Sesamsamen", "1 Frühlingszwiebel", "1 TL Ingwer (gerieben)", "Optional: Nori-Streifen", "Mayonnaise"],
     steps: ["Thunfisch in 1,5-cm-Würfel schneiden (nur Sushi-Qualität verwenden!).", "Marinade aus Sojasauce, Sesamöl und Ingwer verrühren. Thunfisch 10 Minuten darin marinieren (nicht länger!).", "Reis in Schälchen füllen. Avocado, Gurke und Edamame dekorativ anrichten.", "Marinierten Thunfisch obendrauf, mit Sesamsamen und Frühlingszwiebeln bestreuen. Sofort servieren."],
-    tags: ["International", "Roh", "Schnell"],
+    tags: ["Ausstehend", "Roh", "Schnell"],
     tips: ["Der Thunfisch muss Sushi-Qualität haben (fragen Sie beim Fischhändler) – normale Thunfischsteaks nie roh essen!"]
   },
   {
@@ -3688,7 +3688,7 @@ const RECIPES = [
     description: "Das russische Adelsgericht aus dem 19. Jahrhundert: zarte Rinderstreifen in Senf-Sahne-Sauce mit Champignons – weltberühmt seit 1891.",
     ingredients: ["600 g Rinderfilet oder Entrecôte (in Streifen)", "300 g Champignons", "1 Zwiebel", "2 Knoblauchzehen", "200 g Saure Sahne", "1 EL Tomatenmark", "1 EL Senf", "200 ml Rinderbrühe", "Butter", "Mehl zum Binden", "Salz", "Pfeffer", "Paprikapulver", "Petersilie", "Reis oder Nudeln"],
     steps: ["Fleisch trocken tupfen, salzen und pfeffern. In sehr heißer Pfanne mit Butter portionsweise 1–2 Minuten scharf anbraten, beiseitelegen (es muss rosa bleiben!).", "Champignons und Zwiebeln im Bratfett 5–8 Minuten braun braten. Knoblauch und Tomatenmark 1 Minute mitrösten.", "Brühe angießen, Senf einrühren, 5 Minuten einkochen. Saure Sahne einrühren, nicht mehr kochen lassen (sonst gerinnt sie).", "Fleisch samt Fleischsaft zurück in die Pfanne, 1 Minute ziehen lassen. Mit Paprika, Salz und Pfeffer abschmecken.", "Mit Petersilie bestreuen und mit Reis oder Butter-Nudeln servieren."],
-    tags: ["International", "Klassiker"],
+    tags: ["Ausstehend", "Klassiker"],
     tips: ["Das Fleisch nur kurz braten und am Ende zurückgeben – überbratenes Filet ist zäh, das ruiniert das ganze Gericht."]
   },
   {
@@ -3704,7 +3704,7 @@ const RECIPES = [
     description: "Die chinesische Klassik: gefüllte Teigtaschen in klarer, aromatischer Brühe – jede Wonton ist ein kleines Geschenk.",
     ingredients: ["24 Wonton-Hüllen (Asialaden)", "200 g Hackfleisch (Schwein oder Huhn)", "2 Frühlingszwiebeln", "1 EL Sojasauce", "1 TL Ingwer", "1 TL Sesamöl", "Für die Brühe: 1", "2 l Hühnerbrühe", "2 EL Sojasauce", "1 TL Sesamöl", "Ingwerscheiben", "Bok Choy oder Spinat", "Frühlingszwiebeln zum Servieren"],
     steps: ["Hackfleisch mit Sojasauce, Ingwer, Sesamöl und fein geschnittenen Frühlingszwiebeln vermengen.", "Je 1 TL Füllung in die Mitte einer Wonton-Hülle setzen. Ränder mit Wasser bestreichen, falten und gut andrücken (Halbmond oder Taschenform).", "Brühe mit Ingwer und Sojasauce aufkochen. Wontons zugeben und 5–6 Minuten sanft köcheln, bis sie an der Oberfläche schwimmen.", "Blattgemüse in die Suppe geben, 1 Minute mitgaren. Mit Frühlingszwiebeln und Sesamöl servieren."],
-    tags: ["International", "Suppe"],
+    tags: ["Ausstehend", "Suppe"],
     tips: ["Gefaltete Wontons kann man portionsweise einfrieren – direkt aus dem Gefrierfach in die kochende Suppe geben (nur 1 Minute länger garen)."]
   },
   {
@@ -3720,7 +3720,7 @@ const RECIPES = [
     description: "Griechenlands berühmtester Dip: cremiger Joghurt mit Gurke, Knoblauch und Olivenöl – zu Fleisch, Brot oder einfach mit Löffel.",
     ingredients: ["500 g griechischer Joghurt (10 %)", "1 Salatgurke", "4 Knoblauchzehen", "3 EL Olivenöl", "1 EL Rotweinessig", "1 TL Salz", "Dill oder Minze (frisch)"],
     steps: ["Gurke raspeln (mit Schale), mit 1 TL Salz vermengen und 10 Minuten stehen lassen. In einem Tuch kräftig ausdrücken – dieser Schritt ist entscheidend!", "Joghurt mit gepresstem Knoblauch, Olivenöl und Essig verrühren.", "Ausgedrückte Gurke unterheben. Dill oder Minze hacken und zugeben.", "Mindestens 30 Minuten kühlen, damit die Aromen sich verbinden. Mit Olivenöl beträufelt servieren."],
-    tags: ["International", "Vegetarisch", "Schnell"],
+    tags: ["Ausstehend", "Vegetarisch", "Schnell"],
     tips: ["Die Gurke muss wirklich ausgedrückt werden – sonst wird das Tzatziki wässrig. Wer es eilig hat: Gurke in der Salatschleuder trocknen."]
   },
   {
@@ -3736,7 +3736,7 @@ const RECIPES = [
     description: "Griechenlands Auflauf-Königin: Auberginen und würziges Hackfleisch unter goldener Béchamel – ein Sonntagsessen fürs ganze Dorf.",
     ingredients: ["3 Auberginen", "600 g Hackfleisch (Lamm oder Rind)", "1 Zwiebel", "3 Knoblauchzehen", "400 g passierte Tomaten", "1 TL Zimt", "2 EL Olivenöl", "Für die Béchamel: 50 g Butter", "50 g Mehl", "500 ml Milch", "1 Eigelb", "50 g Käse (gerieben)", "Muskat"],
     steps: ["Auberginen in 1-cm-Scheiben schneiden, salzen, 30 Minuten Wasser ziehen lassen, trocken tupfen und in Olivenöl braten (oder bei 220 °C mit Öl 20 Min backen – gesünder!).", "Hackfleisch mit Zwiebel und Knoblauch krümelig anbraten. Tomaten und Zimt zugeben, 20 Minuten einkochen, bis die Masse dick ist.", "Für die Béchamel Butter und Mehl anschwitzen, Milch nach und nach einrühren, 5 Minuten kochen. Vom Herd nehmen, Eigelb und Käse einrühren, mit Muskat würzen.", "In eine Auflaufform schichten: Auberginen, Hackfleisch, Auberginen. Béchamel obendrauf glatt streichen.", "Bei 180 °C 45 Minuten backen, bis die Oberfläche goldbraun ist. 15 Minuten ruhen lassen vor dem Anschneiden."],
-    tags: ["International", "Auflauf", "Klassiker"],
+    tags: ["Ausstehend", "Auflauf", "Klassiker"],
     tips: ["Die Moussaka braucht 15 Minuten Ruhe nach dem Backen – sonst fällt sie beim Anschneiden zusammen."]
   },
   {
@@ -3752,7 +3752,7 @@ const RECIPES = [
     description: "Gefüllte Weinblätter aus Griechenland: Reis mit Kräutern in zarten Blättern – kalt mit Zitronenöl das beste Vorspeisen-Plattenmitglied.",
     ingredients: ["40 eingelegte Weinblätter (Glas)", "150 g Rundkornreis", "1 Zwiebel", "3 Frühlingszwiebeln", "1 Bund Dill", "1 Bund Minze", "100 ml Olivenöl", "Saft 1 Zitrone", "500 ml Gemüsebrühe", "Salz", "Pfeffer"],
     steps: ["Weinblätter in kaltem Wasser abspülen und abtropfen (sie sind eingelegt und salzig). Stiele entfernen.", "Reis mit fein gehackten Zwiebeln, Frühlingszwiebeln, Kräutern, der Hälfte des Öls, Salz und Pfeffer vermengen (Rreis bleibt roh – er gart in den Blättern).", "Je 1 TL Füllung auf ein Blatt (glänzende Seite nach unten), Seiten einschlagen und fest aufrollen.", "Röllchen eng in einen Topf legen (dichte Schicht, damit sie nicht aufgehen). Öl und Zitronensaft darüber, mit Brühe bedecken. Einen Teller auf die Röllchen drücken.", "30 Minuten sanft köcheln. Abkühlen lassen und kalt mit Zitronenspalten und Olivenöl servieren."],
-    tags: ["International", "Vegan"],
+    tags: ["Ausstehend", "Vegan"],
     tips: ["Rollst du die Dolmades mit der glänzenden Seite nach außen, werden sie schön glänzend – die matte Seite zeigt nach innen."]
   },
   {
@@ -3768,7 +3768,7 @@ const RECIPES = [
     description: "Der chinesische Neujahrs-Klassiker: knusprige Teigtaschen mit Gemüsefüllung, selbstgerollt und goldbraun frittiert.",
     ingredients: ["12 Frühlingsrollen-Teigblätter (Asialaden)", "100 g Kohl (fein geschnitten)", "2 Karotten", "100 g Sojasprossen", "3 Frühlingszwiebeln", "2 EL Sojasauce", "1 TL Sesamöl", "1 EL Speisestärke (in 2 EL Wasser)", "Öl zum Frittieren"],
     steps: ["Gemüse in feine Streifen schneiden. In einer Pfanne mit Sesamöl 3 Minuten scharf anbraten – es darf noch knackig sein! Mit Sojasauce würzen, komplett abkühlen lassen (wichtig: warme Füllung weicht den Teig auf!).", "Je 2 EL Füllung auf ein Teigblatt (Ecke zu dir zeigend), Seiten einschlagen und fest aufrollen. Endrand mit Stärkemilch kleben.", "Öl auf 180 °C erhitzen. Rollen portionsweise 4–5 Minuten frittieren, bis sie goldbraun und knusprig sind (einmal wenden).", "Auf Küchenpapier abtropfen lassen. Mit süßer Chilisauce servieren."],
-    tags: ["International", "Vegan möglich", "Party"],
+    tags: ["Ausstehend", "Vegan möglich", "Party"],
     tips: ["Nicht zu viel Füllung nehmen – volle Rollen platzen beim Frittieren und das Öl spritzt."]
   },
   {
@@ -3784,7 +3784,7 @@ const RECIPES = [
     description: "Thailands Grill-Spieße mit Erdnusssauce: süß, würzig, rauchig – das beliebteste Streetfood Südostasiens.",
     ingredients: ["600 g Hähnchenbrust", "12 Holzspieße (eingeweicht)", "Für die Marinade: 200 ml Kokosmilch", "2 EL Currypulver", "2 EL Fischsauce", "1 TL Kurkuma", "1 EL Zucker", "Für die Erdnusssauce: 200 g Erdnussbutter", "200 ml Kokosmilch", "2 EL Fischsauce", "1 EL Limettensaft", "1 EL brauner Zucker", "Chili"],
     steps: ["Hähnchen in lange, dünne Streifen schneiden. Alle Marinaden-Zutaten verrühren, Fleisch 2 Stunden darin marinieren.", "Fleisch auf Spieße stecken (zickzack-förmig).", "Erdnusssauce: alle Zutaten in einem Topf bei kleiner Hitze verrühren, 5 Minuten sanft köcheln, bis sie cremig ist. Nach Geschmack mit Chili schärfen.", "Spieße auf dem Grill (oder in der Grillpfanne) je Seite 2–3 Minuten grillen, bis sie karamellig gebräunt sind. Mit Erdnusssauce servieren."],
-    tags: ["International", "Grillen", "Party"],
+    tags: ["Ausstehend", "Grillen", "Party"],
     tips: ["Holzspieße 30 Minuten in Wasser einweichen, sonst verbrennen sie auf dem Grill."]
   },
   {
@@ -3800,7 +3800,7 @@ const RECIPES = [
     description: "Indiens Festessen-Reis: duftende Basmati-Schichten mit mariniertem Hähnchen, Safran und gebratenen Zwiebeln – jedes Korn getrennt.",
     ingredients: ["500 g Basmatireis", "700 g Hähnchenschenkel", "300 g Joghurt", "2 EL Biryani-Masala (oder Garam Masala)", "1 TL Kurkuma", "1 TL Chili", "3 Zwiebeln", "4 Knoblauchzehen", "1 EL Ingwer", "Safran in 50 ml warmer Milch", "60 g Ghee oder Butter", "Frischer Koriander", "Minze", "1 TL Salz"],
     steps: ["Hähnchen mit Joghurt, Hälfte der Gewürze, Knoblauch und Ingwer marinieren – mindestens 2 Stunden.", "Zwiebeln in Ghee goldbraun braten (10–15 Minuten), die Hälfte beiseitelegen (die werden kross über den Reis gestreut).", "Mariniertes Hähnchen im Topf 20 Minuten kochen, bis die Sauce dick ist. Beiseitestellen.", "Reis in Salzwasser 6 Minuten vorkochen (nur zur Hälfte gegart!), abtropfen.", "Im großen Topf schichten: Hähnchen, Reis, Safranmilch, gebratene Zwiebeln, Kräuter. Deckel drauf, bei kleinster Hitze 20 Minuten dämpfen (Dum-Methode). Vor dem Servieren vom Boden auf schichten."],
-    tags: ["International", "Festlich"],
+    tags: ["Ausstehend", "Festlich"],
     tips: ["Der Reis darf nur halbgar vorgekocht werden – er gart beim Dämpfen fertig und bleibt dadurch perfekt körnig."]
   },
   {
@@ -3816,7 +3816,7 @@ const RECIPES = [
     description: "Japans Seelenessen: Nudeln in klarer Sojasauce-Brühe mit weichem Ei, Schweinebauch und knusprigem Gemüse – die eigene Ramen-Bar zu Hause.",
     ingredients: ["2 Portionen Ramen-Nudeln (frisch)", "600 ml Hühnerbrühe (kräftig)", "2 EL Sojasauce", "1 EL Mirin", "2 Scheiben Chashu-Schweinebauch (oder knusprig gebratener Speck)", "2 Eier (6,5 Minuten gekocht, geschält)", "1 Frühlingszwiebel", "Noriblatt", "Sesamsamen", "100 g Spinat oder Pak Choi"],
     steps: ["Eier 6,5 Minuten kochen, in Eiswasser abschrecken, schälen. In Sojasauce + Mirin 30 Minuten marinieren (Ajitsuke Tamago).", "Brühe mit Sojasauce und Mirin aufkochen – sie muss kräftig und heiß sein (nicht kochen lassen nach dem Würzen).", "Nudeln nach Packungsanweisung kochen (meist 2–3 Minuten), gut abtropfen.", "Nudeln in große Schalen füllen, heiße Brühe darüber gießen. Schweinebauch, halbiertes Ei, Spinat und Frühlingszwiebeln dekorativ anrichten.", "Mit Nori-Stück und Sesamsamen servieren – sofort, die Nudeln warten nicht!"],
-    tags: ["International", "Suppe"],
+    tags: ["Ausstehend", "Suppe"],
     tips: ["Die Brühe ist alles: wenn die Zeit fehlt, gute Instant-Brühe mit Kombu-Alge und Pilzen 15 Minuten ziehen lassen."]
   },
   {
@@ -3832,7 +3832,7 @@ const RECIPES = [
     description: "Japans Pfannkuchen-Taschen: unten knusprig goldbraun, oben weich gedämpft – einmal probieren, immer wieder machen.",
     ingredients: ["24 Gyoza-Hüllen (Asialaden)", "200 g Schweinehack", "100 g Chinakohl (fein gehackt, gesalzen und ausgedrückt)", "2 Frühlingszwiebeln", "1 TL Ingwer", "1 Knoblauchzehe", "1 EL Sojasauce", "1 TL Sesamöl", "Für die Sauce: Sojasauce + Reisessig + Chiliöl", "Öl und 100 ml Wasser zum Braten"],
     steps: ["Hackfleisch mit ausgedrücktem Kohl, Frühlingszwiebeln, Ingwer, Knoblauch, Sojasauce und Sesamöl kräftig vermengen (5 Minuten kneten – die Masse wird bindig).", "Je 1 TL Füllung in die Mitte einer Hülle. Ränder mit Wasser befeuchten, falten und 5–6 Falten drücken (Halbmond).", "Öl in einer beschichteten Pfanne erhitzen. Gyoza eng nebeneinander aufstellen, 3 Minuten anbraten, bis die Böden goldbraun sind.", "100 ml Wasser angießen, sofort Deckel drauf. 6–7 Minuten dämpfen, bis das Wasser verdampft ist. Deckel ab, noch 1 Minute braten, bis die Böden wieder knusprig sind.", "Mit Sojasauce-Essig-Chiliöl dippen."],
-    tags: ["International", "Party"],
+    tags: ["Ausstehend", "Party"],
     tips: ["Die Falten-Falttechnik braucht Übung – auch ein einfacher Halbmond schmeckt genauso gut."]
   },
   {
@@ -3848,7 +3848,7 @@ const RECIPES = [
     description: "Koreas bunte Reisschale: Reis mit separat gewürztem Gemüse, Rindfleisch und Spiegelei – untermischt mit scharfer Gochujang-Sauce.",
     ingredients: ["300 g Reis (gekocht)", "200 g Rinderhack oder -streifen", "100 g Spinat", "1 Karotte", "100 g Sojasprossen", "1 Zucchini", "2 Eier", "2 EL Gochujang (koreanische Chilipaste)", "1 EL Sesamöl", "1 TL Sesamsamen", "Sojasauce", "Knoblauch", "Zucker zum Würzen"],
     steps: ["Jedes Gemüse separat in Sesamöl 2–3 Minuten braten und jeweils mit etwas Sojasauce und Knoblauch würzen (die Einzelwürzung ist das Geheimnis!).", "Rindfleisch mit Sojasauce, Zucker und Knoblauch marinieren, 5 Minuten scharf braten.", "Gochujang mit etwas Sesamöl und 1 TL Wasser glatt rühren.", "Reis in große Schalen füllen. Gemüse und Fleisch segmentförmig dekorativ auf dem Reis anrichten (Kuchendiagramm-Look!).", "Spiegelei obendrauf, mit Sesamsamen bestreuen. Mit Gochujang-Sauce servieren und vor dem Essen kräftig untermischen."],
-    tags: ["International"],
+    tags: ["Ausstehend"],
     tips: ["Für Dolsot-Bibimbap den Reis in einer heißen gusseisernen Schale servieren – er bildet unten die begehrte knusprige Reiskruste."]
   },
   {
@@ -3864,7 +3864,7 @@ const RECIPES = [
     description: "Vietnams Nationaluppe: klare, stundenlang gezogene Rindfleisch-Brühe mit Zimt, Anis und frischen Kräutern – achtsames Essen vom großen Teller.",
     ingredients: ["1 kg Rinderknochen (Markknochen)", "300 g Rinderhackfleisch oder -streifen", "200 g Reisnudeln (flach)", "1 Zwiebel (halbiert, verkohlt)", "1 Ingwerstück (10 cm, halbiert, verkohlt)", "1 Zimtstange", "3 Sternanis", "2 Nelken", "2 EL Fischsauce", "Zucker", "Salz", "Zum Servieren: Koriander", "Thai-Basilikum", "Mungosprossen", "Limette", "Chilischote", "rote Zwiebel"],
     steps: ["Knochen in kochendem Wasser 5 Minuten blanchieren, abspülen (wichtig für die klare Brühe!).", "Knochen mit 3 l frischem Wasser 3 Stunden sanft köcheln, dabei ständig abschäumen. Verkohlte Zwiebel und Ingwer (in trockener Pfanne dunkel geröstet) und Gewürze zugeben.", "Brühe absieben, mit Fischsauce, Zucker und Salz abschmecken – sie muss salzig-süß-würzig ausgewogen sein.", "Nudeln nach Anweisung kochen. Hackfleisch ganz fein schneiden, in der heißen Brühe garen (oder hauchdünn roh schneiden und von der Brühe garen lassen).", "Nudeln in Schalen, rohes Fleisch obendrauf, kochende Brühe darüber gießen (das gart das Fleisch). Kräuter, Sprossen, Limette und Chili separat servieren – jeder baut seine eigene Suppe."],
-    tags: ["International", "Suppe", "Festlich"],
+    tags: ["Ausstehend", "Suppe", "Festlich"],
     tips: ["Die Klarheit der Brühe ist das A und O: niemals stark kochen lassen, nur sanft simmeln und abschäumen."]
   },
   {
@@ -3880,7 +3880,7 @@ const RECIPES = [
     description: "Der rauchige Auberginen-Dip aus dem Libanon: über der Flamme geröstete Auberginen mit Tahini, Zitrone und Knoblauch.",
     ingredients: ["3 große Auberginen", "3 EL Tahini (Sesampaste)", "2 Knoblauchzehen", "Saft 1 Zitrone", "3 EL Olivenöl", "1 TL Salz", "Petersilie", "Granatapfelkerne (optional)", "Fladenbrot zum Servieren"],
     steps: ["Auberginen mehrfach einstechen und direkt über der Gasflamme (oder im Ofen bei 240 °C, 40 Minuten) rösten, bis die Haut schwarz verbrannt und das Fleisch ganz weich ist – der Rauchgeschmack ist der Kern!", "Abkühlen lassen, häuten und das Fleisch in einem Sieb 15 Minuten abtropfen lassen.", "Auberginenfleisch grob hacken (nicht pürieren – es darf Struktur haben). Mit Tahini, Knoblauch, Zitronensaft, Olivenöl und Salz vermengen.", "Auf einem Teller ausbreiten, mit Olivenöl, Petersilie und Granatapfelkernen dekorieren. Mit Fladenbrot servieren."],
-    tags: ["International", "Vegan", "Roh"],
+    tags: ["Ausstehend", "Vegan", "Roh"],
     tips: ["Je verkohlter die Auberginenhaut, desto rauchiger der Dip – Mut zum Schwarzbringen!"]
   },
   {
@@ -3896,7 +3896,7 @@ const RECIPES = [
     description: "Japans Meisterwerk, heute Weltklasse: gesäuerter Reis mit Lachs, Gurke und Avocado in Nori gewickelt – selbstgerollt geht es auch.",
     ingredients: ["300 g Sushi-Reis (Rundkorn)", "400 ml Wasser", "4 EL Reisessig", "2 EL Zucker", "1 TL Salz", "6 Nori-Blätter", "200 g Lachs (sushi-fähig, tiefgefroren)", "1 Salatgurke", "1 Avocado", "Sojasauce", "Wasabi", "eingelegter Ingwer"],
     steps: ["Reis waschen, bis das Wasser klar ist. Mit Wasser kochen und 10 Minuten quellen lassen.", "Reisessig, Zucker und Salz erwärmen (aufgelöst) und unter den warmen Reis falten. Abkühlen auf Handwärme.", "Lachs in lange Streifen schneiden, Gurke und Avocado ebenfalls.", "Nori auf die Bambusmatte legen, Reis dünn aufstreichen (Rand oben frei lassen). Füllung mittig legen.", "Mit der Matte fest rollen. Mit einem nassen, scharfen Messer in 6–8 Stücke schneiden.", "Mit Sojasauce, Wasabi und Ingwer servieren."],
-    tags: ["International", "Fisch", "Frisch"],
+    tags: ["Ausstehend", "Fisch", "Frisch"],
     tips: ["Sushi-Reis (Shari) ist 80 % des Erfolgs – er soll glänzen, kleben und dennoch körnig bleiben."]
   },
   {
@@ -3912,7 +3912,7 @@ const RECIPES = [
     description: "Vietnams französisches Erbe: knuspriges Baguette mit mariniertem Schweinefleisch, Pickles, Koriander und Sriracha-Mayo.",
     ingredients: ["2 Baguettes (klein, knusprig)", "400 g Schweinefilet (in dünnen Scheiben)", "3 EL Fischsauce", "2 EL Sojasauce", "2 EL Honig", "2 Knoblauchzehen", "1 Karotte (in feinen Streifen)", "1 Gurke (in Streifen)", "100 ml Reisessig", "Koriander", "Sriracha-Mayo: 4 EL Mayo + 1 EL Sriracha", "1 rote Chilischote"],
     steps: ["Karotten in Reisessig marinieren (mindestens 20 Minuten – Pickles).", "Schweinefleisch mit Fischsauce, Sojasauce, Honig und Knoblauch 30 Minuten marinieren.", "In einer heißen Pfanne (oder Grill) je Seite 3–4 Minuten kräftig braten, bis karamellig.", "Baguettes aufschneiden und leicht rösten. Innen mit Sriracha-Mayo bestreichen.", "Fleisch, Pickles, Gurke, Koriander und Chili einlegen. Sofort essen – knusprig!"],
-    tags: ["International", "Streetfood", "Fusion"],
+    tags: ["Ausstehend", "Streetfood", "Fusion"],
     tips: ["Bánh Mì heißt wörtlich „Weizenbrot“ – die Vietnamesen machten aus dem französischen Baguette ihr eigenes Statement."]
   },
   {
@@ -6476,6 +6476,294 @@ const RECIPES = [
     tips: ["Der erste Lonkero wurde für die Olympia-Gäste 1952 in Helsinki gemischt – heute trinkt Finnland ihn in der Sauna und im Stadion."]
   },
 
+  {
+    id: "pilaw",
+    title: "Pilaw",
+    emoji: "🍚",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Polu.jpg/960px-Polu.jpg",
+    category: "Hauptgerichte",
+    time: 45,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 430,
+    description: "Reis, der über Gold glänzt: mit Zwiebeln, Karotten und Lamm langsam gedünstet – ob Plov, Pilaf oder Pulao, ihn kocht man von der Türkei bis nach Zentralasien, und keiner streitet besser darüber, wem er gehört.",
+    ingredients: ["300 g Basmatireis", "400 g Lammgulasch (oder Hähnchen)", "2 Zwiebeln", "2 Karotten", "3 EL Öl", "1 TL Kreuzkümmel", "1 TL Kurkuma", "2 Lorbeerblätter", "1 Knoblauchzehe", "600 ml Brühe", "Salz, Pfeffer", "Rosinen (optional)"],
+    steps: ["Fleisch in Öl kräftig anbraten. Zwiebeln und Karottenstifte zugeben, 5 Minuten dünsten.", "Kreuzkümmel und Kurkuma einrühren, mit Brühe ablöschen. 25 Minuten sanft schmoren.", "Reis waschen und auf der Fleischmasse verteilen (nicht umrühren!). Lorbeer und Knoblauchzehe obendrauf.", "Zugedeckt bei kleiner Hitze 18–20 Minuten quellen lassen. Vor dem Servieren locker auflockern."],
+    tags: ["International", "Reis", "Gewürzig"],
+    tips: ["Die Regel für jeden Pilaw: Reis NIEMALS rühren – nur auflockern. So bleibt er körnig und glänzt."]
+  },
+  {
+    id: "gulaschsuppe",
+    title: "Gulaschsuppe",
+    emoji: "🍲",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/02021_1020_%282%29_Goulash_soup_of_Poland.jpg/960px-02021_1020_%282%29_Goulash_soup_of_Poland.jpg",
+    category: "Vorspeisen",
+    time: 120,
+    difficulty: "Leicht",
+    servings: 6,
+    kcal: 380,
+    description: "Die Eintopf-Frage Europas: Fleisch, Zwiebeln und viel edelsüßes Paprika – aber frag nicht, ob sie aus Ungarn, Österreich oder dem Süden kommt. Jede Region hat die beste.",
+    ingredients: ["800 g Rindergulasch", "1 kg Zwiebeln (fein gewürfelt!)", "2 EL edelsüßes Paprikapulver", "1 TL Kreuzkümmel", "1 EL Tomatenmark", "1,5 l Brühe", "2 Kartoffeln (gewürfelt, optional)", "1 Knoblauchzehe", "1 Lorbeerblatt", "Salz, Pfeffer", "1 EL Öl oder Schmalz"],
+    steps: ["Fleisch portionsweise kräftig anbraten. Beiseitelegen.", "Zwiebeln im Bratfett 10–15 Minuten glasig bis goldbraun schmoren (das ist der Geschmack!).", "Vom Herd nehmen, Paprikapulver und Kreuzkümmel einrühren (verbrennt sonst und wird bitter!). Tomatenmark und Knoblauch zugeben.", "Fleisch und Brühe zugeben, Lorbeer zugeben. 60–75 Minuten sanft schmoren.", "Optional Kartoffelwürfel zugeben und 20 Minuten mitkochen. Mit Salz und Pfeffer abschmecken."],
+    tags: ["International", "Suppe", "Winter"],
+    tips: ["Paprika darf niemals in heißen Fetten anbraten – immer erst vom Herd ziehen. Dann ist die Suppe rot statt bitter."]
+  },
+  {
+    id: "huehnersuppe",
+    title: "Hühnersuppe",
+    emoji: "🐔",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Chicken_soup_with_kreplach.jpg/960px-Chicken_soup_with_kreplach.jpg",
+    category: "Vorspeisen",
+    time: 90,
+    difficulty: "Leicht",
+    servings: 6,
+    kcal: 210,
+    description: "Die „jüdische Penizillin“ – kocht sie jemand auf der Welt nicht? Huhn, Gemüse, Suppennudeln und ein Hauch Dill: das universelle Heilmittel schlechthin, egal von wo.",
+    ingredients: ["1 Suppenhuhn oder 800 g Hähnchenkeulen mit Knochen", "2 Karotten", "1 Selleriestange", "1 Zwiebel (halbiert)", "1 Lauchstange", "1 Lorbeerblatt", "8 Pfefferkörner", "1 Zweig Petersilie", "200 g Suppennudeln (oder Reis)", "Dill und Schnittlauch", "Salz"],
+    steps: ["Huhn in einen großen Topf legen mit kaltem Wasser bedecken. Aufkochen und Schaum abschöpfen.", "Gemüse (grob geschnitten), Lorbeer und Pfefferkörner zugeben. Bei kleiner Hitze 60–75 Minuten sanft köcheln (niemals sprudeln!).", "Huhn herausnehmen, Fleisch von den Knochen zupfen. Brühe absieben (klar und golden).", "Nudeln in der Brühe kochen, Fleisch zurück in die Suppe.", "Mit Dill, Schnittlauch und Salz abschmecken. Warm servieren – auch gut bei Erkältung."],
+    tags: ["International", "Suppe", "Komfort"],
+    tips: ["Für besonders klare Brühe: niemals kochen, nur simmeln – und nach dem Absieben durch ein feines Tuch gießen."]
+  },
+  {
+    id: "knodel",
+    title: "Semmelknödel",
+    emoji: "🥟",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Kalbsbeuschel_mit_Semmelkn%C3%B6del.jpg/960px-Kalbsbeuschel_mit_Semmelkn%C3%B6del.jpg",
+    category: "Vorspeisen",
+    time: 50,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 230,
+    description: "Weiche Brotknödel – im Alpenraum, in Böhmen und in Südtirol heißt jeder sie anders und jeder behauptet, sie zuerst erfunden zu haben. Perfekt zu Braten und Ragout.",
+    ingredients: ["500 g altbackene Semmel- oder Weißbrotwürfel", "250 ml Milch (lauwarm)", "2 Eier", "1 Zwiebel (fein gewürfelt)", "40 g Butter", "1 EL fein gehackte Petersilie", "Salz, Muskat", "Semmelbrösel (falls der Teig zu weich ist)"],
+    steps: ["Brotwürfel in eine große Schüssel geben. Lauwarme Milch mit Eiern und Salz verquirlen und darüber gießen. 15 Minuten ziehen lassen.", "Zwiebel in Butter goldgelb dünsten, mit Petersilie zum Brot geben. Alles mit der Hand krümelig verkneten (nicht zu lange!).", "Mit nassen Händen Knödel formen (falls zu weich: Semmelbrösel einarbeiten).", "In kochendes Salzwasser gleiten lassen, Hitze reduzieren und 15–18 Minuten sanft ziehen lassen (nicht kochen, sonst zerfallen sie!).", "Mit Schaumkelle herausnehmen und sofort servieren."],
+    tags: ["International", "Beilage", "Komfort"],
+    tips: ["Ein Testknödel lohnt immer: Ist er zu weich, brauchst du mehr Brot – zu fest, mehr Milch."]
+  },
+  {
+    id: "boerek",
+    title: "Sigara Börek",
+    emoji: "🥟",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Borek_u_Rokycan.jpg/960px-Borek_u_Rokycan.jpg",
+    category: "Vorspeisen",
+    time: 40,
+    difficulty: "Mittel",
+    servings: 6,
+    kcal: 290,
+    description: "Knusprige Feta-Zigarren aus Yufka-Teig – gefüllt, gerollt und frittiert. Von Istanbul über Athen bis nach Sarajevo kocht man ihn unter fünf verschiedenen Namen.",
+    ingredients: ["6 Yufka- oder Filoteigblätter (halbiert)", "300 g Feta (zerbröselt)", "2 Eier", "1 Bund Petersilie (fein gehackt)", "2 EL Joghurt", "100 ml Milch", "Öl zum Frittieren (oder 80 g Butter zum Backen)"],
+    steps: ["Feta mit 1 Ei, Petersilie und Joghurt verrühren.", "Jedes Teigblatt halbieren. Auf das breite Ende etwas Füllung geben, Seiten einschlagen und stramm aufrollen (Zigarrenform).", "Enden mit verquirltem Ei und Milch bestreichen, damit nichts aufgeht.", "Frittieren: 180 °C, je Seite 2–3 Minuten goldbraun. Oder backen: bestreichen mit Butter, 200 °C, 20 Minuten.", "Warm servieren – knusprig außen, salzig-cremig innen."],
+    tags: ["International", "Vorspeise", "Frisch"],
+    tips: ["Yufka trocknet schnell – unter einem feuchten Tuch halten, während du rollst."]
+  },
+  {
+    id: "ajvar",
+    title: "Ajvar",
+    emoji: "🌶️",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg/960px-%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg",
+    category: "Vorspeisen",
+    time: 75,
+    difficulty: "Mittel",
+    servings: 8,
+    kcal: 120,
+    description: "Der rote Aufstrich des Balkans: geröstete Paprika und Auberginen, mit Knoblauch und Öl gerührt. Serbien und Nordmazedonien streiten darum, wer ihn erfunden hat – er schmeckt überall gleich gut.",
+    ingredients: ["1,5 kg rote Paprika", "2 Auberginen", "4 Knoblauchzehen", "50 ml Sonnenblumenöl (oder Olivenöl)", "1 EL Essig", "1 TL Salz", "1 Prise Zucker", "Optional: 1 Chilischote (scharf)"],
+    steps: ["Paprika und Auberginen im Ofen bei 240 °C 25–30 Minuten rösten, bis die Haut schwarz bläht. In einer Schüssel mit Deckel abdampfen lassen.", "Häuten: Paprika- und Auberginenhaut abziehen, Stiele und Kerne entfernen.", "Fein hacken (oder grob pürieren – Struktur soll bleiben!).", "In Öl bei mittlerer Hitze 30–40 Minuten sanft einkochen, öfter umrühren. Knoblauch nach 15 Minuten zugeben.", "Mit Essig, Salz und Zucker abschmecken. In Gläser füllen – hält im Kühlschrank 1 Woche."],
+    tags: ["International", "Vegan", "Aufstrich"],
+    tips: ["Ajvar schmeckt am nächsten Tag noch besser – und gegrilltes Fleisch ohne Ajvar ist auf dem Balkan undenkbar."]
+  },
+  {
+    id: "pierogi",
+    title: "Pierogi",
+    emoji: "🥟",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Pierogi%2C_Gniezno%2C_Polonia3.jpg/960px-Pierogi%2C_Gniezno%2C_Polonia3.jpg",
+    category: "Hauptgerichte",
+    time: 90,
+    difficulty: "Mittel",
+    servings: 4,
+    kcal: 340,
+    description: "Gefüllte Teigtaschen aus dem Osten Europas: Polen, die Ukraine und Russland beanspruchen alle das Rezept für sich. Kartoffel-Quark-Füllung, in Butter geschwenkt – Himmel auf Erden.",
+    ingredients: ["Für den Teig: 400 g Mehl, 1 Ei, 150 ml lauwarmes Wasser, 1 EL Öl, 1 Prise Salz", "Füllung: 500 g Kartoffeln (gekocht)", "200 g Quark oder Ricotta", "1 Zwiebel (gebraten)", "1 EL Butter", "Salz, Pfeffer", "Zum Servieren: geröstete Zwiebelringe, Schmand, Speckwürfel"],
+    steps: ["Teig: Mehl, Ei, Wasser, Öl und Salz zu einem glatten, festen Teig kneten. 30 Minuten ruhen lassen.", "Kartoffeln stampfen, mit Quark, gebratener Zwiebel, Butter, Salz und Pfeffer vermischen.", "Teig dünn ausrollen (2 mm), Kreise ausstechen (ca. 8 cm).", "Je 1 TL Füllung drauf, Tasche falten und Ränder fest andrücken.", "In kochendem Salzwasser 3–4 Minuten ziehen lassen, bis sie aufsteigen. In Butter schwenken und mit gerösteten Zwiebeln und Schmand servieren."],
+    tags: ["International", "Vegetarisch", "Komfort"],
+    tips: ["Pierogi, am nächsten Tag in Butter gebraten, sind die wahre Delikatesse – immer ein paar übrig lassen!"]
+  },
+  {
+    id: "buddha-bowl",
+    title: "Buddha Bowl",
+    emoji: "🥗",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/BuddhaBowlLot.jpg/960px-BuddhaBowlLot.jpg",
+    category: "Hauptgerichte",
+    time: 30,
+    difficulty: "Leicht",
+    servings: 2,
+    kcal: 480,
+    description: "Die moderne Schüssel ohne Heimat: Getreide, Röstgemüse, Hülsenfrüchte, Avocado und Dressing in bunten Segmenten angerichtet. Sie gehört keinem Land – allen.",
+    ingredients: ["150 g Quinoa (oder Brauner Reis)", "1 Süßkartoffel (in Würfeln)", "100 g Kichererbsen (Dose)", "1 Avocado", "100 g Blattspinat oder Grünkohl", "1 Karotte (in Spiralen oder Streifen)", "2 EL Olivenöl", "1 TL Paprikapulver, Salz, Pfeffer", "Dressing: 3 EL Tahini, 2 EL Zitronensaft, 1 EL Sojasauce, 1 TL Ahornsirup, Wasser"],
+    steps: ["Quinoa kochen (12 Minuten). Süßkartoffeln mit Öl und Paprika mischen und bei 200 °C 25 Minuten rösten.", "Kichererbsen abspülen und in der Pfanne knusprig braten (5 Minuten, mit Salz und Paprika).", "Dressing: Tahini mit Zitronensaft, Sojasauce und Ahornsirup glatt rühren, mit Wasser cremig verdünnen.", "In weiten Schüsseln anrichten: Getreide als Basis, Gemüse, Avocado, Kichererbsen in Segmenten.", "Dressing darüberträufeln und sofort servieren."],
+    tags: ["International", "Vegan", "Gesund"],
+    tips: ["Die Regel der Bowl: Alles muss knusprig UND cremig haben – Röstgemüse gegen Avocado ist der Trick."]
+  },
+  {
+    id: "chili-sin-carne",
+    title: "Chili sin Carne",
+    emoji: "🌶️",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Chilli_sine_carne_Zur_Tanne_Harsdorf.jpg/960px-Chilli_sine_carne_Zur_Tanne_Harsdorf.jpg",
+    category: "Hauptgerichte",
+    time: 45,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 320,
+    description: "Der Bohnenklassiker ohne Fleisch – wie die Fleischversion kennt ihn jeder etwas anders, und jedes Rezept behauptet, das Original zu sein. Feurig, kräftig und billig.",
+    ingredients: ["2 Dosen rote Bohnen (400 g je, abgespült)", "1 Dose gehackte Tomaten (400 g)", "2 Paprikas", "1 Zwiebel", "3 Knoblauchzehen", "2 EL Tomatenmark", "1 TL Kreuzkümmel", "2 TL Paprikapulver (oder Chilipulver)", "1 TL Oregano", "1 Prise Zimt (secret!)", "200 ml Gemüsebrühe", "Salz, Pfeffer, Öl", "Reis oder Brot zum Servieren"],
+    steps: ["Zwiebel und Knoblauch in Öl glasig dünsten. Paprikawürfel zugeben, 5 Minuten braten.", "Tomatenmark, Kreuzkümmel, Paprikapulver und Oregano einrühren, 1 Minute anrösten.", "Tomaten und Brühe angießen. 15 Minuten köcheln lassen.", "Bohnen zugeben und weitere 10 Minuten köcheln (sie sollen leicht zerfallen und die Sauce binden).", "Mit Zimt, Salz und Pfeffer abschmecken. Mit Reis und etwas Sahne/Joghurt servieren."],
+    tags: ["International", "Vegan", "Gewürzig"],
+    tips: ["Ein Stück dunkle Schokolade in das Chili gerührt macht es tiefer – nobody knows why, everybody knows it works."]
+  },
+  {
+    id: "garnelen-cocktail",
+    title: "Garnelen-Cocktail",
+    emoji: "🍤",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Shrimp_cocktail_01.jpg/960px-Shrimp_cocktail_01.jpg",
+    category: "Vorspeisen",
+    time: 20,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 180,
+    description: "Die Retro-Königin des Buffets: gekochte Garnelen auf Salat, mit Cocktailsoße. Wer sie erfunden hat, wissen die USA, Großbritannien und Frankreich nie so ganz zu sagen – jeder versteht sie trotzdem.",
+    ingredients: ["400 g gegarte Garnelen (geschält)", "200 g Mayonnaise", "2 EL Ketchup", "1 TL Worcestershire-Sauce", "1 TL Zitronensaft", "1 Spritzer Tabasco", "1 Kopfsalat oder Römersalat", "1 Gurke (optional, in Streifen)", "Zitronenspalten", "Dill"],
+    steps: ["Cocktailsoße: Mayo, Ketchup, Worcestershire, Zitronensaft und Tabaco glatt rühren. Mit Salz abschmecken.", "Salat waschen und in große Gläser oder Cocktail-Schälchen legen.", "Garnelen gut abtropfen lassen. Einige für die Deko beiseitelegen.", "Garnelen auf den Salat geben, Soße darüberverteilen.", "Mit Dill, Gurkenstreifen und Zitronenspalte dekorieren. Kalt servieren."],
+    tags: ["International", "Schnell", "Party"],
+    tips: ["Selbstgekochte Garnelen (3 Minuten in Brühe) machen den Unterschied – aber gute gekaufte sind erlaubt."]
+  },
+  {
+    id: "linsensuppe",
+    title: "Linsensuppe",
+    emoji: "🍲",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg/960px-Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg",
+    category: "Vorspeisen",
+    time: 60,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 310,
+    description: "Linsen wachsen überall, also gibt es ihre Suppe überall: vom Nahen Osten über Indien bis Europa – jeder Topf sieht anders aus, alle schmecken wie Zuhause.",
+    ingredients: ["250 g Linsen (rot oder Tellerlinsen)", "2 Karotten", "1 Selleriestange", "1 Zwiebel", "2 Kartoffeln (optional)", "100 g Speck oder 2 EL Öl (vegetarisch)", "1,5 l Brühe", "1 Lorbeerblatt", "1 TL Majoran oder Kreuzkümmel", "2 EL Essig", "Salz, Pfeffer", "Wiener (optional)"],
+    steps: ["Speck auslassen (oder Öl erhitzen). Zwiebel, Karotten und Sellerie anbraten.", "Linsen und Kartoffelwürfel zugeben, mit Brühe ablöschen. Lorbeer und Majoran zugeben.", "30–40 Minuten sanft köcheln, bis die Linsen weich sind (rote Linsen brauchen nur 20!).", "Mit Essig, Salz und Pfeffer abschmecken (der Essig macht sie lebendig!).", "Optional Wiener-Scheiben drüber. Mit Brot servieren."],
+    tags: ["International", "Suppe", "Winter"],
+    tips: ["Rote Linsen zerfallen zu einer cremigen Suppe, Tellerlinsen bleiben körnig – beide Wege sind richtig."]
+  },
+  {
+    id: "kompott",
+    title: "Obstkompott",
+    emoji: "🍑",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Compote_de_prunes_maison_-_vari%C3%A9t%C3%A9_Sainte-Catherine_-_2024-09-12_-_01.jpg/960px-Compote_de_prunes_maison_-_vari%C3%A9t%C3%A9_Sainte-Catherine_-_2024-09-12_-_01.jpg",
+    category: "Desserts",
+    time: 25,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 150,
+    description: "Obst, Wärme, ein bisschen Zucker: von Skandinavien bis zum Balkan rettet Kompott seit Jahrhunderten jede Ernte. Es gehört niemandem – und jedem.",
+    ingredients: ["600 g Obst (Äpfel, Birnen, Pflaumen oder Beeren)", "100 ml Wasser oder Apfelsaft", "50–80 g Zucker (nach Obst)", "1 Zimtstange", "1 TL Vanillezucker", "1 EL Zitronensaft"],
+    steps: ["Obst waschen, schälen (je nach Sorte) und in Stücke schneiden. Kernhaus/Steine entfernen.", "Wasser, Zucker, Zimtstange und Vanille in einem Topf aufkochen.", "Obst zugeben und 8–12 Minuten sanft köcheln (harte Sorten länger, Beeren nur 3–4!).", "Zitronensaft zugeben, abschmecken. Zimtstange entfernen.", "Warm oder kalt servieren – zu Vanilleeis, Milchreis oder pur."],
+    tags: ["International", "Vegetarisch", "Sommer"],
+    tips: ["Kompott wird beim Abkühlen fester – also lieber etwas zu flüssig kochen als zu dick."]
+  },
+  {
+    id: "wrap",
+    title: "Gemüse-Frischkäse-Wraps",
+    emoji: "🌯",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Vegetables-filled_wrap_-_Vegan_%284724722231%29.jpg/960px-Vegetables-filled_wrap_-_Vegan_%284724722231%29.jpg",
+    category: "Hauptgerichte",
+    time: 15,
+    difficulty: "Leicht",
+    servings: 2,
+    kcal: 310,
+    description: "Das modernste Gericht ohne Papiere: Fladenbrot, Frischkäse, alles Gemüse aus dem Kühlschrank. So kocht heute die halbe Welt zum Mittag.",
+    ingredients: ["2 Weizenwraps (groß)", "150 g Frischkäse", "2 Karotten (in Streifen)", "1 Gurke (in Streifen)", "1 Paprika (in Streifen)", "100 g Blattsalat", "50 g Radieschen (in Scheiben)", "1 EL Zitronensaft", "Salz, Pfeffer", "Optional: Hähnchenstreifen oder geräucherter Lachs"],
+    steps: ["Wraps kurz in der Pfanne oder im Ofen erwärmen (dadurch biegen sie sich nicht).", "Frischkäse mit Zitronensaft, Salz und Pfeffer glatt rühren und dünn auf die Wraps streichen.", "Gemüse und Salat auf die untere Hälfte verteilen (optional Protein obendrauf).", "Stramm von unten aufrollen, dabei die Seiten einschlagen.", "Halbieren (diagonal sieht am besten aus!) und sofort essen."],
+    tags: ["International", "Schnell", "Vegetarisch"],
+    tips: ["Zu viel Füllung ist der klassische Wrap-Fehler – lieber zwei dünne Wraps als ein explodierender."]
+  },
+  {
+    id: "zucchinipuffer",
+    title: "Zucchinipuffer",
+    emoji: "🥒",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Zucchini_%26_feta_fritters_%287804257920%29.jpg/960px-Zucchini_%26_feta_fritters_%287804257920%29.jpg",
+    category: "Vorspeisen",
+    time: 35,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 220,
+    description: "Geriebene Zucchini mit Ei und Mehl, knusprig gebraten – ob Kolokithokeftedes, Fritters oder Puffer: rund um den Globus wird dasselbe Gericht unter drei Dutzend Namen gegessen.",
+    ingredients: ["600 g Zucchini (gerieben)", "1 TL Salz", "2 Eier", "80 g Mehl (oder Semmelbrösel)", "2 Frühlingszwiebeln (fein geschnitten)", "1 Knoblauchzehe", "Dill oder Minze (fein gehackt)", "Salz, Pfeffer", "Öl zum Braten", "Joghurt-Dip: 200 g Joghurt, 1 Knoblauchzehe, Zitronensaft"],
+    steps: ["Zucchini reiben, mit Salz mischen und 10 Minuten stehen lassen. In einem Tuch GUT ausdrücken (wichtigste Stufe!).", "Eier, Mehl, Frühlingszwiebeln, Knoblauch und Kräuter unter die Zucchini mischen.", "In reichlich Öl bei mittlerer Hitze portionsweise kleine Puffer braten (je Seite 3–4 Minuten, flach drücken).", "Auf Küchenpapier abtropfen lassen.", "Joghurt mit geriebenem Knoblauch und Zitronensaft verrühren und als Dip servieren."],
+    tags: ["International", "Vegetarisch", "Schnell"],
+    tips: ["Unausgedrückte Zucchini = breiige Puffer. Das Tuch ist nicht optional, es ist das Rezept."]
+  },
+  {
+    id: "porridge",
+    title: "Porridge",
+    emoji: "🥣",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Oat_porridge_in_Ghana.jpg/960px-Oat_porridge_in_Ghana.jpg",
+    category: "Desserts",
+    time: 15,
+    difficulty: "Leicht",
+    servings: 2,
+    kcal: 290,
+    description: "Hafer und Wasser oder Milch – einfacher kann ein Frühstück nicht sein, und trotzdem gibt es ihn in jedem Land mit anderem Namen: Havregryn, Oatmeal, Avena, Kasha. Das älteste Frühstück der Welt.",
+    ingredients: ["150 g Haferflocken (tender oder kernig)", "400 ml Milch oder Hafermilch (oder Wasser)", "1 Prise Salz", "1 EL Honig oder Ahornsirup", "1 Banane oder eine Handvoll Beeren", "2 EL Nüsse oder Samen", "1 TL Zimt", "Butter (optional, klassisch schottisch!)"],
+    steps: ["Haferflocken mit Flüssigkeit und einer Prise Salz in einem Topf aufkochen.", "Bei kleiner Hitze 5–8 Minuten köcheln, gelegentlich rühren (kernige Flocken brauchen 10 Minuten).", "Vom Herd nehmen und 2 Minuten quellen lassen. Er soll cremig, aber nicht trocken sein.", "In Schüsseln füllen, mit Honig, Obst, Nüssen und Zimt belegen.", "Sofort warm essen – Porridge wartet auf niemanden."],
+    tags: ["International", "Frühstück", "Vegetarisch"],
+    tips: ["Eine Prise Salz ist der Unterschied zwischen Porridge und Kleister – niemals weglassen, auch nicht bei süßer Version."]
+  },
+  {
+    id: "cevapcici",
+    title: "Ćevapčići",
+    emoji: "🍖",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/%C4%86evap%C4%8Di%C4%87i_Neugilching.jpg/960px-%C4%86evap%C4%8Di%C4%87i_Neugilching.jpg",
+    category: "Hauptgerichte",
+    time: 40,
+    difficulty: "Leicht",
+    servings: 4,
+    kcal: 420,
+    description: "Kleine würzige Hackröllchen vom Grill – Bosnien, Serbien und Kroatien streiten um die Erfindung, auf jedem Sommerfest im Balkan grillt man sie trotzdem zusammen.",
+    ingredients: ["600 g gemischtes Hack (Rind + Lamm oder Rind + Schwein)", "1 Zwiebel (fein gerieben)", "3 Knoblauchzehen (zerdrückt)", "1 TL Paprikapulver", "1 TL Salz", "1 TL schwarzer Pfeffer", "1 Prise Chili", "1 EL Sprudelwasser (macht sie locker!)", "Ajvar, Zwiebelringe und Fladenbrot zum Servieren"],
+    steps: ["Hack mit allen Zutaten kräftig verkneten (2–3 Minuten, die Masse soll fast klebrig sein).", "Abgedeckt mindestens 1 Stunde kühlen (besser 3).", "Mit nassen Händen Röllchen formen (ca. 8 cm lang, fingerdick).", "Auf heißen Grill (oder Grillpfanne) je Seite 3–4 Minuten grillen, bis schön gebräunt aber innen noch saftig.", "Mit Fladenbrot, Ajvar und rohen Zwiebelringen servieren."],
+    tags: ["International", "Grillen", "Gewürzig"],
+    tips: ["Das Sprudelwasser ist der Balkan-Trick: es macht die ćevapčići luftig-locker statt dicht."]
+  },
+  {
+    id: "bananenbrot",
+    title: "Bananenbrot",
+    emoji: "🍌",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Banana_bread_slices.jpg/960px-Banana_bread_slices.jpg",
+    category: "Desserts",
+    time: 70,
+    difficulty: "Leicht",
+    servings: 10,
+    kcal: 280,
+    description: "Aus überreifen Bananen geboren, kennt es heute jede Bäckerei der Welt – ob Banana Bread, Bananenbrot oder pan de plátano: der einfachste Kuchen der Welt mit den dunkelsten Ursprüngen.",
+    ingredients: ["3 sehr reife Bananen", "100 g weiche Butter", "120 g Zucker", "2 Eier", "250 g Mehl", "1 TL Backpulver", "1/2 TL Natron", "1 Prise Salz", "1 TL Zimt", "100 g Walnüsse (optional)", "2 EL Milch (falls der Teig zu fest)"],
+    steps: ["Ofen auf 180 °C. Kastenform (20 cm) fetten und ausstreuen.", "Bananen mit der Gabel zu Brei zerdrücken (sie dürfen ruhig voll braun sein – das ist der Geschmack!).", "Butter mit Zucker cremig rühren, Eier nach und nach einrühren, Bananenbrei zugeben.", "Mehl, Backpulver, Natron, Salz und Zimt (sowie Nüsse) unterrühren – nur kurz, der Teig darf klumpig leicht sein.", "60 Minuten backen (Stäbchenprobe!). In der Form 10 Minuten ruhen lassen, dann auf Gitter abkühlen."],
+    tags: ["International", "Backen", "Süß"],
+    tips: ["Bananen zu reif zum Essen = perfekt zum Backen. Einfrieren und später verarbeiten ist ganz normal."]
+  },
+  {
+    id: "waffeln",
+    title: "Waffeln",
+    emoji: "🧇",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Waffeln_mit_Milchreis.jpg/960px-Waffeln_mit_Milchreis.jpg",
+    category: "Desserts",
+    time: 35,
+    difficulty: "Leicht",
+    servings: 6,
+    kcal: 320,
+    description: "Ein Gitterteig, der um die halbe Welt gereist ist: heiße Kirschen in Deutschland, Ahornsirup in Nordamerika, Erdbeeren in Schweden. Woher sie wirklich kommen, weiß niemand – alle lieben sie.",
+    ingredients: ["250 g weiche Butter", "120 g Zucker", "1 Päckchen Vanillezucker", "4 Eier", "400 g Mehl", "1 TL Backpulver", "300 ml Milch", "1 Prise Salz", "Zimt und Zucker zum Bestreuen (oder warme Kirschen, Erdbeeren, Ahornsirup)"],
+    steps: ["Butter, Zucker und Vanille cremig rühren. Eier nach und nach einrühren.", "Mehl mit Backpulver und Salz mischen, abwechselnd mit Milch einrühren. Glatter, dickflüssiger Teig.", "Waffeleisen gut erhitzen und mit Butter ausstreichen (nur beim ersten!).", "Pro Waffel 2–3 EL Teig einfüllen und 3–4 Minuten goldbraun backen.", "Warm mit Zimt-Zucker, heißen Kirschen oder Ahornsirup servieren."],
+    tags: ["International", "Backen", "Familie"],
+    tips: ["Der erste Waffel ist immer die Probe – er zeigt dir, wie viel Teig dein Eisen braucht."]
+  },
 ];
 
 const CATEGORIES = ["Alle", "Vorspeisen", "Hauptgerichte", "Desserts", "Getränke"];

@@ -634,6 +634,7 @@
       if (state.view === "niederlaendisch" && !recipe.tags.includes("Niederlande")) return false;
       if (state.view === "norwegisch" && !recipe.tags.includes("Norwegen")) return false;
       if (state.view === "finnisch" && !recipe.tags.includes("Finnland")) return false;
+      if (state.view === "ausstehend" && !recipe.tags.includes("Ausstehend")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -685,6 +686,8 @@
         link.classList.toggle("active", state.view === "norwegisch");
       } else if (link.dataset.view === "finnisch") {
         link.classList.toggle("active", state.view === "finnisch");
+      } else if (link.dataset.view === "ausstehend") {
+        link.classList.toggle("active", state.view === "ausstehend");
       }
     });
   }
@@ -780,6 +783,7 @@
     else if (state.view === "niederlaendisch") title = "Niederländische Spezialitäten";
     else if (state.view === "norwegisch") title = "Norwegische Spezialitäten";
     else if (state.view === "finnisch") title = "Finnische Spezialitäten";
+    else if (state.view === "ausstehend") title = "Ausstehende Rezepte";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
