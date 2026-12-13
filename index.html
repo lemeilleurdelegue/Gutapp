@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="favicon.png?v=3" />
-  <link rel="stylesheet" href="styles.css?v=2.4.7" />
+  <link rel="stylesheet" href="styles.css?v=2.4.7r2" />
 </head>
 <body>
   <header class="header">
@@ -183,11 +183,32 @@
 
   <div class="toast" id="toast" hidden></div>
 
+  <div class="patch-overlay" id="patch-overlay" hidden>
+    <div class="patch-panel" role="dialog" aria-modal="true" aria-labelledby="patch-title">
+      <div class="patch-band">Note de patch – lemeilleurdelegue</div>
+      <div class="patch-body">
+        <div class="patch-version">
+          <span class="patch-badge">v2.4.7</span>
+          <h2 id="patch-title">Saveurs de l'Asie</h2>
+        </div>
+        <p class="patch-text">
+          Cher utilisateur de Gutapp, la nouvelle version <strong>2.4.7</strong> est arrivée !
+          Venez découvrir les saveurs de l'Asie avec <strong>168 nouvelles recettes</strong>
+          de tous les différents pays : le <strong>Japon</strong>, l'<strong>Inde</strong>,
+          l'<strong>Indonésie</strong>, <strong>Singapour</strong>, <strong>Taïwan</strong>,
+          le <strong>Vietnam</strong>, la <strong>Corée du Sud</strong>, la <strong>Thaïlande</strong>
+          et la <strong>Chine</strong>. Bon appétit ! 🍜
+        </p>
+        <button class="patch-close" id="patch-close" type="button">C'est parti !</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <p>© 2026 lemeilleurdelegue – Tous droits réservés</p>
   </footer>
 
   <script src="recipes.js?v=2.4.7"></script>
-  <script src="app.js?v=2.4.7"></script>
+  <script src="app.js?v=2.4.7r2"></script>
 </body>
 </html>

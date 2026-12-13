@@ -1321,8 +1321,37 @@
   drawerClose.addEventListener("click", closeDrawer);
   drawerBackdrop.addEventListener("click", closeDrawer);
 
+  // ===== Patch-Notes-Overlay =====
+  const patchOverlay = document.getElementById("patch-overlay");
+  const patchClose = document.getElementById("patch-close");
+  const PATCH_KEY = "gutapp-patchnotes-2.4.7";
+  let patchShown = false;
+  function showPatchNotes() {
+    if (patchShown) return;
+    try {
+      if (sessionStorage.getItem(PATCH_KEY)) return;
+    } catch (e) {}
+    patchShown = true;
+    patchOverlay.hidden = false;
+  }
+  function closePatchNotes() {
+    patchOverlay.hidden = true;
+    try {
+      sessionStorage.setItem(PATCH_KEY, "1");
+    } catch (e) {}
+  }
+  patchClose.addEventListener("click", closePatchNotes);
+  patchOverlay.addEventListener("click", (event) => {
+    if (event.target === patchOverlay) closePatchNotes();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    if (!patchOverlay.hidden) closePatchNotes();
+  });
+
   render();
   renderAuth();
   route();
   searchClear.hidden = true;
+  showPatchNotes();
 })();
