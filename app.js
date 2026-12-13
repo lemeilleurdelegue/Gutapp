@@ -657,6 +657,9 @@
       if (state.view === "madagaskar" && !recipe.tags.includes("Madagaskar")) return false;
       if (state.view === "ghana" && !recipe.tags.includes("Ghana")) return false;
       if (state.view === "nigeria" && !recipe.tags.includes("Nigeria")) return false;
+      if (state.view === "libanon" && !recipe.tags.includes("Libanon")) return false;
+      if (state.view === "tunesien" && !recipe.tags.includes("Tunesien")) return false;
+      if (state.view === "nahost" && !recipe.tags.includes("Nahost")) return false;
       if (state.view === "ausstehend" && !recipe.tags.includes("Ausstehend")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
@@ -755,6 +758,12 @@
         link.classList.toggle("active", state.view === "ghana");
       } else if (link.dataset.view === "nigeria") {
         link.classList.toggle("active", state.view === "nigeria");
+      } else if (link.dataset.view === "libanon") {
+        link.classList.toggle("active", state.view === "libanon");
+      } else if (link.dataset.view === "tunesien") {
+        link.classList.toggle("active", state.view === "tunesien");
+      } else if (link.dataset.view === "nahost") {
+        link.classList.toggle("active", state.view === "nahost");
       } else if (link.dataset.view === "ausstehend") {
         link.classList.toggle("active", state.view === "ausstehend");
       }
@@ -875,6 +884,9 @@
     else if (state.view === "madagaskar") title = "Madagassische Spezialitäten";
     else if (state.view === "ghana") title = "Ghanaische Spezialitäten";
     else if (state.view === "nigeria") title = "Nigerianische Spezialitäten";
+    else if (state.view === "libanon") title = "Libanesische Spezialitäten";
+    else if (state.view === "tunesien") title = "Tunesische Spezialitäten";
+    else if (state.view === "nahost") title = "Nahöstliche Spezialitäten";
     else if (state.view === "ausstehend") title = "Ausstehende Rezepte";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
@@ -1383,6 +1395,7 @@
     { key: "gutapp-patchnotes-2.4.7", el: "patch-note-asie" },
     { key: "gutapp-patchnotes-2.4.8", el: "patch-note-europe" },
     { key: "gutapp-patchnotes-2.4.9", el: "patch-note-afrique" },
+    { key: "gutapp-patchnotes-2.4.10", el: "patch-note-moyenorient" },
   ];
   let patchShown = false;
   let currentNote = null;
@@ -1418,9 +1431,11 @@
   const patchClose1 = document.getElementById("patch-close");
   const patchClose2 = document.getElementById("patch-close-2");
   const patchClose3 = document.getElementById("patch-close-3");
+  const patchClose4 = document.getElementById("patch-close-4");
   if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
   if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
   if (patchClose3) patchClose3.addEventListener("click", closePatchNotes);
+  if (patchClose4) patchClose4.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });
