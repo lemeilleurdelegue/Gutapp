@@ -664,6 +664,16 @@
       if (state.view === "sport" && !recipe.tags.includes("Sport")) return false;
       if (state.view === "familie" && !recipe.tags.includes("Familie")) return false;
       if (state.view === "studenten" && !recipe.tags.includes("Studenten")) return false;
+      if (state.view === "veggie" && !recipe.tags.includes("Veggie")) return false;
+      if (state.view === "schnell15" && !recipe.tags.includes("15 Minuten")) return false;
+      if (state.view === "fruehstueck" && !recipe.tags.includes("Frühstück")) return false;
+      if (state.view === "backwerk" && !recipe.tags.includes("Backwerk")) return false;
+      if (state.view === "grillen" && !recipe.tags.includes("Grillen")) return false;
+      if (state.view === "suppen" && !recipe.tags.includes("Suppen")) return false;
+      if (state.view === "salate" && !recipe.tags.includes("Salate")) return false;
+      if (state.view === "aufstriche" && !recipe.tags.includes("Aufstriche")) return false;
+      if (state.view === "partysnacks" && !recipe.tags.includes("Party-Snacks")) return false;
+      if (state.view === "getraenke" && !recipe.tags.includes("Getränke")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -775,6 +785,8 @@
         link.classList.toggle("active", state.view === "familie");
       } else if (link.dataset.view === "studenten") {
         link.classList.toggle("active", state.view === "studenten");
+      } else {
+        link.classList.toggle("active", state.view === link.dataset.view);
       }
     });
   }
@@ -900,6 +912,16 @@
     else if (state.view === "sport") title = "Sportler-Rezepte";
     else if (state.view === "familie") title = "Familien-Rezepte";
     else if (state.view === "studenten") title = "Studenten-Rezepte";
+    else if (state.view === "veggie") title = "Veggie";
+    else if (state.view === "schnell15") title = "Schnelle Gerichte (15 Minuten)";
+    else if (state.view === "fruehstueck") title = "Frühstück";
+    else if (state.view === "backwerk") title = "Backwerk";
+    else if (state.view === "grillen") title = "Grillen";
+    else if (state.view === "suppen") title = "Suppen & Eintöpfe";
+    else if (state.view === "salate") title = "Salate & Bowls";
+    else if (state.view === "aufstriche") title = "Aufstriche & Dips";
+    else if (state.view === "partysnacks") title = "Party-Snacks";
+    else if (state.view === "getraenke") title = "Getränke";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
@@ -1409,6 +1431,7 @@
     { key: "gutapp-patchnotes-2.4.9", el: "patch-note-afrique" },
     { key: "gutapp-patchnotes-2.4.10", el: "patch-note-moyenorient" },
     { key: "gutapp-patchnotes-2.4.12", el: "patch-note-v2412" },
+    { key: "gutapp-patchnotes-2.4.13", el: "patch-note-v2413" },
   ];
   let patchShown = false;
   let currentNote = null;
@@ -1446,11 +1469,13 @@
   const patchClose3 = document.getElementById("patch-close-3");
   const patchClose4 = document.getElementById("patch-close-4");
   const patchClose5 = document.getElementById("patch-close-5");
+  const patchClose6 = document.getElementById("patch-close-6");
   if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
   if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
   if (patchClose3) patchClose3.addEventListener("click", closePatchNotes);
   if (patchClose4) patchClose4.addEventListener("click", closePatchNotes);
   if (patchClose5) patchClose5.addEventListener("click", closePatchNotes);
+  if (patchClose6) patchClose6.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });
