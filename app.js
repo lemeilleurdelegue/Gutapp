@@ -661,6 +661,9 @@
       if (state.view === "tunesien" && !recipe.tags.includes("Tunesien")) return false;
       if (state.view === "nahost" && !recipe.tags.includes("Nahost")) return false;
       if (state.view === "ausstehend" && !recipe.tags.includes("Ausstehend")) return false;
+      if (state.view === "sport" && !recipe.tags.includes("Sport")) return false;
+      if (state.view === "familie" && !recipe.tags.includes("Familie")) return false;
+      if (state.view === "studenten" && !recipe.tags.includes("Studenten")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -766,6 +769,12 @@
         link.classList.toggle("active", state.view === "nahost");
       } else if (link.dataset.view === "ausstehend") {
         link.classList.toggle("active", state.view === "ausstehend");
+      } else if (link.dataset.view === "sport") {
+        link.classList.toggle("active", state.view === "sport");
+      } else if (link.dataset.view === "familie") {
+        link.classList.toggle("active", state.view === "familie");
+      } else if (link.dataset.view === "studenten") {
+        link.classList.toggle("active", state.view === "studenten");
       }
     });
   }
@@ -888,6 +897,9 @@
     else if (state.view === "tunesien") title = "Tunesische Spezialitäten";
     else if (state.view === "nahost") title = "Nahöstliche Spezialitäten";
     else if (state.view === "ausstehend") title = "Ausstehende Rezepte";
+    else if (state.view === "sport") title = "Sportler-Rezepte";
+    else if (state.view === "familie") title = "Familien-Rezepte";
+    else if (state.view === "studenten") title = "Studenten-Rezepte";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
@@ -1396,6 +1408,7 @@
     { key: "gutapp-patchnotes-2.4.8", el: "patch-note-europe" },
     { key: "gutapp-patchnotes-2.4.9", el: "patch-note-afrique" },
     { key: "gutapp-patchnotes-2.4.10", el: "patch-note-moyenorient" },
+    { key: "gutapp-patchnotes-2.4.12", el: "patch-note-v2412" },
   ];
   let patchShown = false;
   let currentNote = null;
@@ -1432,10 +1445,12 @@
   const patchClose2 = document.getElementById("patch-close-2");
   const patchClose3 = document.getElementById("patch-close-3");
   const patchClose4 = document.getElementById("patch-close-4");
+  const patchClose5 = document.getElementById("patch-close-5");
   if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
   if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
   if (patchClose3) patchClose3.addEventListener("click", closePatchNotes);
   if (patchClose4) patchClose4.addEventListener("click", closePatchNotes);
+  if (patchClose5) patchClose5.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });
