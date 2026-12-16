@@ -677,6 +677,7 @@
       if (state.view === "partysnacks" && !recipe.tags.includes("Party-Snacks")) return false;
       if (state.view === "getraenke" && !recipe.tags.includes("Getränke")) return false;
       if (state.view === "deutschklassiker" && !recipe.tags.includes("Deutsch Klassiker")) return false;
+      if (state.view === "fruehling" && !recipe.tags.includes("Frühling")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -926,6 +927,7 @@
     else if (state.view === "partysnacks") title = "Party-Snacks";
     else if (state.view === "getraenke") title = "Getränke";
     else if (state.view === "deutschklassiker") title = "Deutsch Klassiker";
+    else if (state.view === "fruehling") title = "Frühling";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
@@ -1440,6 +1442,7 @@
     { key: "gutapp-patchnotes-2.4.12", el: "patch-note-v2412" },
     { key: "gutapp-patchnotes-2.4.13", el: "patch-note-v2413" },
     { key: "gutapp-patchnotes-2.4.14", el: "patch-note-v2414" },
+    { key: "gutapp-patchnotes-2.4.15", el: "patch-note-v2415" },
   ];
   let patchShown = false;
   let currentNote = null;
@@ -1479,6 +1482,7 @@
   const patchClose5 = document.getElementById("patch-close-5");
   const patchClose6 = document.getElementById("patch-close-6");
   const patchClose7 = document.getElementById("patch-close-7");
+  const patchClose8 = document.getElementById("patch-close-8");
   if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
   if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
   if (patchClose3) patchClose3.addEventListener("click", closePatchNotes);
@@ -1486,6 +1490,7 @@
   if (patchClose5) patchClose5.addEventListener("click", closePatchNotes);
   if (patchClose6) patchClose6.addEventListener("click", closePatchNotes);
   if (patchClose7) patchClose7.addEventListener("click", closePatchNotes);
+  if (patchClose8) patchClose8.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });

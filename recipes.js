@@ -3282,7 +3282,6 @@ const RECIPES = [
   ],
   "tags": [
    "Deutsch",
-   "Frühling",
    "Klassiker"
   ]
  },
@@ -13076,7 +13075,6 @@ const RECIPES = [
   ],
   "tags": [
    "Niederlande",
-   "Frühling",
    "Vegetarisch möglich"
   ],
   "tips": [
@@ -15076,8 +15074,7 @@ const RECIPES = [
    "Gekühlt servieren – und Vorsicht, die Flasche steht unter Druck!"
   ],
   "tags": [
-   "Finnland",
-   "Frühling"
+   "Finnland"
   ],
   "tips": [
    "Sima gehört zu Vappu (1. Mai) wie Glühwein zu Weihnachten – mit Tippaleipä (Frittatenspiralen) gegessen."
@@ -59414,6 +59411,3312 @@ const RECIPES = [
    "Traditionell isst man Speckendicken am Sonntagnachmittag, frisch aus der Pfanne."
   ],
   "story": "Die Speckendicken ist das traditionelle Wintergericht Ostfrieslands. Auf den Höfen war sie das Essen der langen Winterabende: dicht, nahrhaft und mit allem belegt, was der Vorrat hergab – Speck, Rosinen und Rübenkraut. Traditionell isst man sie am Sonntagnachmittag nach dem berühmten ostfriesischen Tee, und in Ostfriesland gilt sie bis heute als echtes Heimatgericht."
+ },
+ {
+  "id": "fs-baerlauchsuppe",
+  "title": "Bärlauchsuppe",
+  "emoji": "🌿",
+  "image": "img/fs-baerlauchsuppe.jpg",
+  "category": "Vorspeisen",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 180,
+  "description": "Würzige Frühlingssuppe mit frischem Bärlauch, Kartoffeln und einem Hauch Sahne – das Grün des Frühlings in einer Schüssel.",
+  "ingredients": [
+   "80 g Bärlauch",
+   "1 Zwiebel",
+   "300 g Kartoffeln",
+   "800 ml Gemüsebrühe",
+   "100 ml Sahne",
+   "1 EL Butter",
+   "Salz, Pfeffer",
+   "1 Spritzer Zitronensaft"
+  ],
+  "steps": [
+   "Zwiebel und Kartoffeln schälen, würfeln und in Butter glasig dünsten.",
+   "Mit Brühe ablöschen und ca. 15 Minuten weich kochen.",
+   "Gewaschenen Bärlauch zugeben und alles fein pürieren.",
+   "Sahne einrühren, mit Salz, Pfeffer und Zitronensaft abschmecken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Bärlauch erst am Ende erhitzen, damit die Farbe grün bleibt."
+  ]
+ },
+ {
+  "id": "fs-spargelcremesuppe",
+  "title": "Spargelcremesuppe",
+  "emoji": "🥣",
+  "image": "img/fs-spargelcremesuppe.jpg",
+  "category": "Vorspeisen",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 210,
+  "description": "Klassische, cremige Spargelsuppe aus frischem Spargel – samtig, mild und der absolute Frühjahrsklassiker.",
+  "ingredients": [
+   "800 g Spargel",
+   "1 Zwiebel",
+   "50 g Butter",
+   "2 EL Mehl",
+   "800 ml Gemüsebrühe",
+   "150 ml Sahne",
+   "Salz, Pfeffer, Muskat",
+   "1 TL Zitronensaft"
+  ],
+  "steps": [
+   "Spargel schälen, Spitzen und Schalen beiseitelegen.",
+   "Schalen mit Zwiebel in Brühe 20 Minuten ziehen lassen, dann absieben.",
+   "Mehl in Butter anschwitzen, Brühe angießen und Spargelstücke 12 Minuten kochen.",
+   "Einige Spargelspitzen beiseitelegen, Rest pürieren, Sahne zugeben und würzen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Weißen Spargel gründlich schälen, grünen nur im unteren Drittel."
+  ]
+ },
+ {
+  "id": "fs-erbsensuppe-minze",
+  "title": "Erbsensuppe mit Minze",
+  "emoji": "🫛",
+  "image": "img/fs-erbsensuppe-minze.jpg",
+  "category": "Vorspeisen",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 170,
+  "description": "Leuchtend grüne Erbsensuppe mit frischer Minze – herrlich frisch, schnell gemacht und leicht verdaulich.",
+  "ingredients": [
+   "500 g Erbsen",
+   "1 Zwiebel",
+   "1 Knoblauchzehe",
+   "750 ml Gemüsebrühe",
+   "8 Minzblätter",
+   "100 ml Sahne",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Zwiebel und Knoblauch in Öl glasig dünsten.",
+   "Erbsen zugeben, mit Brühe ablöschen und 10 Minuten köcheln.",
+   "Minze zugeben und alles fein pürieren.",
+   "Sahne einrühren, würzen und mit Minzblättern servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar ganze Erbsen zum Garnieren aufheben."
+  ]
+ },
+ {
+  "id": "fs-radieschen-quark",
+  "title": "Radieschen-Quark mit Frühlingskräutern",
+  "emoji": "🥗",
+  "image": "img/fs-radieschen-quark.jpg",
+  "category": "Vorspeisen",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 140,
+  "description": "Frischer Kräuterquark mit fein geschnittenen Radieschen – das perfekte Brotzeitgericht für warme Frühlingstage.",
+  "ingredients": [
+   "250 g Magerquark",
+   "1 Bund Radieschen",
+   "3 EL Sahne",
+   "2 EL Schnittlauchröllchen",
+   "1 EL Petersilie",
+   "Salz, Pfeffer",
+   "1 Spritzer Zitronensaft"
+  ],
+  "steps": [
+   "Radieschen waschen, fein raspeln oder würfeln.",
+   "Quark mit Sahne glatt rühren.",
+   "Radieschen, Kräuter und Gewürze unterheben.",
+   "Mit Brot und Blattsalat servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar Radieschenscheiben als Deko obendrauf."
+  ]
+ },
+ {
+  "id": "fs-fruehlingsrollen",
+  "title": "Frische Frühlingsrollen mit Erdnusssauce",
+  "emoji": "🌯",
+  "image": "img/fs-fruehlingsrollen.jpg",
+  "category": "Vorspeisen",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 190,
+  "description": "Knackige Frühlingsrollen ohne Frittieren, mit bunt gefülltem Frühlingsgemüse und cremiger Erdnusssauce.",
+  "ingredients": [
+   "8 Reispapierblätter",
+   "150 g Karottenstreifen",
+   "150 g Gurkenstreifen",
+   "100 g Eisbergsalat",
+   "100 g Räucherlachs oder Tofu",
+   "1 Bund Koriander",
+   "4 EL Erdnussmus",
+   "2 EL Sojasauce, 1 EL Limettensaft"
+  ],
+  "steps": [
+   "Reispapier kurz in warmem Wasser einweichen.",
+   "Mit Gemüse, Lachs oder Tofu und Koriander belegen.",
+   "Stramm einrollen und die Enden einschlagen.",
+   "Erdnussmus mit Sojasauce und Limette glatt rühren als Dip."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Nicht zu viel Füllung, sonst reißt das Reispapier."
+  ]
+ },
+ {
+  "id": "fs-spargelsalat-ei",
+  "title": "Grüner Spargelsalat mit Ei",
+  "emoji": "🥚",
+  "image": "img/fs-spargelsalat-ei.jpg",
+  "category": "Vorspeisen",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 160,
+  "description": "Mild-süßer grüner Spargel mit wachsweichen Eiern und leichter Zitronen-Vinaigrette – elegant und ohne Schälen.",
+  "ingredients": [
+   "800 g grüner Spargel",
+   "4 Eier",
+   "3 EL Olivenöl",
+   "1 EL Zitronensaft",
+   "1 TL Senf",
+   "1 Schalotte",
+   "Salz, Pfeffer, Zucker"
+  ],
+  "steps": [
+   "Spargel im unteren Drittel schälen und in Salzwasser 4 Minuten bissfest garen.",
+   "Eier 7 Minuten wachsweich kochen, pellen und halbieren.",
+   "Vinaigrette aus Öl, Zitronensaft, Senf und Schalotte rühren.",
+   "Warmen Spargel mit Eiern anrichten und mit Vinaigrette beträufeln."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Spargel in Eiswasser abschrecken, dann bleibt er knallgrün."
+  ]
+ },
+ {
+  "id": "fs-spinatstrudel",
+  "title": "Spinatstrudel",
+  "emoji": "🥬",
+  "image": "img/fs-spinatstrudel.jpg",
+  "category": "Vorspeisen",
+  "time": 50,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 290,
+  "description": "Knuspriger Strudelteig um saftige Spinat-Feta-Füllung – ein herrlicher Frühlingsschmaus für Groß und Klein.",
+  "ingredients": [
+   "1 Packung Strudelteig",
+   "600 g Blattspinat",
+   "150 g Feta",
+   "1 Zwiebel",
+   "2 Knoblauchzehen",
+   "1 Ei",
+   "2 EL Semmelbrösel",
+   "50 g Butter"
+  ],
+  "steps": [
+   "Spinat kurz blanchieren, gut ausdrücken und hacken.",
+   "Zwiebel und Knoblauch anschwitzen, mit Spinat, Feta, Ei und Bröseln mischen.",
+   "Teig mit flüssiger Butter bestreichen, Füllung verteilen und aufrollen.",
+   "Bei 180 °C ca. 30 Minuten goldbraun backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Spinatsaft vorher gut ausdrücken, sonst wird der Teig matschig."
+  ]
+ },
+ {
+  "id": "fs-tartelettes-ziegenkaese",
+  "title": "Tartelettes mit Ziegenkäse & Honig",
+  "emoji": "🧀",
+  "image": "img/fs-tartelettes-ziegenkaese.jpg",
+  "category": "Vorspeisen",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 220,
+  "description": "Knusprige Tartelettes mit cremigem Ziegenkäse, Rosmarin und süßem Honig – kleine Eleganz für den Frühlingskaffee.",
+  "ingredients": [
+   "1 Rolle Quicheteig",
+   "200 g weicher Ziegenkäse",
+   "2 Eier",
+   "100 ml Sahne",
+   "2 EL Honig",
+   "1 Zweig Rosmarin",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Teig in Förmchen auslegen und mit einer Gabel einstechen.",
+   "Ziegenkäse mit Eiern, Sahne und Gewürzen glatt rühren.",
+   "Füllung einfüllen und bei 180 °C 20 Minuten backen.",
+   "Mit Honig und Rosmarin servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Statt Rosmarin schmeckt auch frischer Thymian."
+  ]
+ },
+ {
+  "id": "fs-carpaccio",
+  "title": "Frühlingsgemüse-Carpaccio",
+  "emoji": "🥕",
+  "image": "img/fs-carpaccio.jpg",
+  "category": "Vorspeisen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 120,
+  "description": "Roh mariniertes Frühlingsgemüse in hauchfeinen Scheiben mit Olivenöl und Zitrone – farbenfroh und federleicht.",
+  "ingredients": [
+   "4 Radieschen",
+   "1 kleine Gurke",
+   "2 Karotten",
+   "1 kleine Rote Bete",
+   "4 EL Olivenöl",
+   "1 Zitrone (Saft)",
+   "Meersalz, Pfeffer",
+   "2 EL Kräuter (Dill, Schnittlauch)"
+  ],
+  "steps": [
+   "Gemüse mit dem Sparschäler in hauchdünne Streifen hobeln.",
+   "Auf einer Platte fächerförmig anrichten.",
+   "Öl und Zitronensaft verrühren, darüber träufeln.",
+   "Mit Salz, Pfeffer und Kräutern garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "15 Minuten ziehen lassen, dann wird das Gemüse schön zart."
+  ]
+ },
+ {
+  "id": "fs-spinat-palatschinken",
+  "title": "Spinat-Palatschinken",
+  "emoji": "🥞",
+  "image": "img/fs-spinat-palatschinken.jpg",
+  "category": "Vorspeisen",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 250,
+  "description": "Dünne Pfannkuchen gefüllt mit cremigem Rahmspinat und überbacken mit Käse – österreichische Frühlingstradition.",
+  "ingredients": [
+   "200 g Mehl, 2 Eier, 300 ml Milch",
+   "400 g Rahmspinat",
+   "100 g geriebener Käse",
+   "1 Knoblauchzehe",
+   "Salz, Pfeffer, Muskat",
+   "Butter zum Backen"
+  ],
+  "steps": [
+   "Mehl, Eier, Milch und Salz glatt rühren, 20 Minuten quellen lassen.",
+   "Dünne Pfannkuchen ausbacken.",
+   "Rahmspinat mit Knoblauch würzen und auf die Palatschinken geben.",
+   "Einrollen, mit Käse bestreuen und im Ofen überbacken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Butterhäubchen auf jeden Pfannkuchen, dann wird es herrlich."
+  ]
+ },
+ {
+  "id": "fs-lachstartar",
+  "title": "Lachstartar mit Radieschen & Dill",
+  "emoji": "🍣",
+  "image": "img/fs-lachstartar.jpg",
+  "category": "Vorspeisen",
+  "time": 20,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 180,
+  "description": "Zartes Räucherlachstartar mit Radieschen, Dill und Zitrone – schnell, edel und ganz ohne Kochen.",
+  "ingredients": [
+   "300 g Räucherlachs",
+   "1 Bund Radieschen",
+   "2 EL Dill",
+   "1 EL Kapern",
+   "1 Zitrone (Saft)",
+   "1 EL Olivenöl",
+   "Pfeffer"
+  ],
+  "steps": [
+   "Räucherlachs fein hacken.",
+   "Radieschen sehr fein würfeln.",
+   "Alles mit Dill, Kapern, Zitronensaft und Öl vermengen.",
+   "Mit Ring formen und auf geröstetem Brot servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Vor dem Anrichten kalt stellen, dann formt es sich leichter."
+  ]
+ },
+ {
+  "id": "fs-spargel-terrine",
+  "title": "Spargel-Terrine",
+  "emoji": "🍱",
+  "image": "img/fs-spargel-terrine.jpg",
+  "category": "Vorspeisen",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 150,
+  "description": "Kalt gestürzte Terrine aus Spargel, Ei und Kräutern, in Scheiben serviert – ideal für Gäste, am Vortag gemacht.",
+  "ingredients": [
+   "800 g Spargel",
+   "4 Eier",
+   "200 g Frischkäse",
+   "2 EL Schnittlauch",
+   "2 Blatt Gelatine",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel bissfest garen, Eier wachsweich kochen.",
+   "Gelatine auflösen, mit Frischkäse und Kräutern verrühren.",
+   "Kastenform mit Frischkäse, Spargel und Eierscheiben schichten.",
+   "3 Stunden kühlen, stürzen und in Scheiben schneiden."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Am Vortag machen, das gibt Ruhe beim Anrichten."
+  ]
+ },
+ {
+  "id": "fs-blinis-spargel",
+  "title": "Blinis mit Spargel & Räucherlachs",
+  "emoji": "🥯",
+  "image": "img/fs-blinis-spargel.jpg",
+  "category": "Vorspeisen",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 200,
+  "description": "Fluffige Blinis belegt mit grünem Spargel, Räucherlachs und Sahnemeerrettich – ein festliches Frühlingshäppchen.",
+  "ingredients": [
+   "150 g Mehl, 1 Ei, 200 ml Milch, 1 TL Backpulver",
+   "500 g grüner Spargel",
+   "150 g Räucherlachs",
+   "4 EL Schmand",
+   "1 TL Meerrettich",
+   "Dill, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Bliniteig rühren und kleine Pfannkuchen backen.",
+   "Spargel in der Pfanne mit etwas Butter braten.",
+   "Schmand mit Meerrettich mischen.",
+   "Blinis bestreichen, mit Spargel und Lachs belegen, mit Dill garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Warm servieren – dann schmeckt der Spargel viel aromatischer."
+  ]
+ },
+ {
+  "id": "fs-ziegenkaese-salat",
+  "title": "Warmer Ziegenkäse-Salat",
+  "emoji": "🥗",
+  "image": "img/fs-ziegenkaese-salat.jpg",
+  "category": "Vorspeisen",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 210,
+  "description": "Gebackener Ziegenkäse auf krossen Blattsalaten mit Honigdressing – der französische Frühling auf dem Teller.",
+  "ingredients": [
+   "1 Ziegenkäserolle",
+   "1 Packung Blattsalat",
+   "2 Scheiben Toastbrot",
+   "2 EL Honig",
+   "3 EL Walnussöl",
+   "1 EL Balsamicoessig",
+   "1 TL Senf",
+   "Walnüsse"
+  ],
+  "steps": [
+   "Ziegenkäse in Scheiben schneiden und in Toastbrotstückchen einpacken.",
+   "Im Ofen 10 Minuten bei 180 °C backen.",
+   "Salate mit Vinaigrette aus Öl, Essig und Honig mischen.",
+   "Warmen Käse anrichten, Walnüsse darüber streuen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Einen Löffel Honig über den heißen Käse träufeln."
+  ]
+ },
+ {
+  "id": "fs-raedchen-roellchen",
+  "title": "Frischkäse-Radieschen-Röllchen",
+  "emoji": "🌯",
+  "image": "img/fs-raedchen-roellchen.jpg",
+  "category": "Vorspeisen",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 130,
+  "description": "Knackige Radieschenblätter mit Frischkäse-Füllung – hübsche Häppchen für den Frühlingstisch, ganz ohne Kochen.",
+  "ingredients": [
+   "1 Bund Radieschen mit Blättern",
+   "150 g Frischkäse",
+   "2 EL Joghurt",
+   "1 Knoblauchzehe",
+   "2 EL Kräuter",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Frischkäse mit Joghurt, Knoblauch und Kräutern glatt rühren.",
+   "Radieschenblätter waschen und trocken tupfen.",
+   "Einen Teelöffel Füllung auf jedes Blatt geben und aufrollen.",
+   "Kalt servieren, mit Radieschenscheiben garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit Zahnstochern fixieren, dann bleiben die Röllchen stabil."
+  ]
+ },
+ {
+  "id": "fs-bruschetta-radieschen",
+  "title": "Bruschetta mit Radieschen & Ricotta",
+  "emoji": "🍞",
+  "image": "img/fs-bruschetta-radieschen.jpg",
+  "category": "Vorspeisen",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 180,
+  "description": "Knusprige Brotscheiben mit cremigem Ricotta, feinen Radieschenscheiben und etwas Zitrone – der schnelle Frühlingsgruß.",
+  "ingredients": [
+   "4 Scheiben Baguette",
+   "150 g Ricotta",
+   "1 Bund Radieschen",
+   "1 EL Olivenöl",
+   "1/2 Zitrone (Saft)",
+   "Meersalz, Pfeffer",
+   "1 EL Basilikum"
+  ],
+  "steps": [
+   "Brotscheiben im Ofen rösten.",
+   "Ricotta mit Salz und Zitrone verrühren.",
+   "Radieschen in feine Scheiben schneiden.",
+   "Brot bestreichen, belegen und mit Öl und Basilikum vollenden."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Vor dem Anrichten die Brotscheiben mit einer Knoblauchzehe reiben."
+  ]
+ },
+ {
+  "id": "fs-crostini-erbsenpueree",
+  "title": "Crostini mit Erbsenpüree & Minze",
+  "emoji": "🫛",
+  "image": "img/fs-crostini-erbsenpueree.jpg",
+  "category": "Vorspeisen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 170,
+  "description": "Italienische Crostini mit süßem Erbsenpüree, Minze und ein paar Tropfen Zitrone – farbenfroh und herrlich frisch.",
+  "ingredients": [
+   "8 Scheiben Ciabatta",
+   "300 g Erbsen",
+   "100 g Ricotta",
+   "8 Minzblätter",
+   "1 EL Olivenöl",
+   "1/2 Zitrone",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Brotscheiben rösten.",
+   "Erbsen in Salzwasser 3 Minuten kochen.",
+   "Erbsen mit Ricotta, Öl und Zitronensaft pürieren, würzen.",
+   "Auf Brot streichen und mit Minze garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar ganze Erbsen oben drauf für den Crunch."
+  ]
+ },
+ {
+  "id": "fs-karottensuppe-ingwer",
+  "title": "Karottensuppe mit Ingwer & Orange",
+  "emoji": "🥕",
+  "image": "img/fs-karottensuppe-ingwer.jpg",
+  "category": "Vorspeisen",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 160,
+  "description": "Samtige Karottensuppe mit Ingwer und Orangennote – süß, wärmend und trotzdem herrlich frisch.",
+  "ingredients": [
+   "600 g Karotten",
+   "1 Zwiebel",
+   "2 cm Ingwer",
+   "750 ml Gemüsebrühe",
+   "Saft einer Orange",
+   "100 ml Sahne",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Karotten und Zwiebel würfeln, Ingwer reiben, alles in Öl anschwitzen.",
+   "Mit Brühe ablöschen und 20 Minuten köcheln.",
+   "Fein pürieren, Orangensaft und Sahne einrühren.",
+   "Mit Salz und Pfeffer abschmecken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Schuss Sahne in die Mitte geben – sieht hübsch aus."
+  ]
+ },
+ {
+  "id": "fs-spargel-schinken",
+  "title": "Spargel mit Schinken & Sauce Hollandaise",
+  "emoji": "🍳",
+  "image": "img/fs-spargel-schinken.jpg",
+  "category": "Hauptgerichte",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 420,
+  "description": "Der König des Frühlings: weißer Spargel mit Kochschinken und selbstgemachter Hollandaise – ein deutsches Feiertagsessen.",
+  "ingredients": [
+   "1,2 kg weißer Spargel",
+   "8 Scheiben Kochschinken",
+   "4 Eigelb",
+   "200 g geschmolzene Butter",
+   "1 EL Zitronensaft",
+   "1 TL Senf",
+   "Salz, Pfeffer, Zucker"
+  ],
+  "steps": [
+   "Spargel schälen und in Salzwasser mit Zucker 12–15 Minuten garen.",
+   "Eigelb, Senf und Zitronensaft im Wasserbad aufschlagen.",
+   "Langsam geschmolzene Butter einrühren, würzen.",
+   "Spargel mit Schinken und Hollandaise anrichten."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Hauch Muskat in die Hollandaise – ganz klassisch."
+  ]
+ },
+ {
+  "id": "fs-spargelquiche",
+  "title": "Spargelquiche",
+  "emoji": "🥧",
+  "image": "img/fs-spargelquiche.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 340,
+  "description": "Herzhafte Quiche mit Spargel, Eiern und Käse auf knusprigem Mürbeteig – perfekter Frühlingslunch oder Abendessen.",
+  "ingredients": [
+   "1 Rolle Mürbeteig",
+   "800 g Spargel",
+   "3 Eier",
+   "200 g Crème fraîche",
+   "120 g geriebener Käse",
+   "Muskat, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Teig in die Form legen und kalt stellen.",
+   "Spargel bissfest vorkochen.",
+   "Eier mit Crème fraîche und Käse verrühren, würzen.",
+   "Spargel einlegen, Eiermasse gießen, 35 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Vor dem Servieren 10 Minuten ruhen lassen, dann schneidet sie sich sauber."
+  ]
+ },
+ {
+  "id": "fs-spargelrisotto",
+  "title": "Spargelrisotto",
+  "emoji": "🍚",
+  "image": "img/fs-spargelrisotto.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Cremiges Risotto mit Spargelspitzen, Parmesan und Zitronenabrieb – italienische Frühlingsküche pur.",
+  "ingredients": [
+   "300 g Risottoreis",
+   "600 g Spargel",
+   "1 Zwiebel",
+   "1 l Gemüsebrühe",
+   "100 ml Weißwein oder Brühe",
+   "60 g Parmesan",
+   "30 g Butter",
+   "1 Zitrone (Abrieb)"
+  ],
+  "steps": [
+   "Zwiebel anschwitzen, Reis zugeben und glasig dünsten.",
+   "Mit Wein ablöschen, nach und nach heiße Brühe zugeben, ständig rühren.",
+   "Spargelspitzen nach 15 Minuten unterrühren.",
+   "Vom Feuer nehmen, Parmesan und Butter einrühren, mit Zitronenabrieb verfeinern."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Brühe immer nur so viel zugeben, dass der Reis gerade bedeckt ist."
+  ]
+ },
+ {
+  "id": "fs-forelle-muellerin",
+  "title": "Forelle Müllerin",
+  "emoji": "🐟",
+  "image": "img/fs-forelle-muellerin.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 2,
+  "kcal": 350,
+  "description": "Klassische Forelle in Buttermehl gebraten mit Zitrone und Petersilie – ein deutsches Frühlingsfest für Fischfreunde.",
+  "ingredients": [
+   "2 Forellen",
+   "50 g Mehl",
+   "60 g Butter",
+   "1 Zitrone",
+   "2 EL Petersilie",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Forellen innen und außen salzen und pfeffern.",
+   "Im Mehl wenden, überschüssiges Mehl abschütteln.",
+   "In Butter bei mittlerer Hitze je Seite 4–5 Minuten goldbraun braten.",
+   "Mit Zitronenscheiben und Petersilie servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Haut muss kross sein – nicht zu früh wenden."
+  ]
+ },
+ {
+  "id": "fs-lachs-spargel",
+  "title": "Lachs mit grünem Spargel",
+  "emoji": "🐠",
+  "image": "img/fs-lachs-spargel.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 390,
+  "description": "Saftiges Lachsfilet mit knuspriger Haut und dampfendem grünem Spargel in Zitronenbutter – schnell und sehr gesund.",
+  "ingredients": [
+   "4 Lachsfilets",
+   "600 g grüner Spargel",
+   "3 EL Butter",
+   "1 Zitrone",
+   "2 EL Dill",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Lachs abtupfen, salzen und pfeffern.",
+   "Hautseite zuerst 4 Minuten knusprig braten, wenden, 2 Minuten ziehen lassen.",
+   "Spargel in derselben Pfanne 5 Minuten braten.",
+   "Mit Zitronenbutter und Dill servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Lachs erst wenden, wenn er sich leicht löst."
+  ]
+ },
+ {
+  "id": "fs-lammkoteletts",
+  "title": "Lammkoteletts mit Kräuterkruste",
+  "emoji": "🍖",
+  "image": "img/fs-lammkoteletts.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 520,
+  "description": "Rosarote Lammkoteletts mit knuspriger Kräuterkruste aus Petersilie und Semmelbröseln – für den Frühlingssonntag.",
+  "ingredients": [
+   "8 Lammkoteletts",
+   "60 g Semmelbrösel",
+   "2 EL Petersilie",
+   "2 EL Dijonsenf",
+   "2 EL Öl",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Koteletts salzen und rundum anbraten, je 2 Minuten.",
+   "Mit Senf bestreichen und in Kräuterbröseln wälzen.",
+   "Bei 200 °C 8–10 Minuten im Ofen fertig garen.",
+   "5 Minuten ruhen lassen und servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Kerntemperatur 58–60 °C für rosa Fleisch."
+  ]
+ },
+ {
+  "id": "fs-lammschulter",
+  "title": "Geschmorte Lammschulter mit Frühlingsgemüse",
+  "emoji": "🥘",
+  "image": "img/fs-lammschulter.jpg",
+  "category": "Hauptgerichte",
+  "time": 180,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 480,
+  "description": "Zart geschmorte Lammschulter mit jungen Karotten und Erbsen – langsam gegart, zerfällt auf der Gabel.",
+  "ingredients": [
+   "1,5 kg Lammschulter",
+   "500 g junge Karotten",
+   "300 g Erbsen",
+   "2 Zwiebeln",
+   "500 ml Rinderfond",
+   "2 Zweige Thymian",
+   "2 EL Öl",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Lamm rundum anbraten und herausnehmen.",
+   "Zwiebeln anschwitzen, Fond und Thymian zugeben.",
+   "Lamm einlegen, im Ofen bei 160 °C 2,5 Stunden schmoren.",
+   "Karotten und Erbsen in der letzten halben Stunde zugeben."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Am nächsten Tag schmeckt es noch besser."
+  ]
+ },
+ {
+  "id": "fs-kaninchen-rhabarber",
+  "title": "Kaninchen mit Rhabarbersauce",
+  "emoji": "🐰",
+  "image": "img/fs-kaninchen-rhabarber.jpg",
+  "category": "Hauptgerichte",
+  "time": 75,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 390,
+  "description": "Sanftes Kaninchenfleisch mit süß-saurer Rhabarbersauce – eine seltenere, aber herrliche Frühlingskombination.",
+  "ingredients": [
+   "800 g Kaninchenkeulen",
+   "400 g Rhabarber",
+   "1 Zwiebel",
+   "300 ml Gemüsebrühe",
+   "2 EL Honig",
+   "1 EL Butter",
+   "Salz, Pfeffer, Thymian"
+  ],
+  "steps": [
+   "Kaninchen würzen und rundum anbraten.",
+   "Zwiebel zugeben, mit Brühe ablöschen, Thymian rein, 50 Minuten schmoren.",
+   "Rhabarber mit Honig kurz aufkochen und pürieren.",
+   "Sauce zum Fleisch servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Rhabarber nur kurz kochen, sonst verliert er seine Säure."
+  ]
+ },
+ {
+  "id": "fs-spinatknoedel",
+  "title": "Spinatknödel",
+  "emoji": "🥟",
+  "image": "img/fs-spinatknoedel.jpg",
+  "category": "Hauptgerichte",
+  "time": 50,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 320,
+  "description": "Grüne Knödel aus Kartoffelteig und Spinat, in Butter geschwenkt und mit Parmesan serviert – Südtiroler Frühling.",
+  "ingredients": [
+   "600 g gekochte mehlige Kartoffeln",
+   "200 g Blattspinat",
+   "100 g Mehl",
+   "1 Ei",
+   "40 g Parmesan",
+   "Muskat, Salz, Pfeffer",
+   "Butter"
+  ],
+  "steps": [
+   "Kartoffeln durchpressen, mit Mehl, Ei und Gewürzen kneten.",
+   "Gehackten, ausgedrückten Spinat unterarbeiten.",
+   "Knödel formen und in Salzwasser 12 Minuten ziehen lassen.",
+   "In brauner Butter schwenken, mit Parmesan servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Testknödel ins Wasser: zerfällt er, mehr Mehl zugeben."
+  ]
+ },
+ {
+  "id": "fs-baerlauch-gnocchi",
+  "title": "Bärlauch-Gnocchi",
+  "emoji": "🌿",
+  "image": "img/fs-baerlauch-gnocchi.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 340,
+  "description": "Selbstgemachte Gnocchi mit Bärlauch, in Salbeibutter geschwenkt – ein intensiv grünes Frühlingsgericht.",
+  "ingredients": [
+   "800 g mehlige Kartoffeln",
+   "80 g Bärlauch",
+   "200 g Mehl",
+   "1 Ei",
+   "Salz, Muskat",
+   "80 g Butter",
+   "6 Salbeiblätter"
+  ],
+  "steps": [
+   "Kartoffeln kochen, pellen, durchpressen und abkühlen lassen.",
+   "Bärlauch fein hacken und mit Kartoffeln, Mehl, Ei und Gewürzen verkneten.",
+   "Gnocchi formen und in Salzwasser garen bis sie aufsteigen.",
+   "In brauner Salbeibutter schwenken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Kartoffeln vorher gut abkühlen lassen, sonst brauchen sie zu viel Mehl."
+  ]
+ },
+ {
+  "id": "fs-baerlauchpesto-pasta",
+  "title": "Bärlauchpesto-Pasta",
+  "emoji": "🍝",
+  "image": "img/fs-baerlauchpesto-pasta.jpg",
+  "category": "Hauptgerichte",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 420,
+  "description": "Leuchtend grünes Bärlauchpesto auf frisch gekochter Pasta mit Parmesan – die einfachste Frühlingspastabombe.",
+  "ingredients": [
+   "400 g Spaghetti",
+   "80 g Bärlauch",
+   "50 g Parmesan",
+   "50 g Pinienkerne",
+   "100 ml Olivenöl",
+   "Salz, Pfeffer",
+   "1 Zitrone (Abrieb)"
+  ],
+  "steps": [
+   "Bärlauch, Parmesan und Pinienkerne im Mixer zerkleinern.",
+   "Öl nach und nach zugeben, mit Salz und Zitronenabrieb abschmecken.",
+   "Pasta al dente kochen, etwas Nudelwasser aufheben.",
+   "Pasta mit Pesto und Nudelwasser schwenken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Hauch Zitronenabrieb hebt das ganze Pesto."
+  ]
+ },
+ {
+  "id": "fs-spinat-lasagne",
+  "title": "Spinat-Lasagne",
+  "emoji": "🍲",
+  "image": "img/fs-spinat-lasagne.jpg",
+  "category": "Hauptgerichte",
+  "time": 80,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 450,
+  "description": "Cremige Lasagne mit Rahmspinat, Bechamel und viel Käse – ein herrliches Frühlingsgericht für die ganze Familie.",
+  "ingredients": [
+   "9 Lasagneplatten",
+   "700 g Blattspinat",
+   "400 g Ricotta",
+   "50 g Butter, 50 g Mehl, 500 ml Milch",
+   "120 g geriebener Käse",
+   "Muskat, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spinat blanchieren, ausdrücken, mit Ricotta mischen.",
+   "Bechamel aus Butter, Mehl und Milch kochen, würzen.",
+   "Abwechselnd Platten, Spinat und Bechamel in die Form schichten.",
+   "Mit Käse bestreuen, 40 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Vor dem Servieren 10 Minuten stehen lassen, dann hält sie beim Schneiden."
+  ]
+ },
+ {
+  "id": "fs-spargel-frittata",
+  "title": "Spargel-Frittata",
+  "emoji": "🍳",
+  "image": "img/fs-spargel-frittata.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 280,
+  "description": "Fluffiges italienisches Omelett mit Spargelspitzen und Parmesan – kalt und warm ein Frühlingshit.",
+  "ingredients": [
+   "8 Eier",
+   "500 g grüner Spargel",
+   "60 g Parmesan",
+   "1 Schalotte",
+   "2 EL Olivenöl",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel in Scheiben schneiden, mit Schalotte in Öl anschwitzen.",
+   "Eier mit Parmesan und Gewürzen verquirlen, darüber gießen.",
+   "Bei niedriger Hitze mit Deckel stocken lassen.",
+   "In Stücken servieren, warm oder kalt."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Obendrauf einige Minuten unter dem Grill gratinieren."
+  ]
+ },
+ {
+  "id": "fs-erbsen-minz-pasta",
+  "title": "Erbsen-Minz-Pasta",
+  "emoji": "🫛",
+  "image": "img/fs-erbsen-minz-pasta.jpg",
+  "category": "Hauptgerichte",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 400,
+  "description": "Hübsche Pasta mit süßen Erbsen, Minze und Ricotta – blitzschnell, grün und herrlich frühlingshaft.",
+  "ingredients": [
+   "350 g Penne",
+   "300 g Erbsen",
+   "150 g Ricotta",
+   "8 Minzblätter",
+   "1 Zitrone (Abrieb)",
+   "2 EL Olivenöl",
+   "Salz, Pfeffer",
+   "40 g Parmesan"
+  ],
+  "steps": [
+   "Pasta al dente kochen, Erbsen in den letzten 3 Minuten mitkochen.",
+   "Ricotta mit Öl, Zitronenabrieb und etwas Nudelwasser glatt rühren.",
+   "Pasta mit Erbsen und Ricottasauce schwenken.",
+   "Mit Minze und Parmesan servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar Erbsen mit der Gabel andrücken, dann bindet die Sauce besser."
+  ]
+ },
+ {
+  "id": "fs-fruehlings-eintopf",
+  "title": "Frühlings-Eintopf",
+  "emoji": "🥘",
+  "image": "img/fs-fruehlings-eintopf.jpg",
+  "category": "Hauptgerichte",
+  "time": 50,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 300,
+  "description": "Leichter Eintopf mit jungen Kartoffeln, Möhren, Erbsen und frischen Kräutern – frühlingshaft statt schwer.",
+  "ingredients": [
+   "600 g junge Kartoffeln",
+   "400 g Möhren",
+   "300 g Erbsen",
+   "2 Stangen Porree",
+   "1,2 l Gemüsebrühe",
+   "200 ml Sahne",
+   "Petersilie, Schnittlauch",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Kartoffeln, Möhren und Porree würfeln und in Brühe 20 Minuten kochen.",
+   "Erbsen in den letzten 5 Minuten zugeben.",
+   "Sahne einrühren, würzen.",
+   "Mit frischen Kräutern bestreuen und servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Wer mag, kocht ein paar Würstchen mit."
+  ]
+ },
+ {
+  "id": "fs-fruehlings-ramen",
+  "title": "Frühlings-Ramen",
+  "emoji": "🍜",
+  "image": "img/fs-fruehlings-ramen.jpg",
+  "category": "Hauptgerichte",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 430,
+  "description": "Frühlingshafte Ramen mit grünem Spargel, Erbsen, Ei und weichen Nudeln in aromatischer Miso-Brühe – Ost trifft Frühling.",
+  "ingredients": [
+   "400 g Ramen-Nudeln",
+   "1,2 l Brühe",
+   "2 EL Miso-Paste",
+   "400 g grüner Spargel",
+   "150 g Erbsen",
+   "4 Eier",
+   "2 Frühlingszwiebeln",
+   "1 EL Sesamöl"
+  ],
+  "steps": [
+   "Brühe mit Miso erwärmen, nicht kochen.",
+   "Eier 7 Minuten wachsweich kochen, pellen, halbieren.",
+   "Nudeln kochen, Spargel und Erbsen kurz in Sesamöl braten.",
+   "Alles in Schalen anrichten, mit Frühlingszwiebeln bestreuen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Miso erst am Ende einrühren, sonst verliert es sein Aroma."
+  ]
+ },
+ {
+  "id": "fs-lachs-quiche",
+  "title": "Lachs-Quiche mit Dill",
+  "emoji": "🥧",
+  "image": "img/fs-lachs-quiche.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 350,
+  "description": "Elegante Quiche mit Räucherlachs, Dill und Frischkäse – cremig, leicht rauchig und perfekt für Frühlingsgäste.",
+  "ingredients": [
+   "1 Rolle Mürbeteig",
+   "250 g Räucherlachs",
+   "3 Eier",
+   "200 g Crème fraîche",
+   "2 EL Dill",
+   "1 Schalotte",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Teig in die Form legen und einstechen.",
+   "Lachs mit Schalottenringen auf dem Teig verteilen.",
+   "Eier, Crème fraîche und Dill verrühren, würzen und gießen.",
+   "35 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Kalt und warm gleichermaßen lecker."
+  ]
+ },
+ {
+  "id": "fs-couscous-fruehling",
+  "title": "Couscous mit Frühlingsgemüse",
+  "emoji": "🥗",
+  "image": "img/fs-couscous-fruehling.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 360,
+  "description": "Fluffiger Couscous mit gedämpftem Frühlingsgemüse, Zitrone und frischen Kräutern – leicht, vegan und schnell.",
+  "ingredients": [
+   "250 g Couscous",
+   "1 Karotte",
+   "1 Zucchini",
+   "150 g Erbsen",
+   "2 Frühlingszwiebeln",
+   "300 ml Gemüsebrühe",
+   "1 Zitrone",
+   "3 EL Olivenöl, Kräuter"
+  ],
+  "steps": [
+   "Couscous mit kochender Brühe übergießen und 10 Minuten quellen lassen.",
+   "Gemüse klein schneiden und bissfest dünsten.",
+   "Mit Olivenöl, Zitronensaft und Kräutern unter den Couscous heben.",
+   "Mit Salz und Pfeffer abschmecken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit einer Gabel auflockern, dann wird der Couscous richtig luftig."
+  ]
+ },
+ {
+  "id": "fs-spargel-gratin",
+  "title": "Spargel-Schinken-Gratin",
+  "emoji": "🧀",
+  "image": "img/fs-spargel-gratin.jpg",
+  "category": "Hauptgerichte",
+  "time": 45,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Überbackener Spargel mit Kochschinken, Bechamel und Käse – wohltuend cremig und schnell zusammengestellt.",
+  "ingredients": [
+   "1 kg Spargel",
+   "8 Scheiben Kochschinken",
+   "400 ml Bechamel",
+   "120 g geriebener Käse",
+   "Butter",
+   "Muskat, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel bissfest vorkochen.",
+   "In eine gefettete Form legen, mit Schinken umwickeln.",
+   "Bechamel darüber gießen und mit Käse bestreuen.",
+   "20 Minuten bei 200 °C überbacken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar Butterflöckchen obendrauf machen die Kruste goldbraun."
+  ]
+ },
+ {
+  "id": "fs-erbsenrisotto",
+  "title": "Erbsenrisotto mit Minze",
+  "emoji": "🍚",
+  "image": "img/fs-erbsenrisotto.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 360,
+  "description": "Grünes Risotto mit Erbsen und Minze, cremig gerührt und mit Parmesan vollendet – der Frühling in einer Schüssel.",
+  "ingredients": [
+   "300 g Risottoreis",
+   "350 g Erbsen",
+   "1 Zwiebel",
+   "1 l Gemüsebrühe",
+   "8 Minzblätter",
+   "50 g Parmesan",
+   "30 g Butter"
+  ],
+  "steps": [
+   "Zwiebel anschwitzen, Reis zugeben und glasig dünsten.",
+   "Nach und nach Brühe zugeben und rühren, ca. 18 Minuten.",
+   "Erbsen 5 Minuten vor Ende zugeben.",
+   "Butter, Parmesan und Minze einrühren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar ganze Erbsen zum Garnieren aufheben."
+  ]
+ },
+ {
+  "id": "fs-spargel-pizza",
+  "title": "Spargel-Pizza mit Bärlauch",
+  "emoji": "🍕",
+  "image": "img/fs-spargel-pizza.jpg",
+  "category": "Hauptgerichte",
+  "time": 90,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 410,
+  "description": "Dünne Pizza mit Ricotta, Spargel und Bärlauchpesto – knusprig, grün und ein echtes Frühlingshighlight.",
+  "ingredients": [
+   "300 g Mehl, 200 ml Wasser, 1/2 Würfel Hefe, 1 TL Salz",
+   "150 g Ricotta",
+   "400 g grüner Spargel",
+   "3 EL Bärlauchpesto",
+   "100 g Mozzarella"
+  ],
+  "steps": [
+   "Teig kneten und 1 Stunde gehen lassen.",
+   "Dünn ausrollen und mit Ricotta bestreichen.",
+   "Spargel und Mozzarella verteilen.",
+   "Bei maximaler Ofenhitze 10–12 Minuten backen, mit Pesto betupfen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Spargel in dünne Scheiben hobeln, dann wird er auf der Pizza richtig zart."
+  ]
+ },
+ {
+  "id": "fs-kaesespaetzle-baerlauch",
+  "title": "Käsespätzle mit Bärlauch",
+  "emoji": "🧀",
+  "image": "img/fs-kaesespaetzle-baerlauch.jpg",
+  "category": "Hauptgerichte",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 520,
+  "description": "Geschmolzene Käsespätzle mit grünem Bärlauch und Röstzwiebeln – deutsches Comfortfood mit Frühlingsnote.",
+  "ingredients": [
+   "500 g frische Spätzle",
+   "150 g Bergkäse",
+   "80 g Bärlauch",
+   "2 Zwiebeln",
+   "40 g Butter",
+   "Salz, Pfeffer, Muskat"
+  ],
+  "steps": [
+   "Zwiebeln in Ringe schneiden und golden braten.",
+   "Spätzle in Salzwasser kurz garen und abtropfen.",
+   "Schichtweise Spätzle, Käse und Bärlauch in die Pfanne geben.",
+   "Mit Röstzwiebeln servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Den Bärlauch erst am Ende zugeben, dann bleibt er kräftig grün."
+  ]
+ },
+ {
+  "id": "fs-haehnchen-zitronenspargel",
+  "title": "Hähnchenbrust mit Zitronen-Spargel",
+  "emoji": "🍋",
+  "image": "img/fs-haehnchen-zitronenspargel.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Saftige Hähnchenbrust auf Zitronenspargel – proteinreich, leicht und blitzschnell auf dem Tisch.",
+  "ingredients": [
+   "4 Hähnchenbrüste",
+   "600 g grüner Spargel",
+   "1 Zitrone",
+   "2 EL Olivenöl",
+   "2 Knoblauchzehen",
+   "Rosmarin, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Hähnchenbrüste würzen und in Öl je Seite 6 Minuten braten.",
+   "Zitronenscheiben und Rosmarin mitbraten.",
+   "Spargel mit Knoblauch in derselben Pfanne 5 Minuten braten.",
+   "Mit Zitronensaft beträufeln und servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Hähnchen nach dem Braten 5 Minuten ruhen lassen – so bleibt es saftig."
+  ]
+ },
+ {
+  "id": "fs-lachs-baerlauchkruste",
+  "title": "Lachs in Bärlauchkruste",
+  "emoji": "🐟",
+  "image": "img/fs-lachs-baerlauchkruste.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 420,
+  "description": "Lachsfilet mit knuspriger Bärlauch-Brot-Kruste, im Ofen gebacken und mit Zitronensauce serviert.",
+  "ingredients": [
+   "4 Lachsfilets",
+   "80 g Bärlauch",
+   "60 g Semmelbrösel",
+   "2 EL Olivenöl",
+   "1 Zitrone",
+   "100 ml Sahne",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Bärlauch fein hacken und mit Bröseln und Öl mischen.",
+   "Lachs würzen, Kruste darauf drücken.",
+   "Bei 200 °C 12–14 Minuten backen.",
+   "Sahne mit Zitronensaft reduzieren und als Sauce servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Sahne kurz einkochen, dann verdickt sie sich von selbst."
+  ]
+ },
+ {
+  "id": "fs-gemuese-paella",
+  "title": "Frühlings-Paella mit Gemüse",
+  "emoji": "🥘",
+  "image": "img/fs-gemuese-paella.jpg",
+  "category": "Hauptgerichte",
+  "time": 50,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 390,
+  "description": "Goldene Paella mit Spargel, Erbsen, Paprika und Safran – spanische Sonne für den Frühlingsabend.",
+  "ingredients": [
+   "300 g Paellareis",
+   "400 g Frühlingsgemüse",
+   "1 Paprika",
+   "1 l Gemüsebrühe",
+   "1 Prise Safran",
+   "1 Zwiebel, 2 Knoblauchzehen",
+   "Paprikapulver",
+   "3 EL Olivenöl"
+  ],
+  "steps": [
+   "Zwiebel und Knoblauch in Öl anschwitzen, Paprika zugeben.",
+   "Reis und Gewürze einrühren, mit Brühe ablöschen.",
+   "Ohne Umrühren 18 Minuten köcheln.",
+   "Gemüse oben auflegen und 5 Minuten ziehen lassen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Am Boden darf eine leckere Kruste entstehen – Hitze am Ende erhöhen."
+  ]
+ },
+ {
+  "id": "fs-spinat-kaese-ravioli",
+  "title": "Spinat-Ravioli mit Salbeibutter",
+  "emoji": "🥟",
+  "image": "img/fs-spinat-kaese-ravioli.jpg",
+  "category": "Hauptgerichte",
+  "time": 75,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 400,
+  "description": "Selbstgemachte Ravioli mit Spinat-Ricotta-Füllung in duftender Salbeibutter – Pastavergnügen für den Frühling.",
+  "ingredients": [
+   "300 g Mehl, 3 Eier",
+   "250 g Blattspinat",
+   "150 g Ricotta",
+   "50 g Parmesan",
+   "60 g Butter",
+   "8 Salbeiblätter",
+   "Muskat, Salz"
+  ],
+  "steps": [
+   "Mehl und Eier glatt kneten, 30 Minuten ruhen lassen.",
+   "Spinat blanchieren, ausdrücken, mit Ricotta und Parmesan mischen.",
+   "Teig dünn ausrollen, Füllung setzen, Ravioli ausschneiden und gut versiegeln.",
+   "In Salzwasser garen, in Salbeibutter schwenken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ränder gut andrücken, sonst platzt die Füllung beim Kochen."
+  ]
+ },
+ {
+  "id": "fs-kraeuterpfannkuchen",
+  "title": "Kräuterpfannkuchen mit Ricotta",
+  "emoji": "🥞",
+  "image": "img/fs-kraeuterpfannkuchen.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 320,
+  "description": "Flauschige Pfannkuchen mit frischen Kräutern im Teig, gefüllt mit Ricotta-Radieschen-Creme – leicht und frühlingsfrisch.",
+  "ingredients": [
+   "200 g Mehl, 2 Eier, 300 ml Milch",
+   "3 EL gehackte Kräuter",
+   "150 g Ricotta",
+   "1 Bund Radieschen",
+   "Salz, Pfeffer",
+   "Butter"
+  ],
+  "steps": [
+   "Teig glatt rühren, Kräuter unterheben.",
+   "Dünne Pfannkuchen in Butter backen.",
+   "Ricotta mit geriebenen Radieschen und Gewürzen verrühren.",
+   "Pfannkuchen mit Creme füllen und aufrollen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Petersilie, Schnittlauch und Dill zusammen geben viel Frische."
+  ]
+ },
+ {
+  "id": "fs-spargel-tagliatelle",
+  "title": "Tagliatelle mit Spargel & Zitrone",
+  "emoji": "🍝",
+  "image": "img/fs-spargel-tagliatelle.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 400,
+  "description": "Breite Bandnudeln mit Spargelsauce, Zitronenabrieb und Parmesan – cremig ohne Sahne, rein fruchtig-frisch.",
+  "ingredients": [
+   "400 g Tagliatelle",
+   "600 g grüner Spargel",
+   "1 Zitrone",
+   "60 g Parmesan",
+   "3 EL Olivenöl",
+   "1 Knoblauchzehe",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel in schräge Stücke schneiden, Köpfe beiseitelegen.",
+   "Stiele mit Knoblauch weich kochen und pürieren.",
+   "Pasta al dente kochen.",
+   "Pasta mit Sauce, Köpfen, Öl und Parmesan schwenken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Schuss Nudelwasser macht die Sauce seidig."
+  ]
+ },
+ {
+  "id": "fs-fruehlings-kurry",
+  "title": "Frühlingsgemüse-Kurry mit Kichererbsen",
+  "emoji": "🍛",
+  "image": "img/fs-fruehlings-kurry.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 350,
+  "description": "Mildes Kokos-Kurry mit Spargel, Erbsen und Kichererbsen – cremig, vegan und in einer halben Stunde fertig.",
+  "ingredients": [
+   "400 g Frühlingsgemüse",
+   "1 Dose Kichererbsen",
+   "400 ml Kokosmilch",
+   "2 EL Currypaste",
+   "1 Zwiebel",
+   "2 EL Öl",
+   "1 Limette",
+   "Koriander"
+  ],
+  "steps": [
+   "Zwiebel anschwitzen, Currypaste kurz mitrösten.",
+   "Kokosmilch und abgetropfte Kichererbsen zugeben, 10 Minuten köcheln.",
+   "Gemüse zugeben und bissfest garen.",
+   "Mit Limettensaft abschmecken, mit Koriander servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Basmatireis dazu – der nimmt die Sauce perfekt auf."
+  ]
+ },
+ {
+  "id": "fs-cannelloni-spinat",
+  "title": "Cannelloni mit Spinat & Ricotta",
+  "emoji": "🍝",
+  "image": "img/fs-cannelloni-spinat.jpg",
+  "category": "Hauptgerichte",
+  "time": 70,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 430,
+  "description": "Ofenfrische Cannelloni mit Spinat-Ricotta-Füllung unter Tomatensauce und Käsehaube – Familienklassiker im Frühling.",
+  "ingredients": [
+   "12 Cannelloni",
+   "500 g Blattspinat",
+   "250 g Ricotta",
+   "500 ml Tomatensauce",
+   "120 g geriebener Käse",
+   "Muskat, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spinat blanchieren, ausdrücken, mit Ricotta und Gewürzen mischen.",
+   "Masse in die Cannelloni füllen.",
+   "Form mit Tomatensauce auslegen, Cannelloni einlegen, Rest Sauce darüber.",
+   "Mit Käse bestreuen und 40 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Roh gefüllte Cannelloni brauchen extra Sauce, sonst werden sie trocken."
+  ]
+ },
+ {
+  "id": "fs-ofenlachs-fruehling",
+  "title": "Ofenlachs mit Frühlingsgemüse",
+  "emoji": "🐠",
+  "image": "img/fs-ofenlachs-fruehling.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 390,
+  "description": "Lachs auf einem Blech mit Spargel, Kirschtomaten und Zitrone gebacken – ein einziges Blech, null Abwaschstress.",
+  "ingredients": [
+   "4 Lachsfilets",
+   "500 g Spargel",
+   "200 g Kirschtomaten",
+   "1 Zitrone",
+   "3 EL Olivenöl",
+   "2 Knoblauchzehen",
+   "Dill, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Blech mit Öl bestreichen, Spargel und Tomaten verteilen.",
+   "Lachs darauf legen, mit Zitrone und Knoblauch belegen.",
+   "Bei 200 °C 15–18 Minuten backen.",
+   "Mit Dill und etwas Zitronensaft servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Lachs nicht zu lange backen, sonst trocknet er aus."
+  ]
+ },
+ {
+  "id": "fs-kabeljau-erbsenpueree",
+  "title": "Kabeljau auf Erbsenpüree",
+  "emoji": "🐟",
+  "image": "img/fs-kabeljau-erbsenpueree.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 340,
+  "description": "Zartes Kabeljaufilet auf leuchtend grünem Erbsenpüree mit Zitronenbutter – leicht, elegant, voller Frühlingsfarbe.",
+  "ingredients": [
+   "4 Kabeljaufilets",
+   "400 g Erbsen",
+   "2 EL Butter",
+   "100 ml Sahne",
+   "1 Zitrone",
+   "Salz, Pfeffer",
+   "Dill"
+  ],
+  "steps": [
+   "Erbsen in Salzwasser kochen, mit Butter und Sahne pürieren.",
+   "Fisch würzen und in Butter je Seite 3–4 Minuten braten.",
+   "Mit Zitronensaft beträufeln.",
+   "Auf Püree anrichten und mit Dill garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Fisch nicht wenden, nur mit Butter begießen – so bleibt er ganz."
+  ]
+ },
+ {
+  "id": "fs-gemuesepfanne-feta",
+  "title": "Frühlingsgemüse-Pfanne mit Feta",
+  "emoji": "🥘",
+  "image": "img/fs-gemuesepfanne-feta.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 330,
+  "description": "Bunte Pfanne aus Frühlingsgemüse mit gebröckeltem Feta und Honig – mediterran, schnell und richtig sättigend.",
+  "ingredients": [
+   "1 Zucchini",
+   "2 Karotten",
+   "150 g Erbsen",
+   "200 g Feta",
+   "2 Frühlingszwiebeln",
+   "2 EL Olivenöl",
+   "1 EL Honig",
+   "Oregano, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Gemüse in Streifen schneiden und in Öl scharf braten.",
+   "Mit Oregano, Salz und Pfeffer würzen.",
+   "Feta darüber bröseln und kurz mitwärmen lassen.",
+   "Mit Honig beträufeln und sofort servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit Pita-Brot servieren – der Saft ist zu gut zum Wegschütten."
+  ]
+ },
+ {
+  "id": "fs-gemuese-gnocchi",
+  "title": "Gnocchi-Pfanne mit Frühlingsgemüse",
+  "emoji": "🥔",
+  "image": "img/fs-gemuese-gnocchi.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Knusprig gebratene Gnocchi mit Spargel, Erbsen und Zitrone – 30 Minuten, eine Pfanne, richtig lecker.",
+  "ingredients": [
+   "500 g Gnocchi",
+   "400 g grüner Spargel",
+   "150 g Erbsen",
+   "2 EL Olivenöl",
+   "1 Zitrone",
+   "2 EL Kräuterfrischkäse",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Gnocchi in Öl goldbraun braten.",
+   "Spargelstücke und Erbsen zugeben, 5 Minuten mitbraten.",
+   "Kräuterfrischkäse mit etwas Wasser einrühren.",
+   "Mit Zitronensaft abschmecken und servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Gnocchi nicht rühren, bevor sie knusprig sind."
+  ]
+ },
+ {
+  "id": "fs-spargel-omelett",
+  "title": "Spargel-Omelett mit Kräutern",
+  "emoji": "🍳",
+  "image": "img/fs-spargel-omelett.jpg",
+  "category": "Hauptgerichte",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 290,
+  "description": "Luftiges Omelett mit Spargelspitzen und frischen Kräutern – der schnelle Frühlingsbrunch mit Ei.",
+  "ingredients": [
+   "6 Eier",
+   "400 g grüner Spargel",
+   "2 EL Kräuter",
+   "30 g Butter",
+   "50 g Parmesan",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel in Stücken bissfest braten und beiseitestellen.",
+   "Eier mit Kräutern verquirlen und würzen.",
+   "In Butter bei mittlerer Hitze stocken lassen.",
+   "Spargel und Parmesan auf eine Hälfte geben, zuklappen und servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Hitze niedrig halten, dann bleibt das Omelett cremig."
+  ]
+ },
+ {
+  "id": "fs-haehnchen-karotten",
+  "title": "Hähnchenschenkel mit jungen Karotten",
+  "emoji": "🍗",
+  "image": "img/fs-haehnchen-karotten.jpg",
+  "category": "Hauptgerichte",
+  "time": 70,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 460,
+  "description": "Krosse Brathähnchenschenkel mit süßen jungen Karotten und Thymian aus dem Ofen – ehrliche Frühlingshausmannskost.",
+  "ingredients": [
+   "4 Hähnchenschenkel",
+   "600 g junge Karotten",
+   "3 EL Olivenöl",
+   "3 Zweige Thymian",
+   "4 Knoblauchzehen",
+   "Salz, Pfeffer, Paprika"
+  ],
+  "steps": [
+   "Schenkel würzen und in Öl rundum anbraten.",
+   "Karotten, Knoblauch und Thymian zugeben.",
+   "Bei 190 °C 45 Minuten im Ofen braten, zwischendurch begießen.",
+   "Mit den Karotten und Bratensaft servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Junge Karotten nicht schälen – nur abbürsten, dann schmecken sie am besten."
+  ]
+ },
+ {
+  "id": "fs-fruehlings-buddhabowl",
+  "title": "Frühlings-Buddha-Bowl",
+  "emoji": "🥗",
+  "image": "img/fs-fruehlings-buddhabowl.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 400,
+  "description": "Bunte Bowl mit Quinoa, Radieschen, Erbsen, Avocado und Zitronen-Tahini-Dressing – gesund, grün, voller Vitamine.",
+  "ingredients": [
+   "150 g Quinoa",
+   "1 Avocado",
+   "1 Bund Radieschen",
+   "150 g Erbsen",
+   "100 g Blattspinat",
+   "2 EL Tahini",
+   "1 Zitrone",
+   "2 EL Olivenöl"
+  ],
+  "steps": [
+   "Quinoa kochen und abkühlen lassen.",
+   "Gemüse waschen und schneiden, Erbsen kurz blanchieren.",
+   "Tahini mit Zitronensaft und Öl glatt rühren.",
+   "Alles in Schalen anrichten und mit Dressing beträufeln."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Quinoa vorher abkühlen lassen, sonst wird die Bowl warm und matschig."
+  ]
+ },
+ {
+  "id": "fs-spargel-polenta",
+  "title": "Gebratener Spargel auf Polenta",
+  "emoji": "🌽",
+  "image": "img/fs-spargel-polenta.jpg",
+  "category": "Hauptgerichte",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 350,
+  "description": "Cremige Polenta mit knusprig gebratenem Spargel und Parmesan – norditalienische Frühlingsspeise mit Wow-Faktor.",
+  "ingredients": [
+   "200 g Polenta",
+   "600 g grüner Spargel",
+   "800 ml Gemüsebrühe",
+   "50 g Parmesan",
+   "30 g Butter",
+   "1 Zitrone",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Polenta in Brühe kochen, mit Parmesan und Butter cremig rühren.",
+   "Auf ein Blech streichen und fest werden lassen.",
+   "In Quadrate schneiden und in Butter goldbraun braten.",
+   "Mit Spargel und Zitronenabrieb belegen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Polenta kalt werden lassen, dann lässt sie sich perfekt schneiden."
+  ]
+ },
+ {
+  "id": "fs-zucchini-fritter",
+  "title": "Zucchinipuffer mit Kräuterquark",
+  "emoji": "🥒",
+  "image": "img/fs-zucchini-fritter.jpg",
+  "category": "Hauptgerichte",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 300,
+  "description": "Goldbraune Zucchinipuffer mit frischem Kräuterquark – knusprig außen, zart innen, ein Frühlingsklassiker.",
+  "ingredients": [
+   "2 Zucchini",
+   "2 Eier",
+   "80 g Mehl",
+   "1 Knoblauchzehe",
+   "200 g Quark",
+   "Kräuter, Salz, Pfeffer",
+   "Öl zum Braten"
+  ],
+  "steps": [
+   "Zucchini reiben, salzen, 10 Minuten ziehen lassen und gut ausdrücken.",
+   "Mit Eiern, Mehl und Knoblauch mischen.",
+   "Kleine Puffer in Öl beidseitig goldbraun braten.",
+   "Mit Kräuterquark servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Zucchini wirklich gut ausdrücken – der wichtigste Schritt für krosse Puffer."
+  ]
+ },
+ {
+  "id": "fs-fruehlings-frikassee",
+  "title": "Hähnchenfrikassee mit jungen Erbsen",
+  "emoji": "🍲",
+  "image": "img/fs-fruehlings-frikassee.jpg",
+  "category": "Hauptgerichte",
+  "time": 50,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Cremiges Hähnchenfrikassee mit jungen Erbsen und Möhren in feiner Weißweinsauce – der deutsch-französische Frühlingsklassiker.",
+  "ingredients": [
+   "600 g Hähnchenbrust",
+   "200 g Erbsen",
+   "2 Möhren",
+   "40 g Butter, 40 g Mehl",
+   "400 ml Brühe, 100 ml Weißwein",
+   "100 ml Sahne",
+   "Zitrone, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Hähnchen in Brühe pochieren und in Streifen schneiden.",
+   "Mehl in Butter anschwitzen, Brühe und Wein angießen, glatt rühren.",
+   "Gemüse zugeben und bissfest garen.",
+   "Fleisch und Sahne zufügen, mit Zitrone würzen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit Reis oder Butterkartoffeln servieren."
+  ]
+ },
+ {
+  "id": "fs-spargel-schinken-roellchen",
+  "title": "Spargel-Schinken-Röllchen",
+  "emoji": "🌯",
+  "image": "img/fs-spargel-schinken-roellchen.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 310,
+  "description": "Blanchierter Spargel in Kochschinken, überbacken mit Käse und Kräutersauce – ein schnell gemachtes Frühlingsgericht.",
+  "ingredients": [
+   "800 g Spargel",
+   "8 Scheiben Kochschinken",
+   "200 g Kräuterquark",
+   "80 g geriebener Käse",
+   "Butter, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel bissfest kochen und abtropfen.",
+   "Je 3 Stangen in eine Scheibe Schinken rollen.",
+   "In gefettete Form legen, mit Kräuterquark bedecken.",
+   "Mit Käse bestreuen, 15 Minuten überbacken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit etwas Zitronensaft im Quark wird es noch frischer."
+  ]
+ },
+ {
+  "id": "fs-forelle-mandel",
+  "title": "Mandelforelle",
+  "emoji": "🌰",
+  "image": "img/fs-forelle-mandel.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 2,
+  "kcal": 380,
+  "description": "Forelle Müllerin Art mit golden gerösteten Mandelblättchen in Brauner Butter – nussig, edel, schnell gemacht.",
+  "ingredients": [
+   "2 Forellen",
+   "50 g Mandelblättchen",
+   "80 g Butter",
+   "1 Zitrone",
+   "Petersilie, Salz, Pfeffer",
+   "Mehl zum Wenden"
+  ],
+  "steps": [
+   "Forellen würzen und im Mehl wenden.",
+   "In Butter beidseitig braten und warm stellen.",
+   "Mandeln in derselben Butter goldbraun rösten.",
+   "Über den Fisch geben, mit Zitrone und Petersilie servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mandeln bei mittlerer Hitze rösten – sie werden schnell dunkel."
+  ]
+ },
+ {
+  "id": "fs-neue-kartoffeln",
+  "title": "Neue Kartoffeln mit Butter & Dill",
+  "emoji": "🥔",
+  "image": "img/fs-neue-kartoffeln.jpg",
+  "category": "Beilagen",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 220,
+  "description": "Zarte neue Kartoffeln in goldener Butter mit frischem Dill – die einfachste und beste Frühjahrsbeilage.",
+  "ingredients": [
+   "800 g neue Kartoffeln",
+   "50 g Butter",
+   "2 EL Dill",
+   "Meersalz"
+  ],
+  "steps": [
+   "Kartoffeln abbürsten und in Salzwasser 20 Minuten kochen.",
+   "Abtropfen lassen und in Butter schwenken.",
+   "Mit Dill und grobem Salz bestreuen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Schale dranlassen – bei neuen Kartoffeln schmeckt sie am besten."
+  ]
+ },
+ {
+  "id": "fs-glasierte-karotten",
+  "title": "Glasierte Karotten mit Honig",
+  "emoji": "🥕",
+  "image": "img/fs-glasierte-karotten.jpg",
+  "category": "Beilagen",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 160,
+  "description": "Glänzende, süß-glasierte junge Karotten mit Honig und Thymian – hübsch, schnell und ein Hit bei Kindern.",
+  "ingredients": [
+   "600 g junge Karotten",
+   "2 EL Butter",
+   "2 EL Honig",
+   "Salz, Pfeffer",
+   "2 Zweige Thymian"
+  ],
+  "steps": [
+   "Karotten in Salzwasser 8 Minuten vorkochen.",
+   "Mit Butter, Honig und Thymian in der Pfanne glasieren.",
+   "Würzen und warm servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Bei mittlerer Hitze glasieren, sonst verbrennt der Honig."
+  ]
+ },
+ {
+  "id": "fs-rahmspinat",
+  "title": "Rahmspinat",
+  "emoji": "🥬",
+  "image": "img/fs-rahmspinat.jpg",
+  "category": "Beilagen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 150,
+  "description": "Cremiger Rahmspinat mit Knoblauch und Muskat – der deutsche Frühjahrsklassiker zu Ei und Kartoffelpüree.",
+  "ingredients": [
+   "600 g Blattspinat",
+   "100 ml Sahne",
+   "1 Knoblauchzehe",
+   "1 EL Butter",
+   "Muskat, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spinat blanchieren, abtropfen und hacken.",
+   "Knoblauch in Butter anschwitzen, Spinat zugeben.",
+   "Sahne einrühren, mit Muskat, Salz und Pfeffer abschmecken."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Spinat gut ausdrücken, sonst wird die Sauce zu dünn."
+  ]
+ },
+ {
+  "id": "fs-baerlauchbutter",
+  "title": "Bärlauchbutter",
+  "emoji": "🌿",
+  "image": "img/fs-baerlauchbutter.jpg",
+  "category": "Beilagen",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 8,
+  "kcal": 120,
+  "description": "Würzige Bärlauchbutter zum Steak, Fisch, Kartoffeln oder frischem Brot – in 15 Minuten gemacht, hält Tage im Kühlschrank.",
+  "ingredients": [
+   "100 g weiche Butter",
+   "40 g Bärlauch",
+   "Salz",
+   "1 Spritzer Zitronensaft"
+  ],
+  "steps": [
+   "Bärlauch fein hacken.",
+   "Mit weicher Butter, Salz und Zitrone verrühren.",
+   "Auf Folie zu einer Rolle formen und kalt stellen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "In Scheiben geschnitten sieht sie auf dem Steak zauberhaft aus."
+  ]
+ },
+ {
+  "id": "fs-erbsenpueree-fein",
+  "title": "Feines Erbsenpüree",
+  "emoji": "🫛",
+  "image": "img/fs-erbsenpueree-fein.jpg",
+  "category": "Beilagen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 170,
+  "description": "Leuchtend grünes Erbsenpüree mit Minze – die frische Frühjahrsbeilage zu Fisch, Fleisch und Gemüse.",
+  "ingredients": [
+   "400 g Erbsen",
+   "50 g Butter",
+   "100 ml Sahne",
+   "4 Minzblätter",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Erbsen in Salzwasser 4 Minuten kochen.",
+   "Mit Butter, Sahne und Minze fein pürieren.",
+   "Würzen und warm servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Püree nicht zu lange kochen lassen, sonst wird die Farbe grau."
+  ]
+ },
+ {
+  "id": "fs-spargel-zitronenbutter",
+  "title": "Spargel mit Zitronenbutter",
+  "emoji": "🍋",
+  "image": "img/fs-spargel-zitronenbutter.jpg",
+  "category": "Beilagen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 190,
+  "description": "Bissfester Spargel in geschmolzener Zitronenbutter mit Schnittlauch – ein Beilagenklassiker, der zu allem passt.",
+  "ingredients": [
+   "800 g Spargel",
+   "60 g Butter",
+   "1 Zitrone",
+   "2 EL Schnittlauch",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Spargel bissfest garen.",
+   "Butter schmelzen, mit Zitronensaft verrühren.",
+   "Spargel in der Butter wenden, mit Schnittlauch bestreuen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Etwas Zitronenabrieb dazu – er verstärkt das Frische-Aroma."
+  ]
+ },
+ {
+  "id": "fs-kartoffelsalat-fruehling",
+  "title": "Frühlings-Kartoffelsalat mit Radieschen",
+  "emoji": "🥗",
+  "image": "img/fs-kartoffelsalat-fruehling.jpg",
+  "category": "Beilagen",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 230,
+  "description": "Leichter Kartoffelsalat mit Brühe-Dressing, Radieschen und Kräutern – frühlingshaft statt schwer und mayo-lastig.",
+  "ingredients": [
+   "700 g Kartoffeln",
+   "1 Bund Radieschen",
+   "200 ml Gemüsebrühe",
+   "2 EL Weißweinessig",
+   "1 TL Senf",
+   "3 EL Öl",
+   "Schnittlauch, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Kartoffeln kochen, abkühlen lassen, in Scheiben schneiden.",
+   "Radieschen fein schneiden.",
+   "Dressing aus warmer Brühe, Essig, Senf und Öl rühren.",
+   "Alles mischen und 30 Minuten ziehen lassen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Dressing auf warme Kartoffeln geben – sie nehmen es besser auf."
+  ]
+ },
+ {
+  "id": "fs-baerlauchbrot",
+  "title": "Schnelles Bärlauchbrot",
+  "emoji": "🍞",
+  "image": "img/fs-baerlauchbrot.jpg",
+  "category": "Beilagen",
+  "time": 45,
+  "difficulty": "Leicht",
+  "servings": 8,
+  "kcal": 240,
+  "description": "Saftiges Quark-Öl-Teig-Brot mit Bärlauch – ohne lange Gehzeit, warm aus dem Ofen ein Frühlingsduft-Traum.",
+  "ingredients": [
+   "300 g Mehl",
+   "1 Päckchen Backpulver",
+   "200 g Quark",
+   "100 ml Milch",
+   "60 g Bärlauch",
+   "1 TL Salz"
+  ],
+  "steps": [
+   "Alle Zutaten glatt verkneten.",
+   "Brotlaib formen und einritzen.",
+   "Bei 200 °C 30–35 Minuten backen.",
+   "Auf einem Gitter auskühlen lassen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Stichst du ein Küchenmesser hinein und es bleibt trocken, ist das Brot fertig."
+  ]
+ },
+ {
+  "id": "fs-ofengemuese-fruehling",
+  "title": "Ofen-Frühlingsgemüse",
+  "emoji": "🥕",
+  "image": "img/fs-ofengemuese-fruehling.jpg",
+  "category": "Beilagen",
+  "time": 40,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 180,
+  "description": "Im Ofen karamellisiertes Frühlingsgemüse mit Rosmarin – intensiver Geschmack mit kaum Aufwand.",
+  "ingredients": [
+   "500 g junge Karotten",
+   "300 g Spargel",
+   "2 Frühlingszwiebeln",
+   "3 EL Olivenöl",
+   "Rosmarin, Salz, Pfeffer"
+  ],
+  "steps": [
+   "Gemüse putzen und in Stücke schneiden.",
+   "Mit Öl und Rosmarin mischen, auf ein Blech geben.",
+   "Bei 200 °C 25 Minuten backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Spargel erst in den letzten 10 Minuten zugeben, sonst wird er zu weich."
+  ]
+ },
+ {
+  "id": "fs-gurkensalat-dill",
+  "title": "Gurkensalat mit Dill",
+  "emoji": "🥒",
+  "image": "img/fs-gurkensalat-dill.jpg",
+  "category": "Beilagen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 90,
+  "description": "Knackiger Gurkensalat in süß-saurer Marinade mit viel Dill – der leichte Erfrischer für jeden Tisch.",
+  "ingredients": [
+   "2 Gurken",
+   "3 EL Weißweinessig",
+   "1 TL Zucker",
+   "2 EL Dill",
+   "1 Schalotte",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Gurken in feine Scheiben hobeln, salzen und 15 Minuten ziehen lassen.",
+   "Essig, Zucker und Schalottenwürfel verrühren.",
+   "Gurken ausdrücken und mit dem Dressing mischen.",
+   "Mit Dill bestreuen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Salat vorher ziehen lassen – so wird er schön saftig."
+  ]
+ },
+ {
+  "id": "fs-rhabarberkompott",
+  "title": "Rhabarberkompott mit Vanille",
+  "emoji": "🍓",
+  "image": "img/fs-rhabarberkompott.jpg",
+  "category": "Desserts",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 140,
+  "description": "Samtiges Rhabarberkompott mit Vanille – süß-sauer, fruchtig und der Frühlingsdessertklassiker schlechthin.",
+  "ingredients": [
+   "600 g Rhabarber",
+   "80 g Zucker",
+   "1 Vanilleschote",
+   "2 EL Wasser"
+  ],
+  "steps": [
+   "Rhabarber waschen und in Stücke schneiden.",
+   "Mit Zucker, Vanille und Wasser aufkochen.",
+   "8–10 Minuten weich köcheln.",
+   "Warm oder kalt servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit Sahne oder Vanilleeis servieren – himmlisch."
+  ]
+ },
+ {
+  "id": "fs-rhabarberkuchen",
+  "title": "Rhabarber-Blechkuchen mit Streuseln",
+  "emoji": "🍰",
+  "image": "img/fs-rhabarberkuchen.jpg",
+  "category": "Desserts",
+  "time": 80,
+  "difficulty": "Mittel",
+  "servings": 12,
+  "kcal": 310,
+  "description": "Saftiger Blechkuchen mit saftigem Rhabarber und knusprigen Vanillestreuseln – das deutsche Frühlingsgebäck.",
+  "ingredients": [
+   "250 g weiche Butter",
+   "200 g Zucker",
+   "4 Eier",
+   "300 g Mehl, 1 TL Backpulver",
+   "700 g Rhabarber",
+   "150 g Mehl, 100 g Butter, 80 g Zucker, 1 Päckchen Vanillezucker (Streusel)"
+  ],
+  "steps": [
+   "Butter und Zucker schaumig rühren, Eier zugeben, Mehl mit Backpulver unterrühren.",
+   "Teig auf ein Blech streichen.",
+   "Rhabarberstücke darauf verteilen.",
+   "Streusel kneten, darüber bröseln, 40 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Rhabarber vorher mit etwas Zucker ziehen lassen, dann wird der Kuchen nicht zu sauer."
+  ]
+ },
+ {
+  "id": "fs-erdbeerkuchen",
+  "title": "Erdbeerkuchen mit Sahne",
+  "emoji": "🍓",
+  "image": "img/fs-erdbeerkuchen.jpg",
+  "category": "Desserts",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 10,
+  "kcal": 280,
+  "description": "Fluffiger Boden mit frischen Erdbeeren und Sahnehaube – der erste Erdbeerkuchen des Jahres muss perfekt sein.",
+  "ingredients": [
+   "Für den Boden: 4 Eier, 120 g Zucker, 100 g Mehl, 1 TL Backpulver",
+   "600 g Erdbeeren",
+   "400 ml Sahne",
+   "2 Päckchen Sahnesteif",
+   "2 EL Zucker"
+  ],
+  "steps": [
+   "Eier und Zucker schaumig schlagen, Mehl und Backpulver unterheben.",
+   "Bei 180 °C 25 Minuten backen und auskühlen lassen.",
+   "Erdbeeren waschen, halbieren und auf dem Boden verteilen.",
+   "Sahne mit Sahnesteif und Zucker steif schlagen und auftragen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Erdbeeren erst kurz vor dem Servieren auflegen, sonst zieht der Boden Wasser."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-tiramisu",
+  "title": "Erdbeer-Tiramisu",
+  "emoji": "🍓",
+  "image": "img/fs-erdbeer-tiramisu.jpg",
+  "category": "Desserts",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 8,
+  "kcal": 320,
+  "description": "Luftiges Tiramisu ohne Ei mit Erdbeeren und Mascarpone – kalt geschichtet und der frühlingshafte Party-Dessert-Hit.",
+  "ingredients": [
+   "500 g Erdbeeren",
+   "250 g Mascarpone",
+   "200 ml Sahne",
+   "2 EL Zucker",
+   "12 Löffelbiskuits",
+   "200 ml Orangensaft",
+   "Minze"
+  ],
+  "steps": [
+   "Erdbeeren pürieren, einige ganz lassen.",
+   "Mascarpone mit Sahne und Zucker glatt rühren.",
+   "Biskuits in Orangensaft tauchen und in eine Form schichten.",
+   "Abwechselnd schichten, 3 Stunden kühlen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Am Vortag machen – durchgezogen schmeckt es noch besser."
+  ]
+ },
+ {
+  "id": "fs-rhabarber-crumble",
+  "title": "Rhabarber-Erdbeer-Crumble",
+  "emoji": "🥧",
+  "image": "img/fs-rhabarber-crumble.jpg",
+  "category": "Desserts",
+  "time": 50,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 330,
+  "description": "Knuspriges Butterstreusel-Dessert über warmem Rhabarber und Erdbeeren – einfach, rustikal und unwiderstehlich mit Vanillesauce.",
+  "ingredients": [
+   "500 g Rhabarber",
+   "300 g Erdbeeren",
+   "80 g Zucker",
+   "150 g Mehl",
+   "100 g Butter",
+   "80 g Zucker und 1 Päckchen Vanillezucker für die Streusel",
+   "Haferflocken"
+  ],
+  "steps": [
+   "Obst würfeln, mit Zucker in eine Auflaufform geben.",
+   "Mehl, Butter und Zucker zu Streuseln verkneten, Haferflocken unterheben.",
+   "Streusel auf dem Obst verteilen.",
+   "30 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Warm servieren – mit Vanillesauce wird es himmlisch."
+  ]
+ },
+ {
+  "id": "fs-zitronenkuchen",
+  "title": "Saftiger Zitronenkuchen",
+  "emoji": "🍋",
+  "image": "img/fs-zitronenkuchen.jpg",
+  "category": "Desserts",
+  "time": 65,
+  "difficulty": "Leicht",
+  "servings": 10,
+  "kcal": 290,
+  "description": "Saftiger Zitronenkuchen mit knisterndem Zuckerguss – hell, frisch und der Frühlingskuchen für jeden Anlass.",
+  "ingredients": [
+   "200 g weiche Butter",
+   "180 g Zucker",
+   "3 Eier",
+   "Abrieb und Saft einer Zitrone",
+   "220 g Mehl, 1 TL Backpulver",
+   "150 g Puderzucker für den Guss"
+  ],
+  "steps": [
+   "Butter, Zucker und Zitronenabrieb schaumig rühren.",
+   "Eier einzeln zugeben, Mehl mit Backpulver unterrühren.",
+   "60 Minuten bei 170 °C backen.",
+   "Ausgekühlt mit Zitronenpuderzuckerguss überziehen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Guss erst auftragen, wenn der Kuchen ganz kalt ist."
+  ]
+ },
+ {
+  "id": "fs-zitronentarte",
+  "title": "Zitronentarte mit Baiser",
+  "emoji": "🍋",
+  "image": "img/fs-zitronentarte.jpg",
+  "category": "Desserts",
+  "time": 90,
+  "difficulty": "Mittel",
+  "servings": 8,
+  "kcal": 300,
+  "description": "Knackige Mürbeteigtarte mit sämiger Zitronencreme und goldgrilliertem Baiser – ein grande Frühlingsdessert.",
+  "ingredients": [
+   "1 Mürbeteig-Rolle",
+   "Saft und Abrieb von 3 Zitronen",
+   "4 Eier",
+   "150 g Zucker",
+   "80 g Butter",
+   "2 Eiweiß + 100 g Zucker für das Baiser"
+  ],
+  "steps": [
+   "Teig in eine Tarteform legen und blind backen (15 Minuten bei 180 °C).",
+   "Zitronensaft, Abrieb, Eier, Zucker und geschmolzene Butter verrühren.",
+   "Creme in die Tarte füllen und 20 Minuten backen.",
+   "Eiweiß mit Zucker steif schlagen, auftragen und grillieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Tarte gut auskühlen lassen, dann schneidet sich die Creme sauber."
+  ]
+ },
+ {
+  "id": "fs-waffeln-erdbeeren",
+  "title": "Waffeln mit Erdbeeren",
+  "emoji": "🧇",
+  "image": "img/fs-waffeln-erdbeeren.jpg",
+  "category": "Desserts",
+  "time": 40,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 340,
+  "description": "Goldbraune Waffeln mit frischen Erdbeeren, Puderzucker und Sahne – der Frühlingsnachmittag schlechthin.",
+  "ingredients": [
+   "250 g weiche Butter",
+   "150 g Zucker",
+   "1 Päckchen Vanillezucker",
+   "4 Eier",
+   "400 g Mehl, 1 TL Backpulver",
+   "300 ml Milch",
+   "500 g Erdbeeren, Sahne, Puderzucker"
+  ],
+  "steps": [
+   "Butter, Zucker und Vanillezucker schaumig rühren, Eier zugeben.",
+   "Mehl, Backpulver und Milch unterrühren.",
+   "Waffeln im heißen Waffeleisen backen.",
+   "Mit Erdbeeren, Sahne und Puderzucker servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Waffeln auf einem Gitter abkühlen lassen, sonst werden sie weich."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-sorbet",
+  "title": "Erdbeer-Sorbet",
+  "emoji": "🍧",
+  "image": "img/fs-erdbeer-sorbet.jpg",
+  "category": "Desserts",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 110,
+  "description": "Fruchtig-frisches Erdbeersorbet mit nur vier Zutaten – die leichte Frühlingskühlung ohne Eismaschine.",
+  "ingredients": [
+   "700 g Erdbeeren",
+   "120 g Zucker",
+   "1 Zitrone (Saft)",
+   "100 ml Wasser"
+  ],
+  "steps": [
+   "Zucker in Wasser auflösen und abkühlen lassen.",
+   "Erdbeeren mit Zitronensaft und Läuterzucker pürieren.",
+   "In eine flache Form füllen und 4 Stunden gefrieren, stündlich durchrühren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Vor dem Servieren 10 Minuten antauen lassen, dann lässt es sich besser portionieren."
+  ]
+ },
+ {
+  "id": "fs-rhabarber-strudel",
+  "title": "Rhabarber-Strudel",
+  "emoji": "🥧",
+  "image": "img/fs-rhabarber-strudel.jpg",
+  "category": "Desserts",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 8,
+  "kcal": 280,
+  "description": "Knuspriger Strudel mit süß-saurem Rhabarber und Vanille – ein ungewöhnliches, aber begeisterndes Frühlingsgebäck.",
+  "ingredients": [
+   "1 Packung Strudelteig",
+   "600 g Rhabarber",
+   "100 g Zucker",
+   "2 EL Semmelbrösel",
+   "1 Päckchen Vanillezucker",
+   "60 g Butter",
+   "Zimt"
+  ],
+  "steps": [
+   "Rhabarber würfeln und mit Zucker und Vanille mischen.",
+   "Teig buttern, mit Bröseln bestreuen, Füllung verteilen.",
+   "Aufrollen und mit Butter bestreichen.",
+   "35 Minuten bei 180 °C backen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit etwas Zimt im Rhabarber wird der Strudel noch aromatischer."
+  ]
+ },
+ {
+  "id": "fs-erdbeeren-mascarpone",
+  "title": "Erdbeeren mit Mascarpone-Creme",
+  "emoji": "🍓",
+  "image": "img/fs-erdbeeren-mascarpone.jpg",
+  "category": "Desserts",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 260,
+  "description": "Frische Erdbeeren mit luftiger Mascarpone-Zitronen-Creme – in 15 Minuten ein elegant sattmachendes Dessert.",
+  "ingredients": [
+   "500 g Erdbeeren",
+   "250 g Mascarpone",
+   "100 g Joghurt",
+   "2 EL Puderzucker",
+   "1 Zitrone (Abrieb)",
+   "Minze"
+  ],
+  "steps": [
+   "Mascarpone mit Joghurt, Puderzucker und Zitronenabrieb glatt rühren.",
+   "Erdbeeren waschen und vierteln.",
+   "In Gläser schichten und mit Minze garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar Löffel Biskuitbrösel geben den nötigen Crunch."
+  ]
+ },
+ {
+  "id": "fs-holunder-pannacotta",
+  "title": "Holunderblüten-Panna Cotta",
+  "emoji": "🌼",
+  "image": "img/fs-holunder-pannacotta.jpg",
+  "category": "Desserts",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 280,
+  "description": "Zart wabernde Panna Cotta mit Holunderblütensirup – der Duft des Frühlings als Dessert.",
+  "ingredients": [
+   "400 ml Sahne",
+   "150 ml Milch",
+   "60 g Zucker",
+   "4 Blatt Gelatine",
+   "4 EL Holunderblütensirup",
+   "Erdbeeren zur Deko"
+  ],
+  "steps": [
+   "Sahne, Milch und Zucker erwärmen.",
+   "Eingeweichte Gelatine auflösen, Sirup einrühren.",
+   "In Förmchen füllen und 4 Stunden kühlen.",
+   "Stürzen und mit Sirup und Erdbeeren servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Förmchen kurz in heißes Wasser tauchen, dann stürzt sie sich problemlos."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-schnitten",
+  "title": "Erdbeer-Sahne-Schnitten",
+  "emoji": "🍰",
+  "image": "img/fs-erdbeer-schnitten.jpg",
+  "category": "Desserts",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 12,
+  "kcal": 260,
+  "description": "Klassische Blechschnitten mit Vanillecreme, Erdbeeren und Zuckerguss – perfekt für Frühlingsfeste und Kindergeburtstage.",
+  "ingredients": [
+   "1 Hefeteig-Blechboden",
+   "500 ml Milch, 1 Päckchen Vanillepudding, 60 g Zucker",
+   "200 g Butter",
+   "500 g Erdbeeren",
+   "200 g Puderzucker + Zitronensaft für den Guss"
+  ],
+  "steps": [
+   "Pudding kochen, abkühlen lassen, weiche Butter einrühren.",
+   "Creme auf den Boden streichen, Erdbeeren auflegen.",
+   "Mit Puderzuckerguss überziehen.",
+   "In Schnitten schneiden."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Guss erst auftragen, wenn die Creme fest kalt ist."
+  ]
+ },
+ {
+  "id": "fs-rhabarber-schaum",
+  "title": "Rhabarberschaum mit Erdbeeren",
+  "emoji": "🍓",
+  "image": "img/fs-rhabarber-schaum.jpg",
+  "category": "Desserts",
+  "time": 35,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 180,
+  "description": "Luftiger Rhabarberschaum mit steifgeschlagener Sahne und frischen Erdbeeren – leichter Frühlingsgenuss zum Löffeln.",
+  "ingredients": [
+   "500 g Rhabarber",
+   "80 g Zucker",
+   "200 ml Sahne",
+   "2 Eiweiß",
+   "1 Päckchen Vanillezucker",
+   "200 g Erdbeeren"
+  ],
+  "steps": [
+   "Rhabarber mit Zucker weich kochen und pürieren, abkühlen lassen.",
+   "Sahne und Eiweiß getrennt steif schlagen.",
+   "Unter das Püree heben.",
+   "In Gläser füllen und mit Erdbeeren garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Eiweiß nur verwenden, wenn die Eier ganz frisch sind – oder durch mehr Sahne ersetzen."
+  ]
+ },
+ {
+  "id": "fs-gebackene-holunderblueten",
+  "title": "Gebackene Holunderblüten",
+  "emoji": "🌼",
+  "image": "img/fs-gebackene-holunderblueten.jpg",
+  "category": "Desserts",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 250,
+  "description": "Knusprig ausgebackene Holunderblütendolden mit Zimtzucker – der duftende Frühlingsgenuss aus der Wingertsküche.",
+  "ingredients": [
+   "6 Holunderblütendolden",
+   "150 g Mehl",
+   "1 Ei",
+   "200 ml Bier oder Milch",
+   "1 EL Zucker",
+   "Zimtzucker zum Wenden",
+   "Öl zum Frittieren"
+  ],
+  "steps": [
+   "Blüten waschen und trocknen, Stiele kurz lassen.",
+   "Mehl, Ei, Bier und Zucker zu einem Teig rühren.",
+   "Dolden durch den Teig ziehen und bei 170 °C goldbraun ausbacken.",
+   "In Zimtzucker wenden und warm servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Nur die Blüten essen, die grünen Stiele sind bitter."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-slush",
+  "title": "Erdbeer-Slush",
+  "emoji": "🥤",
+  "image": "img/fs-erdbeer-slush.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 120,
+  "description": "Eiskalter Erdbeer-Slush mit Limette – der schnellste Frühlingscocktail ohne Alkohol, nur mit dem Mixer gemacht.",
+  "ingredients": [
+   "300 g gefrorene Erdbeeren",
+   "200 ml Apfelsaft",
+   "1 Limette (Saft)",
+   "2 EL Zucker oder Honig"
+  ],
+  "steps": [
+   "Alle Zutaten in den Mixer geben.",
+   "Hochmixen, bis alles cremig-eisig ist.",
+   "In Gläser füllen und mit einer Erdbeere garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Gefrorene Früchte verwenden, dann braucht es kein Eis und er verdünnt nicht."
+  ]
+ },
+ {
+  "id": "fs-rhabarber-schorle",
+  "title": "Rhabarber-Schorle mit Minze",
+  "emoji": "🥤",
+  "image": "img/fs-rhabarber-schorle.jpg",
+  "category": "Getränke",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 90,
+  "description": "Pinkfarbene Rhabarberschorle aus selbstgekochtem Rhabarbersirup – süß-sauer, frisch und der Frühlingshingucker.",
+  "ingredients": [
+   "500 g Rhabarber",
+   "150 g Zucker",
+   "300 ml Wasser",
+   "1 L Mineralwasser",
+   "Eiswürfel, Minze"
+  ],
+  "steps": [
+   "Rhabarber mit Zucker und Wasser 15 Minuten kochen.",
+   "Durch ein Sieb abseihen, Sirup abkühlen lassen.",
+   "1 Teil Sirup mit 2–3 Teilen Mineralwasser mischen.",
+   "Mit Eis und Minze servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Sirup hält im Kühlschrank eine Woche – ideal zum Vorbereiten."
+  ]
+ },
+ {
+  "id": "fs-zitronenlimonade",
+  "title": "Zitronenlimonade",
+  "emoji": "🍋",
+  "image": "img/fs-zitronenlimonade.jpg",
+  "category": "Getränke",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 80,
+  "description": "Selbstgemachte Zitronenlimonade mit Honig und Minze – so viel besser als die Flasche aus dem Supermarkt.",
+  "ingredients": [
+   "4 Zitronen",
+   "80 g Honig oder Zucker",
+   "800 ml Wasser",
+   "1 Bund Minze",
+   "Eiswürfel"
+  ],
+  "steps": [
+   "Zitronen auspressen.",
+   "Mit Honig und etwas warmem Wasser glatt rühren.",
+   "Mit kaltem Wasser auffüllen und mit Minze und Eis servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Etwas Zitronenabrieb mit anrühren – intensiveres Aroma."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-milchshake",
+  "title": "Erdbeer-Milchshake",
+  "emoji": "🥛",
+  "image": "img/fs-erdbeer-milchshake.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 230,
+  "description": "Cremiger Milchshake mit frischen Erdbeeren und Vanilleeis – Kinder-Favorit und in Minuten gemacht.",
+  "ingredients": [
+   "300 g Erdbeeren",
+   "400 ml Milch",
+   "3 Kugeln Vanilleeis",
+   "1 EL Zucker"
+  ],
+  "steps": [
+   "Erdbeeren waschen und grob zerkleinern.",
+   "Alles im Mixer cremig mixen.",
+   "In hohe Gläser füllen und sofort servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar Erdbeerscheiben an den Glasrand machen ihn perfekt."
+  ]
+ },
+ {
+  "id": "fs-minzlimonade",
+  "title": "Minzlimonade",
+  "emoji": "🌿",
+  "image": "img/fs-minzlimonade.jpg",
+  "category": "Getränke",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 70,
+  "description": "Erfrischende Limonade mit frischer Minze und Zitrone – der Frühling in einem Glas mit Strohhalm.",
+  "ingredients": [
+   "1 Bund Minze",
+   "3 Zitronen",
+   "70 g Zucker",
+   "800 ml Wasser",
+   "Eiswürfel"
+  ],
+  "steps": [
+   "Minze waschen, mit Zucker etwas zerdrücken.",
+   "Zitronensaft und Wasser zugeben, gut verrühren.",
+   "Durch ein Sieb gießen und mit Eis servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Minze mit dem Stößel leicht anquetschen – so entfaltet sie ihr Öl."
+  ]
+ },
+ {
+  "id": "fs-holunderbluetensirup",
+  "title": "Holunderblütensirup",
+  "emoji": "🌼",
+  "image": "img/fs-holunderbluetensirup.jpg",
+  "category": "Getränke",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 20,
+  "kcal": 60,
+  "description": "Duftender Holunderblütensirup mit Zitrone – der Frühlingsvorrat für Schorle, Desserts und Cocktails ohne Alkohol.",
+  "ingredients": [
+   "20 Holunderblütendolden",
+   "1,5 l Wasser",
+   "1 kg Zucker",
+   "3 Zitronen",
+   "1 EL Zitronensäure"
+  ],
+  "steps": [
+   "Wasser mit Zucker aufkochen, abkühlen lassen.",
+   "Gewaschene Blüten und Zitronenscheiben zugeben, 48 Stunden ziehen lassen.",
+   "Absieben, mit Zitronensäure aufkochen, heiß in Flaschen füllen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Blüten in den ersten warmen Maiwochen pflücken – dann duften sie am stärksten."
+  ]
+ },
+ {
+  "id": "fs-holunder-schorle",
+  "title": "Holunderblüten-Schorle",
+  "emoji": "🥂",
+  "image": "img/fs-holunder-schorle.jpg",
+  "category": "Getränke",
+  "time": 5,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 70,
+  "description": "Der duftende Frühlingsklassiker: Holunderblütensirup mit kühlem Mineralwasser – in einer Minute angerichtet.",
+  "ingredients": [
+   "4 EL Holunderblütensirup",
+   "500 ml Mineralwasser",
+   "Eiswürfel",
+   "Zitronenscheibe, Minze"
+  ],
+  "steps": [
+   "Sirup in Gläser geben.",
+   "Mit kaltem Mineralwasser auffüllen.",
+   "Mit Eis, Zitrone und Minze servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit Sprudel wird es prickelnd, mit stillem Wasser milder."
+  ]
+ },
+ {
+  "id": "fs-zitronen-minz-eistee",
+  "title": "Zitronen-Minz-Eistee",
+  "emoji": "🧊",
+  "image": "img/fs-zitronen-minz-eistee.jpg",
+  "category": "Getränke",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 60,
+  "description": "Frisch aufgebrühter Eistee mit Zitrone und viel Minze, leicht gesüßt – der gesunde Frühlingsdurstlöscher.",
+  "ingredients": [
+   "4 Teebeutel Grüntee",
+   "1 l Wasser",
+   "2 Zitronen",
+   "1 Bund Minze",
+   "3 EL Honig",
+   "Eiswürfel"
+  ],
+  "steps": [
+   "Tee 5 Minuten ziehen lassen, Beutel entfernen.",
+   "Honig und Zitronensaft einrühren, abkühlen lassen.",
+   "Mit Minze und Eis servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Tee nicht überbrühen und nicht zu lange ziehen lassen, sonst wird er bitter."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-limonade",
+  "title": "Erdbeer-Limonade",
+  "emoji": "🍓",
+  "image": "img/fs-erdbeer-limonade.jpg",
+  "category": "Getränke",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 90,
+  "description": "Rosarote Erdbeerlimonade mit Zitrone und Minze – süß, fruchtig und die perfekte Erfrischung für den Frühlingsanfang.",
+  "ingredients": [
+   "400 g Erdbeeren",
+   "3 Zitronen",
+   "80 g Zucker",
+   "900 ml Wasser",
+   "Minze, Eiswürfel"
+  ],
+  "steps": [
+   "Erdbeeren mit Zucker und etwas Wasser pürieren.",
+   "Zitronensaft und restliches Wasser zugeben, absieben.",
+   "Mit Eis und Minze servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein paar Erdbeerscheiben ins Glas geben – sieht bezaubernd aus."
+  ]
+ },
+ {
+  "id": "fs-gruener-smoothie",
+  "title": "Grüner Smoothie mit Spinat & Apfel",
+  "emoji": "🥤",
+  "image": "img/fs-gruener-smoothie.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 140,
+  "description": "Kraftvoller grüner Smoothie mit Spinat, Apfel, Banane und Ingwer – der Frühlings-Vitaminboost für den Morgen.",
+  "ingredients": [
+   "100 g Baby-Spinat",
+   "2 Äpfel",
+   "1 Banane",
+   "1 cm Ingwer",
+   "300 ml Wasser oder Kokoswasser",
+   "1 Zitrone (Saft)"
+  ],
+  "steps": [
+   "Alle Zutaten waschen und grob schneiden.",
+   "Im Mixer glatt mixen.",
+   "Frisch servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Banane macht ihn cremig, ohne Joghurt bleibt er vegan."
+  ]
+ },
+ {
+  "id": "fs-gurken-limonade",
+  "title": "Gurken-Limonade mit Minze",
+  "emoji": "🥒",
+  "image": "img/fs-gurken-limonade.jpg",
+  "category": "Getränke",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 60,
+  "description": "Ungewöhnlich erfrischende Gurken-Limonade mit Minze und Limette – wie im Spa, aber selbst gemacht.",
+  "ingredients": [
+   "1 Salatgurke",
+   "2 Limetten",
+   "1 Bund Minze",
+   "60 g Zucker",
+   "900 ml Wasser",
+   "Eiswürfel"
+  ],
+  "steps": [
+   "Gurke in Stücke schneiden und pürieren.",
+   "Mit Limettensaft, Zucker und Wasser verrühren.",
+   "Absieben und mit Minze und Eis servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Tupfer Gurkenscheibe am Glasrand – edel und einfach."
+  ]
+ },
+ {
+  "id": "fs-holunder-cooler",
+  "title": "Holunderblüten-Cooler",
+  "emoji": "🍹",
+  "image": "img/fs-holunder-cooler.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 110,
+  "description": "Eleganter Holunderblüten-Cooler mit Limette, Gurke und Soda – alkoholfrei, frisch und ein echter Hingucker.",
+  "ingredients": [
+   "5 EL Holunderblütensirup",
+   "1 Limette",
+   "3 Scheiben Gurke",
+   "400 ml Soda",
+   "Minze, crushed ice"
+  ],
+  "steps": [
+   "Limette vierteln und mit Gurkenscheiben im Glas andrücken.",
+   "Sirup und crushed ice zugeben.",
+   "Mit Soda auffüllen und mit Minze garnieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Vor dem Auffüllen leicht rühren, damit sich die Aromen verbinden."
+  ]
+ },
+ {
+  "id": "fs-erdbeer-buttermilch",
+  "title": "Erdbeer-Buttermilch",
+  "emoji": "🥛",
+  "image": "img/fs-erdbeer-buttermilch.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 150,
+  "description": "Leichter Erdbeer-Buttermilch-Drink mit Honig – fruchtig, frisch und herrlich bekömmlich an warmen Frühlingstagen.",
+  "ingredients": [
+   "250 g Erdbeeren",
+   "500 ml Buttermilch",
+   "2 EL Honig",
+   "1 Prise Vanille"
+  ],
+  "steps": [
+   "Erdbeeren waschen und pürieren.",
+   "Mit Buttermilch, Honig und Vanille verrühren.",
+   "Kalt servieren."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Buttermilch nicht mixen, nur verrühren – sonst wird sie zäh."
+  ]
+ },
+ {
+  "id": "fs-minz-jogurtdrink",
+  "title": "Minz-Joghurt-Drink",
+  "emoji": "🥛",
+  "image": "img/fs-minz-jogurtdrink.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 170,
+  "description": "Cremiger Joghurtdrink mit frischer Minze, Honig und Zitrone – süß-frisch und perfekt nach dem Frühlingspaziergang.",
+  "ingredients": [
+   "250 g Joghurt",
+   "200 ml Milch",
+   "1 Bund Minze",
+   "2 EL Honig",
+   "1/2 Zitrone (Saft)"
+  ],
+  "steps": [
+   "Alle Zutaten im Mixer glatt mixen.",
+   "In Gläser füllen und mit Minzblättern garnieren.",
+   "Kalt servieren – er schmeckt am besten direkt nach dem Mixen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Mit einer Prise Salz wird der Joghurtdrink geschmacklich runder."
+  ]
+ },
+ {
+  "id": "fs-zitronen-honig-tee",
+  "title": "Zitronen-Honig-Tee mit Ingwer",
+  "emoji": "🍯",
+  "image": "img/fs-zitronen-honig-tee.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 70,
+  "description": "Wärmender Zitronen-Honig-Tee mit frischem Ingwer – für die noch kühlen Frühlingsabende und fürs Immunsystem.",
+  "ingredients": [
+   "500 ml Wasser",
+   "1 Teebeutel Kräutertee",
+   "1 Zitrone",
+   "2 EL Honig",
+   "2 cm Ingwer"
+  ],
+  "steps": [
+   "Wasser mit Ingwerscheiben aufkochen, Tee 5 Minuten ziehen lassen.",
+   "Honig (nicht kochend) und Zitronensaft einrühren.",
+   "In Tassen füllen."
+  ],
+  "tags": [
+   "Frühling",
+   "Gut App"
+  ],
+  "tips": [
+   "Honig erst unter 40 °C einrühren, dann bleiben seine Wirkstoffe erhalten."
+  ]
  }
 ];
 
