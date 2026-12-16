@@ -26,6 +26,8 @@
   const recipeStepsEl = document.getElementById("recipe-steps");
   const recipeTipsCard = document.getElementById("recipe-tips-card");
   const recipeTipsEl = document.getElementById("recipe-tips");
+  const recipeStoryCard = document.getElementById("recipe-story-card");
+  const recipeStoryEl = document.getElementById("recipe-story");
   const ingCopy = document.getElementById("ing-copy");
   const servCount = document.getElementById("serv-count");
   const servMinus = document.getElementById("serv-minus");
@@ -674,6 +676,7 @@
       if (state.view === "aufstriche" && !recipe.tags.includes("Aufstriche")) return false;
       if (state.view === "partysnacks" && !recipe.tags.includes("Party-Snacks")) return false;
       if (state.view === "getraenke" && !recipe.tags.includes("Getränke")) return false;
+      if (state.view === "deutschklassiker" && !recipe.tags.includes("Deutsch Klassiker")) return false;
       if (state.category !== "Alle" && recipe.category !== state.category) return false;
       if (state.query) {
         const haystack = [recipe.title, recipe.description, recipe.category, ...recipe.ingredients, ...recipe.tags]
@@ -922,6 +925,7 @@
     else if (state.view === "aufstriche") title = "Aufstriche & Dips";
     else if (state.view === "partysnacks") title = "Party-Snacks";
     else if (state.view === "getraenke") title = "Getränke";
+    else if (state.view === "deutschklassiker") title = "Deutsch Klassiker";
     else if (state.category !== "Alle") title = state.category;
     const section = document.createElement("section");
     section.className = "grid-section";
@@ -1205,6 +1209,9 @@
     const tips = r.tips || [];
     recipeTipsCard.hidden = tips.length === 0;
     recipeTipsEl.innerHTML = tips.map((tip) => `<li>${tip}</li>`).join("");
+    const story = r.story || "";
+    recipeStoryCard.hidden = !story;
+    recipeStoryEl.textContent = story;
   }
 
   async function shareIngredients() {
@@ -1432,6 +1439,7 @@
     { key: "gutapp-patchnotes-2.4.10", el: "patch-note-moyenorient" },
     { key: "gutapp-patchnotes-2.4.12", el: "patch-note-v2412" },
     { key: "gutapp-patchnotes-2.4.13", el: "patch-note-v2413" },
+    { key: "gutapp-patchnotes-2.4.14", el: "patch-note-v2414" },
   ];
   let patchShown = false;
   let currentNote = null;
@@ -1470,12 +1478,14 @@
   const patchClose4 = document.getElementById("patch-close-4");
   const patchClose5 = document.getElementById("patch-close-5");
   const patchClose6 = document.getElementById("patch-close-6");
+  const patchClose7 = document.getElementById("patch-close-7");
   if (patchClose1) patchClose1.addEventListener("click", closePatchNotes);
   if (patchClose2) patchClose2.addEventListener("click", closePatchNotes);
   if (patchClose3) patchClose3.addEventListener("click", closePatchNotes);
   if (patchClose4) patchClose4.addEventListener("click", closePatchNotes);
   if (patchClose5) patchClose5.addEventListener("click", closePatchNotes);
   if (patchClose6) patchClose6.addEventListener("click", closePatchNotes);
+  if (patchClose7) patchClose7.addEventListener("click", closePatchNotes);
   patchOverlay.addEventListener("click", (event) => {
     if (event.target === patchOverlay) closePatchNotes();
   });

@@ -57440,6 +57440,1980 @@ const RECIPES = [
   "tips": [
    "Ein Muss an kalten Winterabenden."
   ]
+ },
+ {
+  "id": "dk-schweinshaxe",
+  "title": "Bayrische Schweinshaxe",
+  "emoji": "🍖",
+  "image": "img/dk-schweinshaxe.jpg",
+  "category": "Hauptgerichte",
+  "time": 150,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 820,
+  "description": "Knusprig geröstete Schweinshaxe mit dunkler Kruste und zartem Fleisch – der Wirtshausklassiker aus Bayern, serviert mit Knödeln.",
+  "ingredients": [
+   "4 Schweinshaxen (je ca. 800 g)",
+   "2 EL Salz",
+   "1 EL Kümmelkörner",
+   "1 EL Pfefferkörner",
+   "4 Lorbeerblätter",
+   "1 Flasche dunkles Weizenbier",
+   "2 Zwiebeln",
+   "2 Karotten",
+   "1 EL Honig"
+  ],
+  "steps": [
+   "Haxen am dicken Ende kreuzförmig einschneiden, damit die Kruste aufreißt.",
+   "Mit Salz einreiben und über Nacht (mind. 6 Stunden) abgedeckt im Kühlschrank ruhen lassen.",
+   "Ofen auf 160 °C vorheizen. Haxen mit Kümmel und Pfeffer würzen, auf ein Blech mit geschnittenem Gemüse und Bier setzen.",
+   "Ca. 2 Stunden schmoren, dabei mehrfach mit Bratensud bestreichen.",
+   "Dann auf 220 °C erhöhen und 30–40 Minuten knusprig braten, mit Honig bestreichen.",
+   "Mit dunkler Biersauce, Knödeln und Krautsalat servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Kruste wird besonders knusprig, wenn du zum Schluss etwas Bier über die Haut gießt.",
+   "Dazu passt ein kräftiger Krautsalat und süßer Senf."
+  ],
+  "story": "Die Schweinshaxe ist seit dem Mittelalter ein fester Bestandteil der bayerischen Wirtshauskultur. Auf dem Land war das Schwein der Fleischlieferant der Bauern, und nichts durfte verschwendet werden – die Haxe galt als das Teil des kleinen Geldbeutels und wurde lange im Backofen gegart, bis die Haut glasig und knusprig wurde. Heute ist sie das Wahrzeichen der Münchner und Nürnberger Wirtshäuser."
+ },
+ {
+  "id": "dk-saumagen",
+  "title": "Pfälzer Saumagen",
+  "emoji": "🌭",
+  "image": "img/dk-saumagen.jpg",
+  "category": "Hauptgerichte",
+  "time": 180,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 740,
+  "description": "Der berühmte gefüllte Schweinemagen aus der Pfalz: würzige Brätmasse mit Kartoffeln und Majoran, langsam gegart und knusprig gebraten.",
+  "ingredients": [
+   "1 Schweinemagen (vom Metzger vorbereitet)",
+   "1,2 kg mageres Schweinefleisch",
+   "800 g Kartoffeln, gekocht",
+   "1 lg Zwiebel",
+   "2 EL Majoran",
+   "1 EL Salz",
+   "1 TL weißer Pfeffer",
+   "1 TL Muskat",
+   "500 ml Brühe"
+  ],
+  "steps": [
+   "Fleisch und Zwiebeln fein würfeln, Kartoffeln in dicke Scheiben schneiden.",
+   "Alles mit Majoran, Salz, Pfeffer und Muskat kräftig vermengen.",
+   "Masse in den Saumagen füllen, Klappe fest vernähen oder mit Nadeln verschließen.",
+   "Im großen Topf in siedender Brühe ca. 2,5 Stunden sanft köcheln lassen.",
+   "Herausnehmen, leicht abkühlen lassen und in Scheiben schneiden.",
+   "In der Pfanne in Butter goldbraun braten. Mit Sauerkraut, Bratkartoffeln und Bauernbrot servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Bratenscheiben schmecken am nächsten Tag noch besser.",
+   "Ein Glas trockener Riesling aus der Pfalz gehört klassisch dazu."
+  ],
+  "story": "Der Saumagen stammt aus der Pfalz und wurde schon im 18. Jahrhundert von den Bauern der Region zubereitet, die jedes Teil des Schlachtschweins verwerteten. Berühmt wurde er im 20. Jahrhundert durch Kanzler Helmut Kohl, der den Saumagen bei Staatsbesuchen in Deidesheim servierte und ihn so weltbekannt machte."
+ },
+ {
+  "id": "dk-handkaese-musik",
+  "title": "Handkäse mit Musik",
+  "emoji": "🧀",
+  "image": "img/dk-handkaese-musik.jpg",
+  "category": "Vorspeisen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 260,
+  "description": "Hessischer Klassiker: sauer gemolkener Handkäse in Zwiebel-Essig-Marinade – der Name kommt von den Zwiebeln, die später 'Musik' machen.",
+  "ingredients": [
+   "4 Handkäse (Harzer oder Korbkäse)",
+   "1 große Zwiebel",
+   "4 EL Apfelessig",
+   "2 EL Öl",
+   "1 TL Kümmel",
+   "1 TL Senf",
+   "Salz, Pfeffer",
+   "1 Handvoll Schnittlauchröllchen"
+  ],
+  "steps": [
+   "Käse in eine flache Schale legen.",
+   "Zwiebel in dünne Ringe schneiden und mit Essig, Öl, Senf, Salz und Pfeffer verrühren.",
+   "Marinade über den Käse gießen, Kümmel darüber streuen.",
+   "Mindestens 2 Stunden (besser einen Tag) durchziehen lassen.",
+   "Vor dem Servieren mit Schnittlauch bestreuen.",
+   "Dazu Schwarzbrot und kühles Wasser oder Apfelwein servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Je länger der Käse marinieren, desto milder und aromatischer wird er.",
+   "Kümmel gehört nach hessischer Art dazu – wer ihn nicht mag, lässt ihn einfach weg."
+  ],
+  "story": "Der Handkäse ist eine der ältesten deutschen Käsespezialitäten und wurde schon im 14. Jahrhundert im Rhein-Main-Gebiet erwähnt. Seinen Namen trägt er, weil die Käselaibe früher von Hand geformt wurden. Die 'Musik' im Namen ist ein augenzwinkernder Hinweis auf die Zwiebeln, die nach dem Verzehr für die berühmte 'Musik' sorgen."
+ },
+ {
+  "id": "dk-spundekaes",
+  "title": "Spundekäs mit Brezeln",
+  "emoji": "🥨",
+  "image": "img/dk-spundekaes.jpg",
+  "category": "Vorspeisen",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 290,
+  "description": "Frankfurter Bierschuppen-Klassiker: cremiger Handkäse-Frischkäse-Aufstrich mit Paprika und Zwiebeln – zum Löffeln mit Salzbrezeln.",
+  "ingredients": [
+   "200 g Handkäse (Harzer)",
+   "200 g Frischkäse",
+   "1 Zwiebel",
+   "1 roter Paprika",
+   "1 TL Paprikapulver edelsüß",
+   "1 EL Mayonnaise",
+   "Salz, Pfeffer, Kümmel",
+   "8 Salzbrezeln zum Servieren"
+  ],
+  "steps": [
+   "Handkäse fein würfeln oder durch eine Presse drücken.",
+   "Zwiebel und Paprika in winzige Würfel schneiden.",
+   "Alles mit Frischkäse, Mayonnaise und Paprikapulver cremig verrühren.",
+   "Mit Salz, Pfeffer und einer Prise Kümmel abschmecken.",
+   "Mindestens 30 Minuten kalt stellen.",
+   "Mit Salzbrezeln und frisch gemahlenem Pfeffer servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Wer keinen Handkäse bekommt, nimmt Vollkorn-Limburger oder Camembert.",
+   "Spundekäs schmeckt am besten am Abend davor zubereitet."
+  ],
+  "story": "Spundekäs ist der typische Klassiker der Frankfurter Apfelweinlokale und wurde erstmals in den 1950er Jahren im Stadtteil Sachsenhausen erwähnt. Der Name kommt vom 'Spund', dem Zapfen des Apfelweinfasses – der cremige Käse sollte den Durst der Apfelweintrinker mildern. Heute findet man ihn in jedem Frankfurter Lokal."
+ },
+ {
+  "id": "dk-rippchen-kraut",
+  "title": "Hessische Rippchen mit Kraut",
+  "emoji": "🍖",
+  "image": "img/dk-rippchen-kraut.jpg",
+  "category": "Hauptgerichte",
+  "time": 120,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 780,
+  "description": "Frankfurter Rippchen: sanft gegarte Spareribs mit würzigem Sauerkraut und Kartoffelpüree – Wirtshausküche vom Feinsten.",
+  "ingredients": [
+   "8 Schweinerippchen (Spareribs)",
+   "1 kg Sauerkraut",
+   "4 Wacholderbeeren",
+   "2 Lorbeerblätter",
+   "1 EL Kümmel",
+   "1 Zwiebel",
+   "1 kg mehlige Kartoffeln",
+   "150 ml Milch",
+   "50 g Butter",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Rippchen mit Salz und Pfeffer einreiben und anbraten oder im Ofen bei 180 °C 40 Minuten garen.",
+   "Sauerkraut mit Zwiebeln, Wacholder, Lorbeer und Kümmel in einen Topf geben.",
+   "Mit etwas Brühe aufgießen und 60 Minuten sanft schmoren lassen.",
+   "Kartoffeln kochen, mit Milch und Butter zu cremigem Püree stampfen.",
+   "Rippchen auf Püree anrichten, Sauerkraut daneben geben.",
+   "Mit frisch gemahlenem Pfeffer und etwas Petersilie servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Wer mag, bestreicht die Rippchen vor dem Ofen mit einem Mix aus Senf und Honig.",
+   "Das Sauerkraut schmeckt nach dem Aufwärmen am nächsten Tag noch besser."
+  ],
+  "story": "Die Rippchen sind ein echtes Frankfurter Wirtshausgericht und wurden mit dem Sauerkraut kombiniert, das in Hessen seit Jahrhunderten im Winter überlebenswichtig war. In den traditionellen Lokalen wurden die Rippchen früher über Nacht sanft im Ofen gegart und am Mittag serviert – heute ist 'Rippchen mit Kraut' ein fester Bestandteil der hessischen Küche."
+ },
+ {
+  "id": "dk-nuernberger-bratwurst",
+  "title": "Nürnberger Rostbratwurst mit Sauerkraut",
+  "emoji": "🌭",
+  "image": "img/dk-nuernberger-bratwurst.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 680,
+  "description": "Die weltberühmten kleinen Nürnberger Bratwürste, gegrillt und mit mildem Sauerkraut serviert – so isst man sie in Franken.",
+  "ingredients": [
+   "12 Nürnberger Bratwürste",
+   "800 g Sauerkraut",
+   "1 Zwiebel",
+   "1 Apfel",
+   "2 EL Schweineschmalz",
+   "1 TL Kümmel",
+   "4 Wacholderbeeren",
+   "1 TL Zucker",
+   "250 ml Brühe"
+  ],
+  "steps": [
+   "Sauerkraut mit geschnittenen Zwiebeln und Apfelwürfeln in Schmalz andünsten.",
+   "Kümmel, Wacholder und Zucker zugeben, mit Brühe aufgießen.",
+   "30 Minuten sanft schmoren lassen, bis das Kraut mild und zart ist.",
+   "Bratwürste auf dem Grill oder in der Pfanne 8–10 Minuten rundum goldbraun braten.",
+   "Würste auf dem Sauerkraut anrichten.",
+   "Dazu frisches Bauernbrot und süßen Senf servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Echte Nürnberger sind nur fingerlang – ihr Schutzstatus schreibt das Rezept bis heute vor.",
+   "Ein Spritzer Apfelwein ins Sauerkraut gibt eine feine fränkische Note."
+  ],
+  "story": "Die Nürnberger Rostbratwurst ist seit 1313 dokumentiert und damit eine der ältesten Wurstspezialitäten der Welt. Ihre kleine Größe soll entstanden sein, weil die Würste durch das Schlüsselloch der Gefängnistore gereicht wurden, um inhaftierte Nürnberger Handwerker zu versorgen. Seither ist sie als erste Wurst Europas mit geschützter geografischer Angabe ausgezeichnet."
+ },
+ {
+  "id": "dk-schaeufele",
+  "title": "Fränkisches Schäufele",
+  "emoji": "🍖",
+  "image": "img/dk-schaeufele.jpg",
+  "category": "Hauptgerichte",
+  "time": 200,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 860,
+  "description": "Das sonntägliche Schäufele: zarte Schweineschulter mit krosser Kruste, langsam im Ofen geschmort – fränkische Sonntagsküche.",
+  "ingredients": [
+   "4 Schweineschultern (Schäufele, je ca. 700 g)",
+   "2 EL Salz",
+   "1 TL Kümmel",
+   "2 Zwiebeln",
+   "2 Karotten",
+   "500 ml Brühe",
+   "200 ml trockener Weißwein",
+   "2 EL Honig"
+  ],
+  "steps": [
+   "Schäufele am Knochen einschneiden, kräftig mit Salz und Kümmel einreiben und 12 Stunden im Kühlschrank ruhen lassen.",
+   "Ofen auf 150 °C vorheizen.",
+   "Gemüse grob schneiden und auf dem Blech verteilen, Schäufele darauf setzen.",
+   "Mit Brühe und Weißwein aufgießen und 3 Stunden sanft schmoren.",
+   "Mit Honig bestreichen und bei 220 °C 20 Minuten knusprig braten.",
+   "Dazu Klöße und fränkischen Krautsalat servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Wer keinen Weißwein nimmt, nimmt zusätzlich Brühe und einen Spritzer Zitronensaft.",
+   "Die Knochen entfernen sich nach dem Garen fast von selbst."
+  ],
+  "story": "Das Schäufele verdankt seinen Namen seiner Form, die an ein kleines Schäufele (Schaufel) erinnert. In Franken ist es das traditionelle Sonntagsgericht, das in den Brauereigasthöfen Nürnbergs und Würzburgs seit Generationen serviert wird. Früher war es das Essen der Bauern nach der Schlachtzeit, heute ist es ein echtes Kultgericht der fränkischen Küche."
+ },
+ {
+  "id": "dk-steckerlfisch",
+  "title": "Steckerlfisch vom Grill",
+  "emoji": "🐟",
+  "image": "img/dk-steckerlfisch.jpg",
+  "category": "Hauptgerichte",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 520,
+  "description": "Bayrischer Volksfest-Klassiker: ganze Forelle oder Makrele auf dem Holzzweig gegrillt, mit Beize und Kräutern – so schmeckt der Volksfest-Sommer.",
+  "ingredients": [
+   "4 ganze Forellen oder Makrelen",
+   "2 EL grobes Salz",
+   "2 Zitronen",
+   "4 EL Öl",
+   "1 Bund Petersilie",
+   "2 Knoblauchzehen",
+   "Pfeffer",
+   "4 Holzspieße oder Zweige"
+  ],
+  "steps": [
+   "Fische ausnehmen, waschen und auf der Seite mehrmals einschneiden.",
+   "Mit Salz, Zitronensaft, Öl, gehackter Petersilie und Knoblauch einreiben.",
+   "Mindestens 1 Stunde ziehen lassen.",
+   "Fische auf Holzspieße stecken (durch Maul und Schwanz) oder in Grillzangen spannen.",
+   "Auf der mittleren Hitze des Grills 12–15 Minuten garen, mehrfach wenden.",
+   "Mit Zitronenschnitzen und Petersilie servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Das Einschneiden sorgt dafür, dass die Haut knusprig wird und das Fleisch saftig bleibt.",
+   "Holzspieße vorher 30 Minuten wässern, damit sie nicht brennen."
+  ],
+  "story": "Der Steckerlfisch ist seit dem 19. Jahrhundert ein fester Bestandteil der bayerischen Volksfeste. Auf dem Oktoberfest und dem Cannstatter Wasen werden ganze Fische traditionell auf Holzzweigen von Stöcken gegrillt. Der Name kommt von 'Steckerl', dem bayerischen Wort für kleinen Spieß. Ursprünglich wurde der Fisch so von den Münchner Fischerfamilien am Isarufer zubereitet."
+ },
+ {
+  "id": "dk-wurstsalat",
+  "title": "Bayerischer Wurstsalat",
+  "emoji": "🥗",
+  "image": "img/dk-wurstsalat.jpg",
+  "category": "Vorspeisen",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 340,
+  "description": "Bayerischer Wurstsalat: fein geschnittene Fleischwurst mit Zwiebeln, Essig und Öl – der Sommerklassiker der Biergärten.",
+  "ingredients": [
+   "400 g Fleischwurst (Deliwurst oder Stadtwurst)",
+   "1 Zwiebel",
+   "2 Gewürzgurken",
+   "3 EL Weißweinessig",
+   "3 EL Öl",
+   "1 TL Senf",
+   "1 Prise Zucker",
+   "Salz, Pfeffer",
+   "1 Bund Schnittlauch"
+  ],
+  "steps": [
+   "Fleischwurst in dünne Streifen schneiden.",
+   "Zwiebeln in feine Ringe, Gurken in kleine Würfel schneiden.",
+   "Essig, Öl, Senf und Zucker zu einer Marinade verrühren.",
+   "Alles miteinander vermengen und 30 Minuten durchziehen lassen.",
+   "Mit Salz und Pfeffer abschmecken.",
+   "Mit Schnittlauch bestreut und mit Laugenbrezeln servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein kleines Stück der Gewürzgurke direkt in die Marinade gerieben gibt Feinheit.",
+   "Wer mag, würfelt einen halben Apfel mit hinein."
+  ],
+  "story": "Der bayerische Wurstsalat ist der Biergartenklassiker schlechthin und wird schon lange vor dem Zweiten Weltkrieg in den Münchner Lokalen erwähnt. Er ist ein typisches Gericht der 'Brotzeit', der bayerischen Zwischenmahlzeit zwischen Frühstück und Mittagessen. In Franken gibt es ihn als Regensburger Wurstsalat mit Regensburger Wurst statt Fleischwurst."
+ },
+ {
+  "id": "dk-leberkaes",
+  "title": "Selbstgemachter Leberkäs",
+  "emoji": "🍞",
+  "image": "img/dk-leberkaes.jpg",
+  "category": "Hauptgerichte",
+  "time": 90,
+  "difficulty": "Mittel",
+  "servings": 8,
+  "kcal": 580,
+  "description": "Frisch aus dem Ofen: saftiger, hausgemachter Leberkäs mit goldener Kruste – besser als in jeder Metzgerei.",
+  "ingredients": [
+   "800 g fein gewolftes Schweinefleisch",
+   "300 g Eiswürfel",
+   "2 TL Salz",
+   "1 TL weißer Pfeffer",
+   "1 TL Muskat",
+   "1 TL Paprikapulver",
+   "1 Prise Kardamom"
+  ],
+  "steps": [
+   "Fleisch mit allen Gewürzen und dem Eis im Standmixer zu einer feinen, cremigen Masse verarbeiten.",
+   "Die Masse in eine gefettete Kastenform füllen und glatt streichen.",
+   "Bei 180 °C 60–70 Minuten backen, bis die Kruste goldbraun ist.",
+   "15 Minuten ruhen lassen, dann aus der Form stürzen.",
+   "In 1 cm dicke Scheiben schneiden.",
+   "In der Pfanne in Butter goldbraun braten und mit Süßem Senf und Bratkartoffeln servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Das Eis sorgt für die typische saftige, feste Textur des Leberkäs.",
+   "Mit einem Spiegelei oben drauf wird daraus der legendäre 'Leberkäs mit Ei'."
+  ],
+  "story": "Der Leberkäs stammt aus Bayern und wurde schon 1725 in einem Kochbuch einer Memminger Bürgerin erstmals schriftlich erwähnt. Obwohl sein Name 'Leber' enthält, enthält er heute meist gar keine Leber mehr – die Bezeichnung geht wahrscheinlich auf das alte Wort 'Laib' (Kuchenform) zurück. In Bayern ist der Leberkäs mit Kartoffelsalat das absolute Grundnahrungsmittel der Wirtshausküche."
+ },
+ {
+  "id": "dk-speckknoedel",
+  "title": "Bayrische Speckknödel",
+  "emoji": "🥟",
+  "image": "img/dk-speckknoedel.jpg",
+  "category": "Hauptgerichte",
+  "time": 50,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 520,
+  "description": "Herzhafte Speckknödel mit gerösteten Zwiebeln und Petersilie – der Beilagenklassiker aus Bayerns Wirtshäusern.",
+  "ingredients": [
+   "8 alte Semmeln",
+   "300 ml Milch",
+   "200 g geräucherter Speck",
+   "2 Zwiebeln",
+   "3 Eier",
+   "1 Bund Petersilie",
+   "Salz, Pfeffer, Muskat",
+   "2 EL Mehl"
+  ],
+  "steps": [
+   "Semmeln in dünne Scheiben schneiden und mit warmer Milch übergießen.",
+   "Speck und Zwiebeln fein würfeln und anbraten, bis die Zwiebeln glasig sind.",
+   "Eier mit Salz, Pfeffer und Muskat verquirlen.",
+   "Alle Zutaten mit Petersilie und Mehl zu einer formbaren Masse vermengen.",
+   "15 Minuten quellen lassen, dann Knödel formen.",
+   "In siedendem Salzwasser 15–20 Minuten sanft garen, bis sie an die Oberfläche steigen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Probe-Knödel zeigt, ob die Masse fest genug ist – sonst mehr Mehl zugeben.",
+   "Übrige Knödel am nächsten Tag in Scheiben geschnitten anbraten."
+  ],
+  "story": "Die Speckknödel sind der herzhafte Bruder der bayerischen Semmelknödel und stammen aus der Zeit, als nichts verschwendet wurde. Trockene Semmeln vom Vortag bildeten die Grundlage, und Speck und Zwiebeln gaben ihnen die nötige Würze. In Tirol und Bayern gehören sie seit Jahrhunderten zum festen Repertoire der deftigen Bauernküche."
+ },
+ {
+  "id": "dk-gaisburger-marsch",
+  "title": "Gaisburger Marsch",
+  "emoji": "🍲",
+  "image": "img/dk-gaisburger-marsch.jpg",
+  "category": "Hauptgerichte",
+  "time": 150,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 650,
+  "description": "Der schwäbische Eintopf aus Gaisburg: zartes Rindfleisch, Kartoffeln und Spätzle in Brühe – ein Gericht mit eigener Legende.",
+  "ingredients": [
+   "600 g Rindfleisch (Ochsenschwanz oder Beinfleisch)",
+   "800 g Kartoffeln",
+   "200 g Spätzle (frisch oder gekauft)",
+   "2 Zwiebeln",
+   "2 Karotten",
+   "1 Stange Porree",
+   "2 l Rinderbrühe",
+   "1 TL Majoran",
+   "Salz, Pfeffer",
+   "Schnittlauch"
+  ],
+  "steps": [
+   "Rindfleisch in der Brühe 90 Minuten sanft kochen, bis es zart ist.",
+   "Fleisch herausnehmen und in mundgerechte Stücke schneiden, Brühe durchseihen.",
+   "Gemüse klein schneiden und 15 Minuten in der Brühe garen.",
+   "Kartoffeln würfeln und 20 Minuten mitgaren.",
+   "Spätzle nach Packungsanleitung garen.",
+   "Alles in der Brühe anrichten, mit Majoran würzen und mit Schnittlauch bestreuen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Brühe muss kräftig salzig sein – das Gericht lebt von ihr.",
+   "Gaisburger Marsch schmeckt traditionell mit einem Löffel heißer Brühe über den Tellerrand."
+  ],
+  "story": "Der Gaisburger Marsch stammt aus dem Stuttgarter Stadtteil Gaisburg und ist seit dem 19. Jahrhundert dokumentiert. Eine Legende sagt, dass die Offiziere der nahen Militärakademie jeden Tag ins Wirtshaus nach Gaisburg 'marschierten', um genau dieses Gericht zu essen. Er wird im berühmten Kochbuch von Henriette Davidis als schwäbisches Nationalgericht bezeichnet."
+ },
+ {
+  "id": "dk-linsen-spaetzle",
+  "title": "Linsen mit Spätzle und Saiten",
+  "emoji": "🍲",
+  "image": "img/dk-linsen-spaetzle.jpg",
+  "category": "Hauptgerichte",
+  "time": 90,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 640,
+  "description": "Der schwäbische Klassiker: sämige Linsen mit frischen Spätzle und Saitenwürstle – 'Linsen, Spätzle und Saiten' wie in Omas Kochbuch.",
+  "ingredients": [
+   "400 g Tellerlinsen",
+   "1 Zwiebel",
+   "1 Karotte",
+   "1 Stange Porree",
+   "2 EL Essig",
+   "2 EL Tomatenmark",
+   "1 TL Majoran",
+   "1 TL Kümmel",
+   "2 l Gemüsebrühe",
+   "8 Saitenwürstle",
+   "400 g frische Spätzle"
+  ],
+  "steps": [
+   "Linsen waschen und in der Brühe 45 Minuten sanft kochen.",
+   "Zwiebeln, Karotte und Porree klein schneiden und mitkochen.",
+   "Essig, Tomatenmark, Majoran und Kümmel einrühren.",
+   "15 Minuten weiterkochen, bis die Linsen sämig sind.",
+   "Spätzle und Saitenwürstle separat garen.",
+   "Linsen mit Spätzle anrichten, Saitenwürstle darauf legen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Ein Schuss Essig am Ende der Kochzeit gibt den klassischen schwäbischen Säure-Kick.",
+   "Das Gericht schmeckt am zweiten Tag sogar noch besser."
+  ],
+  "story": "Linsen, Spätzle und Saitenwürstle sind ein echtes schwäbisches Nationalgericht und wurden schon in den Klosterkochtüchern des 18. Jahrhunderts erwähnt. Die Linsen waren für die Bauern ein billiges und langes Nahrungsmittel, das sich gut auf Vorrat lagern ließ. Spätzle machten daraus ein vollständiges, kräftiges Essen – heute steht es auf jeder schwäbischen Speisekarte."
+ },
+ {
+  "id": "dk-aalsuppe",
+  "title": "Hamburger Aalsuppe",
+  "emoji": "🍲",
+  "image": "img/dk-aalsuppe.jpg",
+  "category": "Hauptgerichte",
+  "time": 90,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 420,
+  "description": "Die berühmte Aalsuppe: kräftige Brühe mit Aal, Trockenfrüchten und Gemüse – süß, säuerlich und deftig zugleich.",
+  "ingredients": [
+   "1 kg Aal (in Stücken)",
+   "200 g Trockenpflaumen",
+   "100 g Rosinen",
+   "2 getrocknete Aprikosen",
+   "1 kleine Sellerieknolle",
+   "2 Karotten",
+   "1 Stange Porree",
+   "2 l Fisch- oder Gemüsefond",
+   "3 EL Essig",
+   "2 EL Zucker",
+   "1 Zitrone (Saft)",
+   "Salz, Pfeffer",
+   "1 Bund Dill",
+   "4 Scheiben Weißbrot"
+  ],
+  "steps": [
+   "Fond mit Sellerie, Karotten und Porree aufsetzen und 20 Minuten kochen.",
+   "Trockenfrüchte zugeben und 15 Minuten mitköcheln.",
+   "Mit Essig, Zucker und Zitronensaft süß-sauer abschmecken.",
+   "Aalstücke zugeben und 15 Minuten sanft garen.",
+   "Brotscheiben in Butter knusprig anrösten.",
+   "Suppe mit Dill bestreuen und mit den gerösteten Brotscheiben servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Aalsuppe muss deutlich süß-sauer schmecken – nachwürzen ist Pflicht.",
+   "Eine geröstete Brotscheibe gehört traditionell in die Suppe."
+  ],
+  "story": "Die Aalsuppe ist das stolze Wahrzeichen der Hamburger Küche und wurde erstmals im 18. Jahrhundert in Hamburger Kochbüchern erwähnt. Sie verwandelte den Fisch des Elbufers in eine kräftige Suppe mit Trockenfrüchten, Gemüse und einem deutlichen süß-sauren Zug. Ihr Geschmack teilt die Geister bis heute – aber in Hamburg hat jeder eine feste Meinung dazu, wie sie richtig schmeckt."
+ },
+ {
+  "id": "dk-soljanka",
+  "title": "Soljanka nach DDR-Art",
+  "emoji": "🍲",
+  "image": "img/dk-soljanka.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 480,
+  "description": "Der Ost-Klassiker: säuerlich-würzige Soljanka mit Gurken, Paprika, Salami und einer Zitrone – wie im Interhotel der DDR.",
+  "ingredients": [
+   "400 g gemischtes Fleisch (Salami, Kassler, Bratwurst)",
+   "1 große Zwiebel",
+   "2 Gewürzgurken",
+   "1 rote Paprika",
+   "2 EL Tomatenmark",
+   "100 ml Gurkenwasser",
+   "2 EL Essig",
+   "1 TL Paprikapulver",
+   "1,2 l Brühe",
+   "1 Zitrone",
+   "4 EL saure Sahne",
+   "Oliven und Petersilie"
+  ],
+  "steps": [
+   "Fleisch und Zwiebeln in Streifen schneiden und anbraten.",
+   "Paprika und Gurken klein schneiden und mitbraten.",
+   "Tomatenmark und Paprikapulver einrühren, mit Brühe und Gurkenwasser aufgießen.",
+   "20 Minuten köcheln lassen, mit Essig und Salz abschmecken.",
+   "Zitronenscheiben und Oliven zugeben.",
+   "Mit einem Klecks saurer Sahne und Petersilie servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Säure von Gurkenwasser, Essig und Zitrone muss balanciert sein – vorsichtig abschmecken.",
+   "In der DDR servierte man dazu Brot und Salzstangen."
+  ],
+  "story": "Die Soljanka kam nach dem Zweiten Weltkrieg aus der russischen Küche in die DDR und wurde dort zum absoluten Restaurant-Klassiker. Jede Gaststätte hatte ihr eigenes Rezept, gemeinsamer Nenner war die Kombination aus restlichem Fleisch, Gewürzgurken und der typisch säuerlichen Brühe. In Ostdeutschland ist sie bis heute ein nostalgisches Sehnsuchtsgericht."
+ },
+ {
+  "id": "dk-schlesisches-himmelreich",
+  "title": "Schlesisches Himmelreich",
+  "emoji": "🍖",
+  "image": "img/dk-schlesisches-himmelreich.jpg",
+  "category": "Hauptgerichte",
+  "time": 180,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 720,
+  "description": "Ein Stück Kulinarik-Geschichte: getrocknete Früchte, Speck und Schweinebraten in süß-saurer Sauce – so schmeckt Schlesiens 'Himmelreich'.",
+  "ingredients": [
+   "800 g Schweinebraten (Kotelettstrang)",
+   "200 g Trockenpflaumen",
+   "100 g Rosinen",
+   "2 getrocknete Aprikosen",
+   "1 Zwiebel",
+   "2 EL Honig",
+   "200 ml trockener Weißwein",
+   "500 ml Brühe",
+   "2 EL Semmelbrösel",
+   "Salz, Pfeffer, Majoran"
+  ],
+  "steps": [
+   "Braten mit Salz und Majoran würzen und rundum scharf anbraten.",
+   "Zwiebeln anbraten, mit Wein und Brühe aufgießen, Trockenfrüchte zugeben.",
+   "Braten in die Sauce legen und bei 160 °C 2 Stunden schmoren.",
+   "Fleisch herausnehmen und ruhen lassen.",
+   "Sauce mit Honig süß-sauer abschmecken und mit Semmelbröseln binden.",
+   "In Scheiben mit Klößen und der Früchtesauce servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Süße der Trockenfrüchte sollte mit etwas Essig oder Zitrone leicht gesäuert werden.",
+   "Statt Braten geht auch geräucherter Bauchspeck."
+  ],
+  "story": "Das Schlesische Himmelreich ist ein berühmtes Gericht der schlesischen Küche aus dem 18. Jahrhundert. Der Name sagt alles: Nach dem harten Alltag des Bauernlebens galt dieses Gericht mit seinen süßen Trockenfrüchten als 'Vorgeschmack auf den Himmel'. Es war traditionelles Sonntags- und Festtagsessen und wird heute in der Region Breslau und Berlin wieder serviert."
+ },
+ {
+  "id": "dk-kohlrouladen",
+  "title": "Kohlrouladen nach Omas Art",
+  "emoji": "🥬",
+  "image": "img/dk-kohlrouladen.jpg",
+  "category": "Hauptgerichte",
+  "time": 120,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 560,
+  "description": "Sanft gegarte Wirsingrouladen mit würziger Hackfleischfüllung in heller Sauce – der deutsche Sonntagklassiker.",
+  "ingredients": [
+   "1 großer Wirsingkopf",
+   "600 g gemischtes Hackfleisch",
+   "1 Zwiebel",
+   "1 Brötchen",
+   "1 Ei",
+   "2 EL Senf",
+   "Salz, Pfeffer, Majoran",
+   "40 g Butter",
+   "2 EL Mehl",
+   "600 ml Brühe"
+  ],
+  "steps": [
+   "Wirsingblätter in kochendem Salzwasser 3–4 Minuten blanchieren, Strünke flach schneiden.",
+   "Hackfleisch mit eingeweichtem Brötchen, Zwiebeln, Ei, Senf und Gewürzen vermengen.",
+   "Füllung auf die Blätter setzen und fest aufrollen, mit Zahnstochern sichern.",
+   "Rouladen in Butter anbraten.",
+   "Mit Brühe aufgießen und 45 Minuten sanft schmoren.",
+   "Sauce mit Mehlbutter binden und mit den Rouladen servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die dicken Strünke der Wirsingblätter vorher flach schneiden – dann rollen sie sich leichter.",
+   "Dazu passt Kartoffelpüree oder Salzkartoffeln."
+  ],
+  "story": "Die Kohlrouladen gehören seit dem 17. Jahrhundert zur deutschen Hausmannsküche und haben ihren Ursprung in der türkischen Küche, die über die Habsburgermonarchie nach Europa kam. In Deutschland wurden sie schnell zur 'Armenküche' erklärt, weil Wirsing im Winter billig und lagerfähig war. Omas Rezept mit Hackfleisch und heller Sauce ist bis heute Standard in ganz Deutschland."
+ },
+ {
+  "id": "dk-pfefferpotthast",
+  "title": "Pfefferpotthast",
+  "emoji": "🍲",
+  "image": "img/dk-pfefferpotthast.jpg",
+  "category": "Hauptgerichte",
+  "time": 150,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 680,
+  "description": "Westfälisches Traditionsgerecht: fein gewürzter Rindfleisch-Eintopf mit vielen Pfefferkörnern, Zwiebeln und roten Bete.",
+  "ingredients": [
+   "800 g Rindergulasch",
+   "4 große Zwiebeln",
+   "1 EL schwarze Pfefferkörner, angeschlagen",
+   "2 Lorbeerblätter",
+   "2 Gewürznelken",
+   "500 ml Brühe",
+   "2 EL Essig",
+   "2 kleine rote Bete, gekocht",
+   "Salz"
+  ],
+  "steps": [
+   "Fleisch in Würfel schneiden und rundum anbraten.",
+   "Zwiebeln in Ringe schneiden und mitbraten, bis sie goldbraun sind.",
+   "Pfefferkörner, Lorbeer und Nelken zugeben, mit Brühe aufgießen.",
+   "90 Minuten sanft schmoren, bis das Fleisch zerfällt.",
+   "Mit Essig und Salz abschmecken, rote Bete in Würfel unterheben.",
+   "Mit frischem Weißbrot oder Salzkartoffeln servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die rote Bete darf nicht mitkochen, sonst wird alles rot.",
+   "Das Gericht schmeckt am nächsten Tag noch aromatischer."
+  ],
+  "story": "Der Pfefferpotthast ist eines der ältesten dokumentierten Gerichte Westfalens und wurde schon im mittelalterlichen Kochbuch von 1391 erwähnt. Sein Name kommt aus dem Plattdeutschen: 'Potthast' bedeutet einfach 'Fleisch im Topf geschmort'. In Dortmund wird bis heute jährlich ein großes Pfefferpotthast-Fest gefeiert, bei dem das alte Gericht in neuem Glanz serviert wird."
+ },
+ {
+  "id": "dk-potthucke",
+  "title": "Sauerländer Potthucke",
+  "emoji": "🥧",
+  "image": "img/dk-potthucke.jpg",
+  "category": "Hauptgerichte",
+  "time": 120,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 540,
+  "description": "Der Sauerländer Kartoffelkuchen: cremig-herzhafter Auflauf aus rohen und gekochten Kartoffeln mit Speck – 'was in den Topf hockt'.",
+  "ingredients": [
+   "1,5 kg Kartoffeln",
+   "250 g geräucherter Speck",
+   "3 Eier",
+   "200 ml Sahne",
+   "1 Zwiebel",
+   "1 TL Majoran",
+   "Salz, Pfeffer, Muskat",
+   "Butter für die Form"
+  ],
+  "steps": [
+   "Die Hälfte der Kartoffeln kochen und abkühlen lassen.",
+   "Die andere Hälfte fein reiben und gut ausdrücken.",
+   "Speck und Zwiebeln klein würfeln und anbraten.",
+   "Alle Zutaten mit Gewürzen und Sahne zu einem Teig vermengen.",
+   "In eine gefettete Form füllen und bei 180 °C 75 Minuten backen.",
+   "In Stücke geschnitten mit Leinöl oder Apfelmus servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Masse muss fest genug sein, um sie schneiden zu können – sonst länger backen.",
+   "Traditionell isst man Potthucke mit Zuckerrübensirup oder Apfelmus."
+  ],
+  "story": "Die Potthucke ist das traditionsreichste Gericht des Sauerlands und hieß so, weil sie im 'Pott' (Topf) 'huckt' (sitzt). In den armen Bergregionen war sie das Essen der armen Bauern: Kartoffeln, Speck und Eier – alles, was der Hof hergab. Ihre goldbraune Kruste und der cremige Kern machten sie zum Sonntagsessen, und bis heute gibt es in jedem Sauerländer Dorf sein eigenes Rezept."
+ },
+ {
+  "id": "dk-dibbelabbes",
+  "title": "Dibbelabbes",
+  "emoji": "🥧",
+  "image": "img/dk-dibbelabbes.jpg",
+  "category": "Hauptgerichte",
+  "time": 100,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 610,
+  "description": "Saarländischer Kartoffelauflauf mit Lauch und Speck, im Topf gebacken – das Deftige aus dem Kohlenpott des Südwestens.",
+  "ingredients": [
+   "1,2 kg Kartoffeln",
+   "2 Stangen Porree",
+   "250 g geräucherter Speck",
+   "2 Eier",
+   "200 ml Sahne",
+   "1 TL Majoran",
+   "Salz, Pfeffer, Muskat",
+   "2 EL Butter"
+  ],
+  "steps": [
+   "Kartoffeln fein reiben und gut ausdrücken.",
+   "Porree in feine Ringe schneiden, Speck würfeln und anbraten.",
+   "Alle Zutaten mit Eiern, Sahne und Gewürzen vermengen.",
+   "In eine gefettete Auflaufform füllen.",
+   "Bei 180 °C 75–85 Minuten backen, bis eine goldbraune Kruste entsteht.",
+   "In Stücken mit Salat oder Apfelmus servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Kruste muss kross sein – im Zweifel kurz den Grill des Ofens zuzuschalten.",
+   "Dibbelabbes schmeckt kalt am nächsten Tag genau so gut."
+  ],
+  "story": "Dibbelabbes ist die saarländische Antwort auf den Reibekuchen und stammt aus der Zeit, als die Bergleute des Saarlands ein kräftiges Essen für den langen Arbeitstag brauchten. Der Name kommt vom 'Dibbe' (Topf) und 'Labbe' (rühren). In der Region ist es bis heute ein Sonntagsgericht, das in jedem Haushalt anders – aber immer deftig – zubereitet wird."
+ },
+ {
+  "id": "dk-leipziger-allerlei",
+  "title": "Leipziger Allerlei",
+  "emoji": "🥕",
+  "image": "img/dk-leipziger-allerlei.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 420,
+  "description": "Die berühmte Gemüsekomposition aus Leipzig: junge Erbsen, Möhren, Spargel, Morcheln und Flusskrebs – Luxus aus der Messestadt.",
+  "ingredients": [
+   "200 g junge Erbsen",
+   "200 g Möhren",
+   "200 g Spargel (weiß oder grün)",
+   "100 g Morcheln (frisch oder getrocknet)",
+   "150 g Flusskrebsschwänze (oder Garneelen)",
+   "50 g Butter",
+   "200 ml Gemüsebrühe",
+   "2 EL Mehl",
+   "100 ml Sahne",
+   "Salz, Zucker, Muskat"
+  ],
+  "steps": [
+   "Gemüse putzen: Möhren in Stifte, Spargel in Stücke schneiden.",
+   "Morcheln in der Brühe einweichen (falls getrocknet) und absieben.",
+   "Butter schmelzen, Mehl einrühren und hell anschwitzen.",
+   "Mit Brühe und Sahne aufgießen, zu einer glatten Sauce rühren.",
+   "Gemüse 10 Minuten in der Sauce garen, Krebsschwänze zugeben.",
+   "Mit Salz, Zucker und Muskat abschmecken und als Beilage oder Hauptgericht servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Wer keine Krebsschwänze bekommt, nimmt Garnelen oder lässt sie komplett weg.",
+   "Das Allerlei war in Leipzig traditionell die Beilage zum Sauerbraten."
+  ],
+  "story": "Das Leipziger Allerlei entstand im 19. Jahrhundert in der Messestadt Leipzig und war ursprünglich eine Methode, das Gemüse des Frühlings in einem Gericht zu verehren. Die Flusskrebse aus der Weißen Elster machten daraus ein Delikatessen-Gericht für die Messebesucher. Bis heute ist es auf der Speisekarte der alten Leipziger Restaurants fester Bestandteil."
+ },
+ {
+  "id": "dk-eierschecke",
+  "title": "Sächsische Eierschecke",
+  "emoji": "🍰",
+  "image": "img/dk-eierschecke.jpg",
+  "category": "Desserts",
+  "time": 120,
+  "difficulty": "Mittel",
+  "servings": 12,
+  "kcal": 380,
+  "description": "Der Dresdner Klassiker: Teigboden, Quarkfüllung und die typische gelbe Eierschicht – 'Schecke' heißt so viel wie Jacke.",
+  "ingredients": [
+   "Für den Boden: 300 g Mehl, 80 g Butter, 40 g Zucker, 1 Ei, 1 TL Backpulver",
+   "Für die Quarkschicht: 500 g Quark, 2 Eier, 80 g Zucker, 1 Päckchen Vanillepuddingpulver",
+   "Für die Eierschicht: 4 Eigelb, 100 g Zucker, 200 ml Sahne, 1 Päckchen Vanillepuddingpulver",
+   "1 Prise Salz"
+  ],
+  "steps": [
+   "Mürbteig aus Mehl, Butter, Zucker und Ei kneten und in eine Springform drücken.",
+   "Quark mit Eiern, Zucker und Puddingpulver verrühren und auf dem Boden verteilen.",
+   "40 Minuten backen.",
+   "Eigelb mit Zucker, Sahne und Puddingpulver verrühren und über die Quarkschicht gießen.",
+   "Weitere 25 Minuten backen, bis die Eierschicht fest und goldgelb ist.",
+   "Komplett abkühlen lassen, erst dann schneiden."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Eierschecke muss vollständig abkühlen, sonst bricht die Eierschicht.",
+   "In Dresden gibt es sie mit Rosinen, in Thüringen ohne."
+  ],
+  "story": "Die Eierschecke ist die stolze Süßspeise Sachsens und wurde schon im 16. Jahrhundert in Dresden erwähnt. Der Name kommt vom französischen 'casaque' für Jacke – die drei Schichten Teig, Quark und Eier wie eine dreilagige Jacke über dem Kuchen. Bis heute wird in Dresden und in der Sächsischen Schweiz diskutiert, wessen Rezept das echte ist."
+ },
+ {
+  "id": "dk-bremer-klaben",
+  "title": "Bremer Klaben",
+  "emoji": "🍞",
+  "image": "img/dk-bremer-klaben.jpg",
+  "category": "Desserts",
+  "time": 180,
+  "difficulty": "Mittel",
+  "servings": 12,
+  "kcal": 420,
+  "description": "Der historische Kuchen der Bremer Kaufleute: dichter, saftiger Brotkuchen mit Rosinen, Mandeln und Zitronat – jahrhundertealte Handelstradition.",
+  "ingredients": [
+   "500 g Mehl",
+   "250 g Butter",
+   "150 g Zucker",
+   "300 g Rosinen",
+   "100 g Mandelstifte",
+   "50 g Zitronat",
+   "50 g Orangeat",
+   "1 Zitrone (Abrieb)",
+   "1 TL Kardamom",
+   "250 ml Milch",
+   "40 g Hefe"
+  ],
+  "steps": [
+   "Hefe in warmer Milch auflösen.",
+   "Mehl, Butter, Zucker, Kardamom und Zitronenabrieb kneten.",
+   "Rosinen, Mandeln, Zitronat und Orangeat unterarbeiten.",
+   "Den Teig 2 Stunden gehen lassen.",
+   "In eine gefettete Kastenform füllen und nochmal 30 Minuten gehen lassen.",
+   "Bei 170 °C 70–80 Minuten backen, nach dem Abkühlen mit Puderzucker bestäuben."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Klaben ist nach dem Backen 2–3 Tage durchgezogen am besten.",
+   "Er hält sich wochenlang – ganz nach Bremer Handelsmanier."
+  ],
+  "story": "Der Bremer Klaben ist der süße Brotkuchen der Hansestadt Bremen und wurde bereits im 15. Jahrhundert erwähnt. Sein Rezept erzählt die Geschichte der Stadt als Handelsmetropole: Rosinen, Zitronat und Mandeln kamen als exotische Waren aus Übersee in den Hafen, und die Bremer Kaufmannsfamilien verarbeiteten sie zu diesem langlebigen, kräftigen Kuchen, der auf langen Seereisen mitgenommen wurde."
+ },
+ {
+  "id": "dk-pannfisch",
+  "title": "Hamburger Pannfisch",
+  "emoji": "🐟",
+  "image": "img/dk-pannfisch.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 560,
+  "description": "Hamburger Hafenklassiker: stückiger Fisch in cremiger Senfsauce mit Bratkartoffeln und Speck – wie in den Fischbuden der Speicherstadt.",
+  "ingredients": [
+   "800 g festfleischiger Fisch (Kabeljau, Seelachs oder Rotbarsch)",
+   "1 kg Kartoffeln",
+   "150 g geräucherter Speck",
+   "1 Zwiebel",
+   "3 EL mittelscharfer Senf",
+   "300 ml Sahne",
+   "200 ml Fischfond",
+   "1 EL Mehl",
+   "2 EL Butter",
+   "Salz, Pfeffer, Zitronensaft",
+   "1 Bund Dill"
+  ],
+  "steps": [
+   "Kartoffeln kochen, abkühlen lassen und in Scheiben schneiden.",
+   "Speck und Zwiebeln würfeln und in der Pfanne knusprig auslassen.",
+   "Kartoffelscheiben zugeben und goldbraun braten, warm halten.",
+   "Fisch in Stücke schneiden, würzen und in Butter kurz anbraten, herausnehmen.",
+   "Fond mit Sahne aufgießen, Senf und Mehl einrühren und 5 Minuten sämig kochen.",
+   "Fisch in die Sauce geben, mit Zitronensaft, Salz und Pfeffer abschmecken. Mit Bratkartoffeln und Dill servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Fisch darf nicht zu lange kochen – er zerfällt sonst.",
+   "Ein Löffel Meerrettich in der Sauce ist die Hamburger Variante."
+  ],
+  "story": "Der Pannfisch ist das klassische Gericht der Hamburger Hafenarbeiter und Matrosen. Der Name kommt vom 'Pann', der Pfanne, in der der Fang des Tages mit Bratkartoffeln und einer deftigen Senfsauce serviert wurde. In den alten Hafenkneipen war er seit dem 19. Jahrhundert ein billiges, kräftiges Essen – heute ist er ein Stolz der Hamburger Küche."
+ },
+ {
+  "id": "dk-birnen-bohnen-speck",
+  "title": "Birnen, Bohnen und Speck",
+  "emoji": "🍐",
+  "image": "img/dk-birnen-bohnen-speck.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 480,
+  "description": "Der norddeutsche Sommerklassiker: grüne Bohnen mit süßen Birnen und knusprigem Speck – süß, deftig und unverwechselbar.",
+  "ingredients": [
+   "1 kg grüne Bohnen",
+   "4 feste Birnen",
+   "200 g geräucherter Speck",
+   "2 Zwiebeln",
+   "2 EL Butter",
+   "1 TL Zucker",
+   "Salz, Pfeffer",
+   "1 Bund Petersilie"
+  ],
+  "steps": [
+   "Bohnen waschen, Enden abschneiden und in Salzwasser 20 Minuten garen.",
+   "Birnen schälen, vierteln, Kerngehäuse entfernen und in Spalten schneiden.",
+   "Speck und Zwiebeln würfeln und in Butter auslassen.",
+   "Birnen zugeben und mit Zucker kurz anbraten.",
+   "Bohnen zugeben und alles 10 Minuten schmoren.",
+   "Mit Salz und Pfeffer abschmecken und mit Petersilie servieren. Dazu Salzkartoffeln."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Birnen sollten fest bleiben – sonst werden sie breiig.",
+   "Ein Schuss Essig am Ende sorgt für die typische süß-saure Note."
+  ],
+  "story": "Birnen, Bohnen und Speck sind DAS Sommergericht Norddeutschlands, besonders in Schleswig-Holstein. Wenn im August die Bohnen reiften und die ersten Birnen vom Baum fielen, stand dieses Gericht auf jedem Bauernhof. Die Kombination von Süßem und Deftigem galt als typisch norddeutsch – nüchtern, nahrhaft und ehrlich. Im Alten Land ist es bis heute ein gefeiertes Saisongericht."
+ },
+ {
+  "id": "dk-brathering",
+  "title": "Norddeutscher Brathering",
+  "emoji": "🐟",
+  "image": "img/dk-brathering.jpg",
+  "category": "Vorspeisen",
+  "time": 45,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 220,
+  "description": "Knusprig gebratene Heringe in würziger Essig-Zwiebel-Marinade – aus dem Kühlschrank immer griffbereit, wie in jeder norddeutschen Küche.",
+  "ingredients": [
+   "8 Matjes- oder Heringfilets",
+   "150 g Mehl",
+   "2 Zwiebeln",
+   "250 ml Wasser",
+   "150 ml Essig",
+   "2 EL Zucker",
+   "6 Pfefferkörner",
+   "2 Lorbeerblätter",
+   "1 TL Senfkörner",
+   "Salz, Pfeffer",
+   "Öl zum Braten"
+  ],
+  "steps": [
+   "Filets waschen, trocken tupfen, salzen und pfeffern.",
+   "In Mehl wenden und in heißem Öl rundum knusprig braten.",
+   "Abkühlen lassen und in eine Schüssel schichten.",
+   "Zwiebeln in Ringe schneiden und darüber verteilen.",
+   "Wasser, Essig, Zucker und Gewürze kurz aufkochen und heiß über den Fisch gießen.",
+   "Mindestens 24 Stunden im Kühlschrank durchziehen lassen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Brathering hält sich im Kühlschrank bis zu einer Woche.",
+   "Am besten schmeckt er mit Bratkartoffeln oder auf Schwarzbrot."
+  ],
+  "story": "Der Brathering ist ein Grundpfeiler der norddeutschen Fischküche. In den Häfen wurde der frische Hering, der nicht sofort gegessen wurde, eingelegt, um ihn haltbar zu machen – die Säure der Marinade konservierte den Fisch über Wochen, ideal für Seefahrer und Hafenarbeiter. Bis heute gehört er zu jedem Hamburger Fischmarkt und in jeden norddeutschen Kühlschrank."
+ },
+ {
+  "id": "dk-rollmops",
+  "title": "Rollmops selbst eingelegt",
+  "emoji": "🐟",
+  "image": "img/dk-rollmops.jpg",
+  "category": "Vorspeisen",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 8,
+  "kcal": 90,
+  "description": "Eingelegte Heringrollen mit saftiger Gewürzgurke im Kern – der Kater-Klassiker norddeutscher Feste, selbst gemacht.",
+  "ingredients": [
+   "8 Heringfilets",
+   "4 Gewürzgurken",
+   "250 ml Wasser",
+   "150 ml Essig",
+   "1 EL Zucker",
+   "1 TL Senfkörner",
+   "6 Pfefferkörner",
+   "2 Lorbeerblätter",
+   "1 Zwiebel",
+   "1 TL Salz",
+   "8 Holzspießchen"
+  ],
+  "steps": [
+   "Wasser, Essig, Zucker, Salz und Gewürze aufkochen und abkühlen lassen.",
+   "Filets abspülen und trocken tupfen.",
+   "Je eine halbe Gewürzgurke auf das Filet legen und fest aufrollen.",
+   "Röllchen mit Holzspießchen sichern.",
+   "In ein Glas schichten, Zwiebelringe dazwischen legen.",
+   "Mit der kalten Lake bedecken und 48 Stunden im Kühlschrank ziehen lassen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Lake muss die Röllchen komplett bedecken.",
+   "Mit Zwiebelringen und einem Extra-Gurkenstück garnieren."
+  ],
+  "story": "Der Rollmops ist seit dem 19. Jahrhundert der klassische Imbiss norddeutscher Feste und Fischbuden. In Hamburg und Bremen wurden eingelegte Heringe als günstiges, haltbares Essen verkauft, und der aufgerollte Fisch mit der Gewürzgurke im Zentrum wurde schnell zum Inbegriff der maritimen Snackkultur. Seinen Namen verdankt er laut Volksetymologie dem Mops – dem aufgerollten Fisch mit Gurken-'Schnauze'."
+ },
+ {
+  "id": "dk-backfisch",
+  "title": "Backfisch mit Remoulade",
+  "emoji": "🐟",
+  "image": "img/dk-backfisch.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 620,
+  "description": "Knusprig frittierter Fisch im goldbraunen Teig mit hausgemachter Remoulade – wie vom Hamburger Fischmarkt.",
+  "ingredients": [
+   "600 g Kabeljaufilet",
+   "150 g Mehl",
+   "150 ml kaltes Mineralwasser",
+   "1 Ei",
+   "1 TL Salz",
+   "Öl zum Frittieren",
+   "Für die Remoulade: 200 g Mayonnaise, 2 Gewürzgurken, 1 TL Senf, 1 EL Gurkenwasser, Schnittlauch, Zitronensaft"
+  ],
+  "steps": [
+   "Mayonnaise mit fein gewürfelten Gurken, Senf, Gurkenwasser und Schnittlauch zur Remoulade verrühren, kalt stellen.",
+   "Mehl mit Mineralwasser, Ei und Salz zu einem glatten Teig verrühren, 15 Minuten ruhen lassen.",
+   "Fisch in fingerdicke Streifen schneiden und salzen.",
+   "Öl auf 180 °C erhitzen.",
+   "Fischstücke durch den Teig ziehen und 3–4 Minuten goldbraun frittieren.",
+   "Auf Küchenpapier abtropfen lassen und mit Remoulade und Zitrone servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Teig muss zähflüssig sein – dann wird die Panade schön dünn und knusprig.",
+   "Im Brötchen mit Remoulade wird daraus das legendäre Fischbrötchen."
+  ],
+  "story": "Der Backfisch gehört zur Tradition der norddeutschen Fischbuden, die es seit dem 19. Jahrhundert an den Häfen und Fischmärkten von Hamburg bis Kiel gibt. Der Fisch wurde schlicht in Teig gebacken und heiß serviert – ein schnelles, deftiges Essen für die Arbeiter am Kai. Bis heute ist 'Backfisch im Brötchen' der Klassiker auf jedem Fischmarkt nördlich der Elbe."
+ },
+ {
+  "id": "dk-finkenwerder-scholle",
+  "title": "Finkenwerder Scholle",
+  "emoji": "🐟",
+  "image": "img/dk-finkenwerder-scholle.jpg",
+  "category": "Hauptgerichte",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 480,
+  "description": "Goldbraun gebratene Scholle mit knusprigem Speck und Zwiebelringen – benannt nach dem Fischerdorf an der Elbe.",
+  "ingredients": [
+   "4 Schollen (küchenfertig)",
+   "150 g geräucherter Speck",
+   "2 Zwiebeln",
+   "4 EL Butter",
+   "2 EL Mehl",
+   "Salz, Pfeffer",
+   "2 Zitronen",
+   "1 Bund Petersilie"
+  ],
+  "steps": [
+   "Schollen waschen, trocken tupfen, leicht mehlieren und salzen.",
+   "In heißer Butter je Seite 3–4 Minuten goldbraun braten.",
+   "Speck würfeln und knusprig auslassen, Zwiebeln in Ringen zugeben.",
+   "Schollen auf Tellern anrichten.",
+   "Speck und Zwiebeln darüber verteilen.",
+   "Mit Zitronenschnitzen und Petersilie servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Scholle brät am besten, wenn sie trocken ist – vorher gut tupfen.",
+   "Dazu passen Salzkartoffeln oder einfach nur frisches Brot."
+  ],
+  "story": "Die Finkenwerder Scholle kommt vom gleichnamigen Fischerdorf im Hamburger Süden, das jahrhundertelang von der Elbfischerei lebte. Die Fischer brätten den frischen Fang direkt am Ufer in Butter und belegten ihn mit Speck und Zwiebeln – alles, was der Hof hergab. Als das alte Dorf dem Hafenausbau wich, blieb das Gericht als Andenken an die Fischerkultur und steht bis heute in Hamburger Restaurants."
+ },
+ {
+  "id": "dk-fischsuppe",
+  "title": "Mecklenburger Fischsuppe",
+  "emoji": "🍲",
+  "image": "img/dk-fischsuppe.jpg",
+  "category": "Hauptgerichte",
+  "time": 50,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Kräftige Fischsuppe mit Kartoffeln und weißem Fisch, frischem Dill und einem Schuss Sahne – wie an der Ostseeküste.",
+  "ingredients": [
+   "600 g festfleischiger Weißfisch (Kabeljau, Dorsch)",
+   "800 g Kartoffeln",
+   "2 Zwiebeln",
+   "1 Karotte",
+   "1 Stange Porree",
+   "1 l Fischfond",
+   "200 ml Sahne",
+   "2 EL Butter",
+   "1 Bund Dill",
+   "Salz, Pfeffer, Zitronensaft"
+  ],
+  "steps": [
+   "Gemüse klein schneiden und in Butter andünsten.",
+   "Mit Fischfond aufgießen und 15 Minuten kochen.",
+   "Kartoffeln würfeln und 20 Minuten mitgaren.",
+   "Fisch in Stücke schneiden und 8 Minuten in der Suppe ziehen lassen.",
+   "Sahne einrühren, nicht mehr kochen.",
+   "Mit Dill, Salz, Pfeffer und Zitronensaft abschmecken."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Den Fisch erst am Ende zugeben – er gart sehr schnell.",
+   "Ein Stück Räucherlachs im Fond vertieft den Geschmack."
+  ],
+  "story": "Die Fischsuppe gehört zur traditionellen Küche der mecklenburgischen Ostseeküste, wo Fischerfamilien den einfachen Fang zu kräftigen Suppen verarbeiteten. Mit Kartoffeln, Gemüse und einem Schuss Sahne wurde daraus ein komplettes, wärmendes Essen für die langen Winter. In den Küstenorten Rostocks und Wismar ist sie bis heute ein Klassiker der Hausmannsküche."
+ },
+ {
+  "id": "dk-hoppelpoppel",
+  "title": "Hoppelpoppel",
+  "emoji": "🍳",
+  "image": "img/dk-hoppelpoppel.jpg",
+  "category": "Hauptgerichte",
+  "time": 25,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 520,
+  "description": "Berliner Resteküche: knusprige Bratkartoffeln mit Eiern, Speck und Zwiebeln – ehrlich, deftig und in 25 Minuten fertig.",
+  "ingredients": [
+   "800 g gekochte Kartoffeln",
+   "4 Eier",
+   "150 g Speck- oder Schinkenwürfel",
+   "2 Zwiebeln",
+   "2 EL Butter",
+   "1 Bund Schnittlauch",
+   "Salz, Pfeffer, Muskat"
+  ],
+  "steps": [
+   "Kartoffeln in Scheiben schneiden.",
+   "Speck und Zwiebeln in der Pfanne knusprig auslassen.",
+   "Kartoffeln zugeben und goldbraun braten.",
+   "Eier verquirlen, mit Salz, Pfeffer und Muskat würzen.",
+   "Eier über die Kartoffeln gießen und stocken lassen.",
+   "Mit Schnittlauch bestreuen und direkt aus der Pfanne servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Am besten schmeckt Hoppelpoppel mit Kartoffeln vom Vortag.",
+   "Wer mag, rührt gehackte Petersilie unter die Eier."
+  ],
+  "story": "Der Hoppelpoppel ist Berliner Resteküche der alten Schule: Bratkartoffeln vom Vortag, Speck und Eier wurden in der Pfanne zu einem neuen, kräftigen Gericht vereint. Der lustige Name stammt aus dem Berlinerischen und beschreibt das 'Hüpfen' des Eierrühms in der heißen Pfanne. In Berlin ist der Hoppelpoppel bis heute ein gefeiertes Sonntagsfrühstück."
+ },
+ {
+  "id": "dk-stippmilch",
+  "title": "Stippmilch mit Beeren",
+  "emoji": "🥛",
+  "image": "img/dk-stippmilch.jpg",
+  "category": "Desserts",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 220,
+  "description": "Eiskalte Buttermilch mit frischen Beeren und Zucker – der westfälische Sommerklassiker, der dem 'Stippen' (Tupfen) seinen Namen verdankt.",
+  "ingredients": [
+   "1 l Buttermilch",
+   "200 g gemischte Beeren (Erdbeeren, Johannisbeeren, Himbeeren)",
+   "4 EL Zucker",
+   "1 Päckchen Vanillezucker",
+   "Frische Minze"
+  ],
+  "steps": [
+   "Beeren waschen, putzen und klein schneiden.",
+   "Buttermilch mit Zucker und Vanillezucker verrühren.",
+   "Beeren unterheben.",
+   "In tiefen Tellern oder Schalen anrichten.",
+   "Reichlich Beeren auf die kalte Milch 'stippen'.",
+   "Mit Minze garnieren und eiskalt servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Stippmilch muss eiskalt sein – vorher gut kühlen.",
+   "Statt Beeren passen auch Rhabarberkompott oder Apfelmus."
+  ],
+  "story": "Die Stippmilch ist der Sommerklassiker Westfalens und des Niederrheins. Der Name kommt vom 'Stippen' – den fruchtigen Tupfen, die auf der kalten Buttermilch schwimmen. Auf den Höfen war sie das schnellste Dessert der Erntezeit, frisch aus dem kühlen Keller und mit dem, was der Garten hergab. Bis heute ist sie das leichte Sommerdessert der Region – eiskalt, fruchtig und ehrlich."
+ },
+ {
+  "id": "dk-strammer-max",
+  "title": "Strammer Max",
+  "emoji": "🍞",
+  "image": "img/dk-strammer-max.jpg",
+  "category": "Hauptgerichte",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 2,
+  "kcal": 420,
+  "description": "Herzhaftes Roggenbrot mit Schinken und Spiegelei – der schnelle Klassiker der deutschen Kneipen und Wirtshäuser.",
+  "ingredients": [
+   "4 dicke Scheiben Roggenmischbrot",
+   "4 Scheiben Roh- oder Kochschinken",
+   "4 Eier",
+   "2 EL Butter",
+   "Salz, Pfeffer",
+   "Schnittlauchröllchen"
+  ],
+  "steps": [
+   "Brotscheiben in der Pfanne oder im Toaster anrösten.",
+   "Schinken kurz in der Pfanne erwärmen.",
+   "Butter in der Pfanne erhitzen und 4 Spiegeleier braten.",
+   "Brote mit Schinken belegen.",
+   "Je ein Spiegelei darauf setzen.",
+   "Mit Salz, Pfeffer und Schnittlauch servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Das Eigelb sollte noch flüssig sein – es wird zur Sauce.",
+   "Mit Remoulade und Tomatenscheiben wird der Stramme Max zur Sattmacher-Version."
+  ],
+  "story": "Der Stramme Max ist der Inbegriff des deutschen Wirtshausfrühstücks und wurde in den Kneipen der 1920er Jahre als kräftiges Essen für hungrige Handwerker populär. 'Stramm' stand im Deutsch der Zeit für kräftig und ordentlich – ein 'strammer Max' war also schlicht ein richtiges, ehrliches Essen. Bis heute steht er auf fast jeder deutschen Kneipenkarte."
+ },
+ {
+  "id": "dk-arme-ritter",
+  "title": "Arme Ritter mit Zimtzucker",
+  "emoji": "🍞",
+  "image": "img/dk-arme-ritter.jpg",
+  "category": "Hauptgerichte",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 380,
+  "description": "In Ei und Milch getränkte Brotscheiben, goldbraun gebraten und in Zimtzucker gewendet – der süße Klassiker gegen Brotverschwendung.",
+  "ingredients": [
+   "8 Scheiben altes Weißbrot oder Toastbrot",
+   "3 Eier",
+   "200 ml Milch",
+   "2 EL Zucker",
+   "1 TL Zimt",
+   "1 Prise Salz",
+   "Butter zum Braten",
+   "Apfelmus zum Servieren"
+  ],
+  "steps": [
+   "Eier mit Milch und Salz verquirlen.",
+   "Brotscheiben darin 2 Minuten einweichen und wenden.",
+   "Butter in der Pfanne erhitzen.",
+   "Brotscheiben je Seite 2–3 Minuten goldbraun braten.",
+   "Zucker mit Zimt mischen.",
+   "Arme Ritter warm in Zimtzucker wenden und mit Apfelmus servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Je älter das Brot, desto besser zieht die Eimilch ein.",
+   "Im Norden isst man sie mit Apfelmus, in Franken mit Kirschmus."
+  ],
+  "story": "Arme Ritter sind eines der ältesten überlieferten Gerichte der Welt – ein Rezept findet sich schon im römischen Kochbuch von Apicius, in Deutschland sind sie seit dem Mittelalter dokumentiert. Der Name sagt alles: ein Gericht der Armen, das trockenes Brot rettete, statt es wegzuwerfen. Unter Namen wie 'Blinder Fisch' oder 'Bauernkarpfen' kennt man es in vielen Regionen – überall rettete es Brot vor der Tonne."
+ },
+ {
+  "id": "dk-muscheln-rheinisch",
+  "title": "Muscheln Rheinischer Art",
+  "emoji": "🦪",
+  "image": "img/dk-muscheln-rheinisch.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 420,
+  "description": "Frische Miesmuscheln in kräftigem Gemüsefond mit viel Petersilie – der Rhein-Klassiker, der direkt aus dem Topf gegessen wird.",
+  "ingredients": [
+   "2 kg frische Miesmuscheln",
+   "2 Zwiebeln",
+   "2 Karotten",
+   "1 Stange Porree",
+   "1 Knoblauchzehe",
+   "400 ml Gemüsebrühe",
+   "2 EL Butter",
+   "1 Bund Petersilie",
+   "1 Lorbeerblatt",
+   "Pfeffer, Zitronensaft"
+  ],
+  "steps": [
+   "Muscheln gründlich waschen, offene Muscheln aussortieren.",
+   "Gemüse klein schneiden und in Butter andünsten.",
+   "Mit Brühe aufgießen, Lorbeer zugeben und 10 Minuten kochen.",
+   "Muscheln zugeben und zugedeckt 6–8 Minuten garen, bis sie sich öffnen.",
+   "Nicht geöffnete Muscheln wegwerfen.",
+   "Mit viel Petersilie, Pfeffer und Zitronensaft abschmecken. Dazu Baguette."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Muscheln, die sich nach dem Garen nicht öffnen, niemals essen.",
+   "Der Fond ist das Beste – frisches Brot zum Eintunken gehört dazu."
+  ],
+  "story": "Muscheln rheinischer Art stammen aus der Zeit, als die Fischer und Muschelsammler am Rhein das Leben in den Städten prägten. Die Kombination aus frischen Miesmuscheln und dem rheinischen Brauch, alles mit viel Gemüse und Petersilie zu kochen, wurde im 19. Jahrhundert in den Kölner und Düsseldorfer Gasthäusern berühmt. Bis heute isst man sie traditionell aus dem großen Topf, direkt am Tisch."
+ },
+ {
+  "id": "dk-doeppekooche",
+  "title": "Rheinischer Döppekooche",
+  "emoji": "🥔",
+  "image": "img/dk-doeppekooche.jpg",
+  "category": "Hauptgerichte",
+  "time": 120,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 540,
+  "description": "Goldbrauner Kartoffelkuchen mit Rosinen und Speck aus dem Rheinland – außen knusprig, innen saftig.",
+  "ingredients": [
+   "1,5 kg Kartoffeln",
+   "200 g geräucherter Speck",
+   "2 Zwiebeln",
+   "100 g Rosinen",
+   "3 Eier",
+   "1 TL Majoran",
+   "Salz, Pfeffer, Muskat",
+   "Butter für die Form"
+  ],
+  "steps": [
+   "Kartoffeln fein reiben und gut ausdrücken.",
+   "Speck und Zwiebeln würfeln und anbraten.",
+   "Alle Zutaten mit Rosinen, Eiern und Gewürzen vermengen.",
+   "In eine gut gefettete Auflaufform füllen.",
+   "Bei 180 °C 90 Minuten backen, bis eine dunkle Kruste entsteht.",
+   "In Stücken mit Apfelmus oder Rübenkraut servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Rosinen sind Pflicht – sie machen den Döppekooche authentisch.",
+   "Am nächsten Tag in der Pfanne knusprig anbraten."
+  ],
+  "story": "Der Döppekooche ('Topfkuchen') ist das rheinische Gegenstück zur Potthucke des Sauerlands. Im Kölner und Bonner Raum war er das Essen der Kartoffelernte und der langen Winterabende, wenn der Ofen noch warm war und der Kuchen einfach mitbacken konnte. Mit Rosinen süß und Speck deftig zugleich, gilt er als Paradebeispiel für die rheinische Vorliebe für ungewöhnliche Geschmackskombinationen."
+ },
+ {
+  "id": "dk-rotkohl",
+  "title": "Klassischer Apfel-Rotkohl",
+  "emoji": "🍎",
+  "image": "img/dk-rotkohl.jpg",
+  "category": "Beilagen",
+  "time": 60,
+  "difficulty": "Leicht",
+  "servings": 6,
+  "kcal": 180,
+  "description": "Langsam geschmorter Rotkohl mit Äpfeln, Essig und einer Prise Nelke – die klassische Beilage zu Braten und Wild.",
+  "ingredients": [
+   "1 kg Rotkohl",
+   "2 Äpfel",
+   "2 Zwiebeln",
+   "3 EL Essig",
+   "3 EL Zucker",
+   "2 EL Butter",
+   "2 Nelken",
+   "2 Lorbeerblätter",
+   "250 ml Apfelsaft oder Brühe",
+   "Salz, Pfeffer"
+  ],
+  "steps": [
+   "Rotkohl halbieren, Strunk entfernen und in feine Streifen schneiden.",
+   "Zwiebeln in Butter glasig dünsten.",
+   "Rotkohl zugeben und kurz mitdünsten.",
+   "Mit Essig und Apfelsaft ablöschen, Zucker, Gewürze und Salz zugeben.",
+   "Gewürfelte Äpfel zugeben und zugedeckt 45 Minuten sanft schmoren.",
+   "Mit Salz, Pfeffer und einem Schuss Essig abschmecken."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Rotkohl schmeckt am nächsten Tag noch besser – gerne am Vortag kochen.",
+   "Ein Stück getrocknete Orange gibt eine feine festliche Note."
+  ],
+  "story": "Rotkohl gehört seit Jahrhunderten zur deutschen Sonntagsküche und war lange das Wintergemüse schlechthin, das im Keller monatelang lagerte. Die Zugabe von Äpfeln und etwas Säure ist die klassische norddeutsche Variante, während im Süden eher Zucker und Nelken dominieren. Zu Sauerbraten, Gänsebraten oder Rouladen ist der Rotkohl bis heute die wichtigste Beilage der deutschen Festtagsküche."
+ },
+ {
+  "id": "dk-prinzregententorte",
+  "title": "Prinzregententorte",
+  "emoji": "🍰",
+  "image": "img/dk-prinzregententorte.jpg",
+  "category": "Desserts",
+  "time": 180,
+  "difficulty": "Mittel",
+  "servings": 12,
+  "kcal": 450,
+  "description": "Die bayerische Pracht-Torte: sechs dünne Schokoböden mit Schokoladen-Buttercreme und einer Schicht Aprikosenmarmelade – benannt nach dem Prinzregenten Luitpold.",
+  "ingredients": [
+   "Für 6 Böden: 6 Eier, 180 g Zucker, 180 g Mehl, 40 g Speisestärke, 2 EL Kakao",
+   "Für die Creme: 250 g weiche Butter, 200 g Puderzucker, 2 Eigelb, 200 g dunkle Schokolade, 100 ml Sahne",
+   "200 g Aprikosenmarmelade",
+   "200 g Kuvertüre und 40 g Kokosfett für den Guss"
+  ],
+  "steps": [
+   "Eier mit Zucker schaumig schlagen, Mehl, Stärke und Kakao unterheben.",
+   "Sechs dünne Böden auf Backpapier bei 200 °C je 6 Minuten backen.",
+   "Geschmolzene Schokolade mit Butter, Puderzucker und Eigelb zur Creme verarbeiten.",
+   "Böden abwechselnd mit Creme und einer dünnen Schicht Aprikosenmarmelade stapeln.",
+   "Torte 2 Stunden kühlen.",
+   "Mit geschmolzener Kuvertüre glatt überziehen und kalt servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Böden dünn backen – dickere werden zu schwer für die Torte.",
+   "Die Torte schmeckt am nächsten Tag am besten."
+  ],
+  "story": "Die Prinzregententorte wurde zu Ehren des bayerischen Prinzregenten Luitpold um 1886 in München erfunden. Die sechs Schichten stehen angeblich für die sechs Regierungsbezirke des damaligen Königreichs Bayern. Sie gilt als die repräsentativste Torte der bayerischen Konditorkunst und wird bis heute in Münchner Konditoreien nach dem traditionellen Rezept gefertigt."
+ },
+ {
+  "id": "dk-kirschenmichel",
+  "title": "Kirschenmichel",
+  "emoji": "🍒",
+  "image": "img/dk-kirschenmichel.jpg",
+  "category": "Desserts",
+  "time": 60,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 460,
+  "description": "Süßer Auflauf aus altbackenem Brot, saftigen Kirschen und Eiern – der badische Restekuchen, der keiner sein will.",
+  "ingredients": [
+   "400 g altbackene Brötchen oder Brot",
+   "500 g entsteinte Kirschen",
+   "4 Eier",
+   "300 ml Milch",
+   "80 g Zucker",
+   "1 TL Zimt",
+   "50 g Butter",
+   "1 Päckchen Vanillezucker",
+   "Butter für die Form",
+   "Puderzucker"
+  ],
+  "steps": [
+   "Brot klein schneiden und mit warmer Milch einweichen.",
+   "Eier mit Zucker und Vanillezucker verquirlen.",
+   "Brot, Eiermasse, Zimt und Kirschen vermengen.",
+   "In eine gefettete Auflaufform füllen.",
+   "Butterflöckchen darauf verteilen.",
+   "Bei 180 °C 40 Minuten backen und mit Puderzucker bestreuen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Gefrorene Kirschen funktionieren genauso gut wie frische.",
+   "Dazu schmeckt warme Vanillesauce oder ein Klecks Sahne."
+  ],
+  "story": "Der Kirschenmichel ist der badische Klassiker der Resteküche: altbackenes Brot, das sonst weggeworfen worden wäre, wurde mit Kirschen und Eiern zu einem Dessert verwandelt. In Baden war er das Sommerdessert der Kirschenernte, wenn die Bäume buchstäblich überliefen. Bis heute ist er ein Paradebeispiel für die traditionelle Anti-Verschwendungs-Küche der deutschen Landküche."
+ },
+ {
+  "id": "dk-kalter-hund",
+  "title": "Kalter Hund",
+  "emoji": "🍫",
+  "image": "img/dk-kalter-hund.jpg",
+  "category": "Desserts",
+  "time": 30,
+  "difficulty": "Leicht",
+  "servings": 12,
+  "kcal": 480,
+  "description": "Der Kindergeburtstags-Klassiker: cremige Schokoladenmasse geschichtet mit Butterkeksen, kalt fest geworden – ganz ohne Ofen.",
+  "ingredients": [
+   "200 g Butter",
+   "200 g Zartbitter- oder Blockschokolade",
+   "100 g Zucker",
+   "2 Eier",
+   "2 EL Kakaopulver",
+   "1 Päckchen Vanillezucker",
+   "250 g Butterkekse",
+   "100 g Kokosflocken"
+  ],
+  "steps": [
+   "Butter, Schokolade, Zucker, Kakaopulver und Vanillezucker im Wasserbad schmelzen.",
+   "Eier einrühren und die Masse kurz abkühlen lassen.",
+   "Kokosflocken unterrühren.",
+   "Kekse in der Masse wenden und Schicht für Schicht in eine Kastenform schichten.",
+   "Mindestens 3 Stunden (besser über Nacht) in den Kühlschrank stellen.",
+   "Aus der Form stürzen und in Scheiben schneiden."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Zartbitterschokolade macht die Masse weniger süß – Kinder mögen Vollmilch.",
+   "Der Kuchen bleibt am schönsten, wenn er kalt geschnitten wird."
+  ],
+  "story": "Der Kalte Hund ist der Kindergeburtstagsklassiker der Nachkriegszeit. Ohne Ofen, nur mit geschmolzener Schokolade und Butterkeksen, konnte ihn jedes Kind mitmachen, und der Name geht vermutlich auf den 'Hund' zurück, wie man früher die vordere heiße Platte des Backofens nannte – obwohl der Kuchen gar nicht gebacken wird. In den 1950er Jahren wurde er zum festen Bestandteil jedes Kindergeburtstags und ist es bis heute."
+ },
+ {
+  "id": "dk-versunkener-apfelkuchen",
+  "title": "Versunkener Apfelkuchen",
+  "emoji": "🍎",
+  "image": "img/dk-versunkener-apfelkuchen.jpg",
+  "category": "Desserts",
+  "time": 70,
+  "difficulty": "Leicht",
+  "servings": 10,
+  "kcal": 310,
+  "description": "Luftiger Rührteig mit versunkenen Apfelspalten und Zimtzucker – der beliebteste Blechkuchen der deutschen Hausfrauenküche.",
+  "ingredients": [
+   "200 g weiche Butter",
+   "150 g Zucker",
+   "1 Päckchen Vanillezucker",
+   "3 Eier",
+   "300 g Mehl",
+   "1 Päckchen Backpulver",
+   "100 ml Milch",
+   "4 Äpfel",
+   "2 EL Zimtzucker"
+  ],
+  "steps": [
+   "Butter, Zucker und Vanillezucker schaumig rühren.",
+   "Eier einzeln unterrühren.",
+   "Mehl mit Backpulver mischen und abwechselnd mit der Milch unterrühren.",
+   "Teig auf ein Blech oder in eine Springform streichen.",
+   "Äpfel schälen, vierteln, entkernen, in Spalten schneiden und leicht in den Teig drücken.",
+   "Mit Zimtzucker bestreuen und bei 180 °C 40–45 Minuten backen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Apfelspalten nur leicht eindrücken – sie versinken beim Backen von selbst.",
+   "Der Kuchen schmeckt lauwarm am besten."
+  ],
+  "story": "Der Versunkene Apfelkuchen ist der Kuchen schlechthin der deutschen Hausfrauenküche und gehört seit Generationen zum Sonntagsrepertoire. Sein Name kommt von den Apfelspalten, die beim Backen im Teig 'versinken'. In den 1950er Jahren wurde er als 'Kuchen für Eilige' berühmt: ein Teig, vier Äpfel, fertig – und trotzdem ein ganzer Kaffeeklatsch voller Begeisterung."
+ },
+ {
+  "id": "dk-nussecken",
+  "title": "Nussecken",
+  "emoji": "🥜",
+  "image": "img/dk-nussecken.jpg",
+  "category": "Desserts",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 16,
+  "kcal": 380,
+  "description": "Dreieckige Ecken aus Mürbteig mit karamellisierter Haselnussmasse und Schokoladenkante – der Weihnachtsbäckerei-Klassiker.",
+  "ingredients": [
+   "Für den Teig: 250 g Mehl, 125 g Butter, 80 g Zucker, 1 Ei",
+   "Für den Belag: 200 g Haselnüsse, 150 g Butter, 150 g Zucker, 1 Päckchen Vanillezucker, 2 EL Wasser",
+   "200 g Kuvertüre zum Bestreichen"
+  ],
+  "steps": [
+   "Mürbteig kneten, kalt stellen und in ein Blech drücken.",
+   "Butter, Zucker und Vanillezucker schmelzen und die Nüsse einrühren.",
+   "Nussmasse auf dem Teig verteilen.",
+   "Bei 180 °C 25 Minuten backen.",
+   "Auskühlen lassen und in Dreiecke schneiden.",
+   "Die Ecken in geschmolzene Kuvertüre tauchen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Dreiecke erst schneiden, wenn der Kuchen lauwarm ist – sonst bricht der Belag.",
+   "Die Schokoladenecke muss nicht perfekt sein – sie ist Teil des Charmes."
+  ],
+  "story": "Nussecken sind der Klassiker der deutschen Weihnachtsbäckerei und wurden vor allem in den 1950er Jahren durch die Backbücher populär. Ihr Aufbau – fester Boden, karamellige Nussmasse, Schokoladenkante – hält wochenlang frisch und machte sie zum idealen Plätzchen für den Adventsteller. Bis heute gehören sie zu den meistgebackenen Weihnachtsplätzchen Deutschlands."
+ },
+ {
+  "id": "dk-milchreis",
+  "title": "Milchreis mit Zimt und Zucker",
+  "emoji": "🍚",
+  "image": "img/dk-milchreis.jpg",
+  "category": "Desserts",
+  "time": 40,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 380,
+  "description": "Warm aufgekochter Milchreis mit Zimt-Zucker-Mischung und Kirschkompott – das deutsche Kinderzimmer-Dessert schlechthin.",
+  "ingredients": [
+   "200 g Milchreis (Rundkornreis)",
+   "1 l Vollmilch",
+   "1 Prise Salz",
+   "2 EL Zucker",
+   "1 Päckchen Vanillezucker",
+   "2 EL Zimtzucker",
+   "300 ml Kirschkompott"
+  ],
+  "steps": [
+   "Milch mit Salz, Zucker und Vanillezucker aufkochen.",
+   "Reis einrühren und bei kleiner Hitze 35 Minuten quellen lassen, gelegentlich umrühren.",
+   "Der Reis soll cremig, aber nicht breiig sein.",
+   "Zimtzucker mischen.",
+   "Milchreis warm in Schalen füllen.",
+   "Mit Zimtzucker bestreuen und Kirschkompott daneben servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Reis muss bei kleiner Hitze köcheln – sonst brennt er an.",
+   "Kalt mit Kirschen oder warm mit Apfelmus – beides ist klassisch."
+  ],
+  "story": "Milchreis ist eines der ältesten Süßgerichte der deutschen Küche und stand schon im 18. Jahrhundert in den Kochbüchern der bürgerlichen Haushalte. Reis und Milch waren für viele Familien erschwinglich, und so wurde der warme Milchreis zum festen Bestandteil des deutschen Kinderzimmers und der Schulmensa. Mit Zimt, Zucker und Kirschkompott ist er bis heute das gemütlichste Dessert der deutschen Küche."
+ },
+ {
+  "id": "dk-griessbrei",
+  "title": "Grießbrei mit warmen Kirschen",
+  "emoji": "🥣",
+  "image": "img/dk-griessbrei.jpg",
+  "category": "Desserts",
+  "time": 20,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 320,
+  "description": "Cremiger Grießbrei mit warmen Kirschen und Zimt – in 20 Minuten fertig und ein Trostessen für jede Generation.",
+  "ingredients": [
+   "120 g Weichweizengrieß",
+   "600 ml Milch",
+   "2 EL Zucker",
+   "1 Prise Salz",
+   "1 Päckchen Vanillezucker",
+   "300 g Kirschen (frisch oder TK)",
+   "2 EL Zucker für die Kirschen",
+   "1 TL Zimt"
+  ],
+  "steps": [
+   "Milch mit Zucker, Vanillezucker und Salz aufkochen.",
+   "Grieß unter Rühren einrieseln lassen.",
+   "Bei kleiner Hitze 5 Minuten quellen lassen, dabei rühren.",
+   "Kirschen mit Zucker und etwas Wasser 5 Minuten köcheln.",
+   "Brei in Schalen füllen.",
+   "Mit warmen Kirschen und Zimt servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Grieß quellt nach – lieber etwas flüssiger kochen.",
+   "Mit warmen Apfelmus statt Kirschen wird daraus die Oma-Variante."
+  ],
+  "story": "Grießbrei ist das Trostessen der deutschen Kindheit und war schon im 19. Jahrhundert ein Standard der Kinderküche. Grieß war billig, schnell gekocht und bekömmlich – ideal für die großen Familien der damaligen Zeit. Mit warmen Kirschen oder Apfelmus ist er bis heute eines der Gerichte, an die sich Deutsche mit dem meisten Gefühl erinnern."
+ },
+ {
+  "id": "dk-spaghettieis",
+  "title": "Spaghettieis",
+  "emoji": "🍨",
+  "image": "img/dk-spaghettieis.jpg",
+  "category": "Desserts",
+  "time": 30,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 420,
+  "description": "Vanilleeis, das wie Spaghetti aussieht, mit Erdbeersauce als 'Tomatensauce' und weißer Schokolade als 'Parmesan' – die legendäre Erfindung aus Mannheim.",
+  "ingredients": [
+   "800 g Vanilleeis (hart gefroren)",
+   "300 g Erdbeeren",
+   "2 EL Puderzucker",
+   "1 TL Zitronensaft",
+   "100 g weiße Schokolade"
+  ],
+  "steps": [
+   "Erdbeeren mit Puderzucker und Zitronensaft pürieren und durch ein Sieb streichen.",
+   "Vanilleeis durch eine Kartoffel- oder Spätzlepresse in eine gekühlte Schale drücken.",
+   "Die 'Spaghetti' portionieren.",
+   "Erdbeersauce darüber gießen.",
+   "Weiße Schokolade fein reiben und als 'Parmesan' darüber streuen.",
+   "Sofort servieren, bevor das Eis schmilzt."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Das Eis muss sehr hart gefroren sein – sonst wird es matschig.",
+   "Eine Presse mit großen Löchern macht die schönsten 'Nudeln'."
+  ],
+  "story": "Das Spaghettieis wurde 1969 in Mannheim von Dario Fontanella erfunden, dem Sohn eines Eisdielenbesitzers, der Vanilleeis durch eine Spätzlepresse drückte. Die Kinder in der Eisdiele weinten zuerst, weil sie glaubten, Spaghetti statt Eis zu bekommen – heute ist das Spaghettieis ein weltberühmtes Stück deutscher Eisdielenkultur."
+ },
+ {
+  "id": "dk-kiba",
+  "title": "Kiba – Kirsch-Banane",
+  "emoji": "🥤",
+  "image": "img/dk-kiba.jpg",
+  "category": "Getränke",
+  "time": 10,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 180,
+  "description": "Der Eisdielen-Klassiker: geschichteter Drink aus cremigem Bananenshake und rotem Kirschsaft – süß, fruchtig und in 10 Minuten fertig.",
+  "ingredients": [
+   "600 ml Kirschnektar oder Kirschsaft",
+   "4 Bananen",
+   "500 ml Milch",
+   "2 EL Zucker",
+   "1 TL Vanillezucker",
+   "Eiswürfel",
+   "Cocktailkirschen und Bananenscheiben zum Garnieren"
+  ],
+  "steps": [
+   "Bananen mit Milch, Zucker und Vanillezucker cremig mixen.",
+   "Kirschsaft kalt stellen.",
+   "In hohe Gläser zuerst den Bananenshake füllen.",
+   "Vorsichtig den Kirschsaft darüber gießen, damit er sich schichtet.",
+   "Mit Eiswürfeln auffüllen.",
+   "Mit Cocktailkirsche und Bananenscheibe garnieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Kirschsaft muss kalt sein, sonst mischen sich die Schichten.",
+   "Mit einem Strohhalm langsam trinken – erst cremig, dann fruchtig."
+  ],
+  "story": "Die Kiba ist die Legende der deutschen Eisdielen und stand seit den 1970er Jahren auf fast jeder Karte zwischen Eiskaffee und Milchshake. Der Name ist schlicht die Abkürzung von 'Kirsch-Banane', und der geschichtete Drink wurde schnell zum Lieblingsgetränk der Kinder und Teenager. Bis heute ist die Kiba ein Fixpunkt der Sommernostalgie in jeder deutschen Eisdielensaison."
+ },
+ {
+  "id": "dk-rostbraetel",
+  "title": "Thüringer Rostbrätel",
+  "emoji": "🍖",
+  "image": "img/dk-rostbraetel.jpg",
+  "category": "Hauptgerichte",
+  "time": 40,
+  "difficulty": "Mittel",
+  "servings": 4,
+  "kcal": 560,
+  "description": "Mariniertes Schweinehalssteak vom Rost, goldbraun gegrillt und mit knusprigen Zwiebelringen belegt – der thüringische Grillkönig.",
+  "ingredients": [
+   "4 dicke Schweinehalssteaks (Rostbrätel)",
+   "2 Zwiebeln",
+   "100 ml Öl",
+   "3 EL mittelscharfer Senf",
+   "1 EL Honig",
+   "2 Knoblauchzehen",
+   "1 TL Majoran",
+   "Salz, Pfeffer, Paprikapulver"
+  ],
+  "steps": [
+   "Zwiebeln reiben und mit Öl, Senf, Honig, Knoblauch und Gewürzen zur Marinade verrühren.",
+   "Steaks darin mindestens 4 Stunden (besser über Nacht) marinieren.",
+   "Grill auf mittlerer Hitze vorheizen.",
+   "Steaks abtropfen lassen und je Seite 5–6 Minuten grillen.",
+   "Zuletzt mit restlicher Marinade bestreichen und kurz nachgrillen.",
+   "Mit Zwiebelringen und frischem Brot servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Mindestens 4 Stunden marinieren – die Zwiebeln machen das Fleisch zart.",
+   "Nicht zu heiß grillen, sonst verbrennt die Honig-Marinade."
+  ],
+  "story": "Das Rostbrätel ist das nationale Grillgericht Thüringens und wird seit Jahrhunderten auf den Rosten der Wirtshausgärten gebraten. Der Name kommt vom 'Rost', dem Gitter über der Glut, auf dem das marinierte Schweinefleisch liegt. In Thüringen ist das Rostbrätel so heilig wie die Bratwurst – jedes Dorf hat sein eigenes Marinadenrezept, und über das richtige Zwiebelverhältnis wird bis heute gestritten."
+ },
+ {
+  "id": "dk-bibeleskaes",
+  "title": "Badischer Bibeleskäs",
+  "emoji": "🧀",
+  "image": "img/dk-bibeleskaes.jpg",
+  "category": "Vorspeisen",
+  "time": 15,
+  "difficulty": "Leicht",
+  "servings": 4,
+  "kcal": 240,
+  "description": "Würziger Quark mit Schnittlauch, Zwiebeln und Kümmel zu frischem Bauernbrot – der leichteste Klassiker der badischen Vesperstube.",
+  "ingredients": [
+   "500 g Speisequark",
+   "150 g Schmand",
+   "1 Zwiebel",
+   "1 Bund Schnittlauch",
+   "1 TL geschroteter Kümmel",
+   "Salz, Pfeffer",
+   "1 EL Milch",
+   "Bauernbrot oder Ofenkartoffeln zum Servieren"
+  ],
+  "steps": [
+   "Quark mit Schmand und Milch glatt rühren.",
+   "Zwiebel fein würfeln, Schnittlauch in Röllchen schneiden.",
+   "Alles unter den Quark mischen.",
+   "Mit Salz, Pfeffer und geschrotetem Kümmel würzen.",
+   "15 Minuten durchziehen lassen.",
+   "Zu frischem Bauernbrot oder Ofenkartoffeln servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Kümmel nicht weglassen – er macht den Bibeleskäs erst echt.",
+   "Statt Quark geht auch fein gewürfelter weißer Käse."
+  ],
+  "story": "Der Bibeleskäs ist der Klassiker der badischen Vesperstube, und sein Name ist bis heute ein kleines Rätsel: Manche leiten ihn vom 'Bibele' ab, dem kleinen Töpfchen, in dem der Käse serviert wurde. Der würzige Quark war das einfache Vesper der Winzer und Bauern im Breisgau und wird bis heute mit viel Schnittlauch und Kümmel zu Schwarzwälder Bauernbrot serviert."
+ },
+ {
+  "id": "dk-butterkuchen",
+  "title": "Butterkuchen vom Blech",
+  "emoji": "🍰",
+  "image": "img/dk-butterkuchen.jpg",
+  "category": "Desserts",
+  "time": 60,
+  "difficulty": "Leicht",
+  "servings": 16,
+  "kcal": 350,
+  "description": "Saftiger Hefeteig mit Butterguss, Zucker und Mandelblättchen – der einfachste und beliebteste Blechkuchen Deutschlands.",
+  "ingredients": [
+   "500 g Mehl",
+   "1 Päckchen Hefe",
+   "250 ml warme Milch",
+   "80 g Zucker",
+   "1 Prise Salz",
+   "100 g weiche Butter (Teig)",
+   "150 g Butter (Belag)",
+   "100 g Zucker (Belag)",
+   "50 g Mandelblättchen"
+  ],
+  "steps": [
+   "Hefe in warmer Milch auflösen und mit Mehl, Zucker, Salz und Butter zu einem weichen Teig kneten.",
+   "Teig 45 Minuten gehen lassen.",
+   "Auf ein gefettetes Blech streichen und nochmal 20 Minuten gehen lassen.",
+   "Mit den Fingern Dellen eindrücken.",
+   "Geschmolzene Butter darauf verteilen, mit Zucker bestreuen und Mandelblättchen aufstreuen.",
+   "Bei 180 °C 25 Minuten backen."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Die Dellen füllen sich mit Butter – das macht den Kuchen saftig.",
+   "Butterkuchen schmeckt lauwarm am allerbesten."
+  ],
+  "story": "Der Butterkuchen ist der Klassiker des deutschen Kaffeeklatschs und wurde traditionell bei der Kirchweih und auf Familienfesten vom Blech serviert, weil er schnell geht und eine ganze Gesellschaft satt macht. Sein Name ist Programm: Butter, Zucker und Hefeteig – mehr braucht es nicht. Bis heute ist er einer der ersten Kuchen, den deutsche Kinder lernen zu backen."
+ },
+ {
+  "id": "dk-speckendicken",
+  "title": "Ostfriesische Speckendicken",
+  "emoji": "🥞",
+  "image": "img/dk-speckendicken.jpg",
+  "category": "Hauptgerichte",
+  "time": 60,
+  "difficulty": "Mittel",
+  "servings": 6,
+  "kcal": 620,
+  "description": "Der dicke Pfannkuchen der ostfriesischen Winterküche: mit Rosinen, Speck und Sirup – süß und deftig in einem Teig.",
+  "ingredients": [
+   "400 g Mehl",
+   "500 ml Milch",
+   "4 Eier",
+   "150 g durchwachsener Speck",
+   "100 g Rosinen",
+   "1 TL Salz",
+   "Butter zum Braten",
+   "Rübenkraut oder Sirup zum Servieren"
+  ],
+  "steps": [
+   "Mehl mit Milch, Eiern und Salz zu einem dicken Teig verrühren.",
+   "30 Minuten ruhen lassen.",
+   "Speck würfeln und in der Pfanne auslassen.",
+   "Speck und Rosinen unter den Teig heben.",
+   "Den ganzen Teig als einen dicken Pfannkuchen bei mittlerer Hitze braten, wenden und fertig garen.",
+   "In Stücken mit Rübenkraut servieren."
+  ],
+  "tags": [
+   "Deutsch Klassiker",
+   "Gut App"
+  ],
+  "tips": [
+   "Der Teig muss dick sein – dünner wird es ein normaler Pfannkuchen.",
+   "Traditionell isst man Speckendicken am Sonntagnachmittag, frisch aus der Pfanne."
+  ],
+  "story": "Die Speckendicken ist das traditionelle Wintergericht Ostfrieslands. Auf den Höfen war sie das Essen der langen Winterabende: dicht, nahrhaft und mit allem belegt, was der Vorrat hergab – Speck, Rosinen und Rübenkraut. Traditionell isst man sie am Sonntagnachmittag nach dem berühmten ostfriesischen Tee, und in Ostfriesland gilt sie bis heute als echtes Heimatgericht."
  }
 ];
 

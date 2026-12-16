@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gutapp – Rezepte</title>
   <link rel="icon" type="image/png" href="favicon.png?v=3" />
-  <link rel="stylesheet" href="styles.css?v=2.4.13" />
+  <link rel="stylesheet" href="styles.css?v=2.4.14" />
 </head>
 <body>
   <header class="header">
@@ -122,6 +122,7 @@
         <button class="nav-link" data-view="aufstriche">Aufstriche &amp; Dips</button>
         <button class="nav-link" data-view="partysnacks">Party-Snacks</button>
         <button class="nav-link" data-view="getraenke">Getränke</button>
+        <button class="nav-link" data-view="deutschklassiker">Deutsch Klassiker</button>
       </nav>
       <section class="hero">
         <h1>Was kochen wir heute?</h1>
@@ -182,6 +183,10 @@
         <section class="recipe-card recipe-tips" id="recipe-tips-card" hidden>
           <h2>Tipps & Hinweise</h2>
           <ul class="tip-list" id="recipe-tips"></ul>
+        </section>
+        <section class="recipe-card recipe-story" id="recipe-story-card" hidden>
+          <h2>Geschichte des Gerichts</h2>
+          <p class="story-text" id="recipe-story"></p>
         </section>
       </div>
     </section>
@@ -311,6 +316,21 @@
         </p>
         <button class="patch-close patch-close-6" id="patch-close-6" type="button">C'est parti !</button>
       </div>
+      <div class="patch-body" id="patch-note-v2414" hidden>
+        <div class="patch-version">
+          <span class="patch-badge">v2.4.14</span>
+          <h2 id="patch-title-v2414">Deutsch Klassiker : 50 recettes d'histoire</h2>
+        </div>
+        <p class="patch-text">
+          Cher utilisateur de Gutapp, la version <strong>2.4.14</strong> ajoute un nouvel onglet
+          <strong>Deutsch Klassiker</strong> : <strong>50 recettes allemandes traditionnelles inédites</strong>,
+          de la Schweinshaxe bavaroise à la Prinzregententorte de Munich. Chacune est accompagnée d'un
+          paragraphe <strong>Geschichte des Gerichts</strong> qui raconte l'histoire du plat,
+          et illustrée d'une photo culinaire professionnelle générée spécialement.
+          L'application compte désormais <strong>1632 recettes</strong>. Guten Appetit ! 🍽️
+        </p>
+        <button class="patch-close patch-close-7" id="patch-close-7" type="button">C'est parti !</button>
+      </div>
     </div>
   </div>
 
@@ -318,7 +338,7 @@
     <p>© 2026 lemeilleurdelegue – Tous droits réservés</p>
   </footer>
 
-  <script src="recipes.js?v=2.4.13"></script>
-  <script src="app.js?v=2.4.13"></script>
+  <script src="recipes.js?v=2.4.14"></script>
+  <script src="app.js?v=2.4.14"></script>
 </body>
 </html>
